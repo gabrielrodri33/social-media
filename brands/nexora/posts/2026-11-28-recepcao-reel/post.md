@@ -6,7 +6,7 @@ format: reel
 pillar: educacao
 composition: Nexora-ChatReel
 frame: 300
-drive_folder:
+drive_folder: 1LLgThN7dqfTVQ_5Sn6-f4KXiyC6k5EuK
 published_url:
 ---
 
