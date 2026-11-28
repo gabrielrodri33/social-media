@@ -79,3 +79,7 @@
 - 2026-11-28: posts do dia = feed 9h × 15h (re-render com margem de grid) + story enquete + reel animado `Nexora-ChatReel`
   (`posts/2026-11-28-recepcao-reel/`, 14 s, sem voz; música entra no app pela biblioteca liberada do Instagram = sem problema de licença).
   Drive atualizado em 2026-11-28: feed (margem nova), story e legenda na pasta do dia; reel na pasta 2026-11-28-recepcao-reel.
+- 2026-11-28: Gabriel pediu para APAGAR os 3 posts do dia sobre recepção (feed 9h × 15h, reel, story): pastas removidas do repo
+  e do Drive (lixeira). O dia 28 passa a ser sobre tráfego / landing page. "Quanto custa?" (29/11) continua. Templates ChatCard/ChatReel ficam.
+- 2026-11-28: dia refeito sobre tráfego/landing: feed `Nexora-CompareCard` (página confusa × landing), reel `Nexora-FunnelReel`
+  (busca → anúncio → página confusa/volta × landing → WhatsApp), story quiz. Telas genéricas em `studio/src/brands/nexora/Screens.tsx`.

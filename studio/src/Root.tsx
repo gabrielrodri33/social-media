@@ -11,6 +11,8 @@ import {Promo, PROMO_FRAMES} from './brands/nexora/Promo';
 import {Spot, calculateSpotMetadata} from './brands/nexora/Spot';
 import {Seal3D} from './brands/nexora/Seal3D';
 import {ChatCard} from './brands/nexora/ChatCard';
+import {FunnelReel, FUNNEL_REEL_FRAMES} from './brands/nexora/FunnelReel';
+import {CompareCard} from './brands/nexora/CompareCard';
 import {ChatReel, CHAT_REEL_FRAMES} from './brands/nexora/ChatReel';
 import {Strike3D, calculateStrikeMetadata} from './brands/nexora/Strike3D';
 
@@ -134,6 +136,22 @@ export const Root: React.FC = () => (
           finalTitle: 'Quem responde rápido, agenda.', cta: 'Fale com a Nexora · link na bio',
           messages: [{from: 'in' as const, text: 'Oi!', time: '09:12'}, {from: 'out' as const, text: 'Olá!', time: '15:47'}, {from: 'in' as const, text: 'Ok', time: '15:52'}] as [
             {from: 'in'; text: string; time: string}, {from: 'out'; text: string; time: string}, {from: 'in'; text: string; time: string}]}}
+      />
+      <Composition
+        id="Nexora-FunnelReel"
+        component={FunnelReel}
+        durationInFrames={FUNNEL_REEL_FRAMES}
+        fps={FPS}
+        {...FORMATS.story}
+        defaultProps={{query: 'dentista perto de mim', heads: ['a', 'b', 'c', 'd'] as [string, string, string, string], bounce: 'Voltou', finalTitle: 'Final', cta: 'CTA'}}
+      />
+      <Composition
+        id="Nexora-CompareCard"
+        component={CompareCard}
+        durationInFrames={1}
+        fps={FPS}
+        {...FORMATS.feed}
+        defaultProps={{title: 'Título', badLabel: 'Ruim', goodLabel: 'Bom'}}
       />
       <Composition
         id="Nexora-PhotoCard"
