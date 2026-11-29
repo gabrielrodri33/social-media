@@ -3,10 +3,10 @@
     {
       "kind": "cover",
       "photo": {
-        "src": "assets/lelayer3d/2026-11-26-natal/fotos/conjunto-rena-arvore-noel-bandeja-rosa-02.jpg",
+        "src": "assets/lelayer3d/2026-11-26-natal/fotos/conjunto-noel-arvore-urso-boneco-bandeja-marrom-02.jpg",
         "fx": 0.5,
-        "fy": 0.6,
-        "zoom": 1.2
+        "fy": 0.5,
+        "zoom": 1.15
       },
       "eyebrow": "IMPRESSO EM 3D",
       "title": "Conjunto Feliz Natal",
@@ -28,8 +28,8 @@
       "photo": {
         "src": "assets/lelayer3d/2026-11-26-natal/fotos/rena-01.jpg",
         "fx": 0.46,
-        "fy": 0.6,
-        "zoom": 1.7
+        "fy": 0.62,
+        "zoom": 1.3
       },
       "title": "Rena",
       "price": "R$ 14,99"
@@ -61,21 +61,10 @@
       "photo": {
         "src": "assets/lelayer3d/2026-11-26-natal/fotos/urso-polar-02.jpg",
         "fx": 0.48,
-        "fy": 0.6,
-        "zoom": 1.5
+        "fy": 0.62,
+        "zoom": 1.2
       },
       "title": "Ursinho polar",
-      "price": "R$ 14,99"
-    },
-    {
-      "kind": "item",
-      "photo": {
-        "src": "assets/lelayer3d/2026-11-26-natal/fotos/conjunto-noel-arvore-urso-boneco-bandeja-marrom-01.jpg",
-        "fx": 0.79,
-        "fy": 0.5,
-        "zoom": 2.6
-      },
-      "title": "Boneco de neve",
       "price": "R$ 14,99"
     },
     {
@@ -94,20 +83,14 @@
       "kind": "combo",
       "photos": [
         {
-          "src": "assets/lelayer3d/2026-11-26-natal/fotos/conjunto-renas-noel-pinguim-bandeja-rosa-01.jpg",
+          "src": "assets/lelayer3d/2026-11-26-natal/fotos/colecao-embalagens-vista-cima-01.jpg",
           "fx": 0.5,
-          "fy": 0.6,
-          "zoom": 1.9
-        },
-        {
-          "src": "assets/lelayer3d/2026-11-26-natal/fotos/conjunto-noel-arvore-urso-boneco-bandeja-marrom-01.jpg",
-          "fx": 0.48,
-          "fy": 0.52,
-          "zoom": 1.9
+          "fy": 0.5,
+          "zoom": 1.05
         }
       ],
       "title": "Combine do seu jeito",
-      "sub": "Escolha as peças e a cor da bandeja."
+      "sub": "Escolha as peças, a cor da bandeja e leve embalado."
     },
     {
       "kind": "prices",
@@ -118,7 +101,7 @@
         "Figuras: R$ 14,99 cada",
         "Bandeja: R$ 25,00"
       ],
-      "note": "Também tem biscoito de gengibre. Peça foto pela DM.",
+      "note": "Também tem boneco de neve e biscoito de gengibre. Peça foto pela DM.",
       "cta": "Encomende pela DM"
     }
   ]

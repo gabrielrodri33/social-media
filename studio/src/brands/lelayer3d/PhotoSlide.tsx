@@ -59,7 +59,7 @@ export const PhotoSlide: React.FC<PhotoSlideProps> = (p) => {
         {p.kind === 'combo' && p.photos && (
           <>
             <div style={{marginTop: 22, display: 'flex', gap: 24}}>
-              {p.photos.map((ph, i) => <Framed key={i} p={ph} w={(W - 24) / 2} h={620} r={30} />)}
+              {p.photos.map((ph, i) => <Framed key={i} p={ph} w={p.photos!.length === 1 ? W : (W - 24) / 2} h={p.photos!.length === 1 ? 800 : 620} r={30} />)}
             </div>
             <div style={{marginTop: 38, fontFamily: L_DISPLAY, fontWeight: 800, fontSize: 70, lineHeight: 1.05, color: L.white}}>{p.title}</div>
             {p.sub && <div style={{marginTop: 16, fontFamily: L_FONT, fontWeight: 600, fontSize: 34, lineHeight: 1.3, color: '#c9d8ea'}}>{p.sub}</div>}
