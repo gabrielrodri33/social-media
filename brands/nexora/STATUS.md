@@ -84,3 +84,5 @@
 - 2026-11-28: dia refeito sobre tráfego/landing: feed `Nexora-CompareCard` (página confusa × landing), reel `Nexora-FunnelReel`
   (busca → anúncio → página confusa/volta × landing → WhatsApp), story quiz. Telas genéricas em `studio/src/brands/nexora/Screens.tsx`.
 - 2026-11-28 (data do Gabriel): reel "cadeira parada" PUBLICADO no dia anterior (informado pelo Gabriel; falta o link em published_url).
+- 2026-11-28: reel animado narrado do dia 29 "quanto custa?" (`/video-animado`, projeto nexora-quanto-custa, 30 s 1080p).
+  Defeito do plugin: expressão 'worried'/'sad' no bigFace sai com sobrancelha de bravo; usar 'thinking' para dúvida.
