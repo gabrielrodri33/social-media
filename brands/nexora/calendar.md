@@ -50,4 +50,4 @@ Status: idea · draft · approved · published · Frequência: 1 feed/dia (alter
 | 2026-11-28 | feed comparativo "seu anúncio leva para onde?" + story quiz | educação | [trafego-landing](posts/2026-11-28-trafego-landing/post.md) | draft (no Drive) |
 | 2026-11-28 | reel "caminho do clique" (sem voz, música no app) | educação | [trafego-landing-reel](posts/2026-11-28-trafego-landing-reel/post.md) | draft (no Drive) |
 | 2026-11-29 | criativo estático "quanto custa?" (par do 9h × 15h) | educação | [quanto-custa](posts/2026-11-29-quanto-custa/post.md) | draft (no Drive) |
-| 2026-11-29 | reel animado narrado "quanto custa?" (bonecos, voz Eric) | educação | [quanto-custa-reel](posts/2026-11-29-quanto-custa-reel/post.md) | draft |
+| 2026-11-29 | reel animado narrado "quanto custa?" (bonecos, voz Eric) | educação | [quanto-custa-reel](posts/2026-11-29-quanto-custa-reel/post.md) | draft (no Drive; MP4 pelo Gabriel) |

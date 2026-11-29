@@ -6,7 +6,7 @@ format: reel
 pillar: educacao
 composition: growkaz-stickman (projeto nexora-quanto-custa)
 frame: 0
-drive_folder:
+drive_folder: 1QidQcnF8h2l8Fu6YpNmz9z3ridviAoza
 published_url:
 ---
 
