@@ -6,7 +6,7 @@ format: carousel
 pillar: produto
 composition: Lelayer-PhotoSlide
 frame: 0
-drive_folder:
+drive_folder: 18t12FsNwEflV9_TNjM8pj6Dy_amECTru
 published_url:
 ---
 

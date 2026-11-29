@@ -40,3 +40,4 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | nexora/2026-11-28-trafego-landing-reel | `1bI2xSEsZBWMuG2wdAm8EySYseLFz4kH6` |
 | nexora/2026-11-29-quanto-custa-reel | `1QidQcnF8h2l8Fu6YpNmz9z3ridviAoza` (capa e legenda por aqui; MP4 original sobe o Gabriel) |
 | nexora/2026-11-29-quanto-custa | `1osjeI3c4LLVt0QL8CMmaWs4Cg9Ifz6TK` |
+| lelayer3d/2026-11-30-conjunto-natal-carrossel | `18t12FsNwEflV9_TNjM8pj6Dy_amECTru` |
