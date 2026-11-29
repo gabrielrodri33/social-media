@@ -17,7 +17,7 @@ combinações, embalagem e card final com os preços confirmados. Áudio origina
 ## Copy da arte
 "Monte o seu conjunto de Natal" (mãos montando: pinguim, árvore, rena na bandeja marrom) ·
 Papai Noel R$ 14,99 · Rena R$ 14,99 · Pinguim R$ 14,99 · Urso polar R$ 14,99 · Árvore R$ 14,99 ·
-Do seu jeito (bandeja rosa ou marrom) · Combine as peças · Pronto para presente ·
+Do seu jeito (bandeja rosa ou marrom) · Combine as peças · [embalagens, sem texto] ·
 [final] Conjunto de Natal impresso em 3D · Figuras: R$ 14,99 cada · Bandeja: R$ 25,00 · Conjunto completo: R$ 69,99 · Encomende pela DM · @le.layer3d
 
 ## Legenda
