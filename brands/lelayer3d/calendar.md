@@ -38,3 +38,8 @@ Dezembro é a janela de **presente de Natal**: como é sob encomenda, o post mai
 | Data | Formato | Pilar | Post | Status |
 |---|---|---|---|---|
 | 2025-12 | feed | Ocasião | [conjunto-natal (referência)](posts/2025-referencia-conjunto-natal/post.md) | published |
+
+## Produzidos fora do plano
+| Data | Formato | Post | Status |
+|---|---|---|---|
+| 2026-11-29 | reel montagem (vídeos reais do Natal, sem voz, música no app) | [natal-montagem](posts/2026-11-29-natal-montagem/post.md) | draft |

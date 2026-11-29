@@ -27,3 +27,9 @@
   bandeja R$ 25,00; cada figura R$ 14,99 (Papai Noel, boneco de neve, rena, árvore, urso, biscoito, pinguim).
 - 2026-11-26: posts arquivados no Drive, `Social Media/lelayer3d/Posts/`; fotos brutas em `Fotos recebidas/`.
 - 2026-11-26: tom varia por post (maker/divertido/premium), identidade visual fixa.
+
+## 2026-11-29
+- Reel `posts/2026-11-29-natal-montagem/` (template `Lelayer-Montage`, `studio/src/brands/lelayer3d/`): 11 cortes dos vídeos reais
+  (mãos montando na bandeja, vitrine das peças com R$ 14,99, combinações, embalagem) + card final com preços confirmados e "Encomende pela DM".
+  Sem áudio (música no app). Vídeos originais vieram 576×1024 do WhatsApp: pedir os arquivos originais do celular (mais nitidez).
+- Ainda pendente: prazo de encomenda para o Natal (não mencionado no reel) e WhatsApp.

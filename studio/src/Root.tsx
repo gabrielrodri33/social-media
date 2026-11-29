@@ -10,6 +10,7 @@ import {PhotoCard} from './brands/nexora/PhotoCard';
 import {Promo, PROMO_FRAMES} from './brands/nexora/Promo';
 import {Spot, calculateSpotMetadata} from './brands/nexora/Spot';
 import {Seal3D} from './brands/nexora/Seal3D';
+import {Montage, calculateMontageMetadata} from './brands/lelayer3d/Montage';
 import {ChatCard} from './brands/nexora/ChatCard';
 import {FunnelReel, FUNNEL_REEL_FRAMES} from './brands/nexora/FunnelReel';
 import {CompareCard} from './brands/nexora/CompareCard';
@@ -160,6 +161,17 @@ export const Root: React.FC = () => (
         fps={FPS}
         {...FORMATS.feed}
         defaultProps={{photo: 'assets/nexora/unsplash/cadeira-vazia.jpg', title: 'Cadeira parada não paga aluguel.', highlight: 'parada'}}
+      />
+    </Folder>
+    <Folder name="lelayer3d">
+      <Composition
+        id="Lelayer-Montage"
+        component={Montage}
+        durationInFrames={300}
+        fps={FPS}
+        {...FORMATS.story}
+        calculateMetadata={calculateMontageMetadata}
+        defaultProps={{clips: [{src: 'assets/lelayer3d/2026-11-26-natal/videos/video-04.mp4', from: 0, dur: 2}], endTitle: 'Fim', endLines: [], cta: 'DM', handle: '@le.layer3d'}}
       />
     </Folder>
   </>
