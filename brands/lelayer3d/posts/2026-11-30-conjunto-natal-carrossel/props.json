@@ -16,9 +16,9 @@
       "kind": "item",
       "photo": {
         "src": "assets/lelayer3d/2026-11-26-natal/fotos/noel-01.jpg",
-        "fx": 0.48,
-        "fy": 0.6,
-        "zoom": 1.6
+        "fx": 0.465,
+        "fy": 0.523,
+        "zoom": 1.754
       },
       "title": "Papai Noel",
       "price": "R$ 14,99"
@@ -27,9 +27,9 @@
       "kind": "item",
       "photo": {
         "src": "assets/lelayer3d/2026-11-26-natal/fotos/rena-01.jpg",
-        "fx": 0.46,
-        "fy": 0.62,
-        "zoom": 1.3
+        "fx": 0.469,
+        "fy": 0.483,
+        "zoom": 2.0
       },
       "title": "Rena",
       "price": "R$ 14,99"
@@ -38,9 +38,9 @@
       "kind": "item",
       "photo": {
         "src": "assets/lelayer3d/2026-11-26-natal/fotos/arvore-01.jpg",
-        "fx": 0.47,
-        "fy": 0.52,
-        "zoom": 1.6
+        "fx": 0.495,
+        "fy": 0.525,
+        "zoom": 1.515
       },
       "title": "Árvore de Natal",
       "price": "R$ 14,99"
@@ -49,9 +49,9 @@
       "kind": "item",
       "photo": {
         "src": "assets/lelayer3d/2026-11-26-natal/fotos/pinguim-01.jpg",
-        "fx": 0.5,
-        "fy": 0.6,
-        "zoom": 1.4
+        "fx": 0.4875,
+        "fy": 0.556,
+        "zoom": 1.33
       },
       "title": "Pinguim",
       "price": "R$ 14,99"
@@ -60,9 +60,9 @@
       "kind": "item",
       "photo": {
         "src": "assets/lelayer3d/2026-11-26-natal/fotos/urso-polar-02.jpg",
-        "fx": 0.48,
-        "fy": 0.62,
-        "zoom": 1.2
+        "fx": 0.483,
+        "fy": 0.481,
+        "zoom": 1.582
       },
       "title": "Ursinho polar",
       "price": "R$ 14,99"
