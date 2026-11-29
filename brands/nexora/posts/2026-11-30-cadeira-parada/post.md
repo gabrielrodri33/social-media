@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-11-30
-status: draft
+status: published
 format: reel
 pillar: dor
 composition: Nexora-Reel

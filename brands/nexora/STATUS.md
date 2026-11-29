@@ -83,3 +83,4 @@
   e do Drive (lixeira). O dia 28 passa a ser sobre tráfego / landing page. "Quanto custa?" (29/11) continua. Templates ChatCard/ChatReel ficam.
 - 2026-11-28: dia refeito sobre tráfego/landing: feed `Nexora-CompareCard` (página confusa × landing), reel `Nexora-FunnelReel`
   (busca → anúncio → página confusa/volta × landing → WhatsApp), story quiz. Telas genéricas em `studio/src/brands/nexora/Screens.tsx`.
+- 2026-11-28 (data do Gabriel): reel "cadeira parada" PUBLICADO no dia anterior (informado pelo Gabriel; falta o link em published_url).
