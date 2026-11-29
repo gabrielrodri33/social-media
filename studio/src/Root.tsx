@@ -11,6 +11,7 @@ import {Promo, PROMO_FRAMES} from './brands/nexora/Promo';
 import {Spot, calculateSpotMetadata} from './brands/nexora/Spot';
 import {Seal3D} from './brands/nexora/Seal3D';
 import {Montage, calculateMontageMetadata} from './brands/lelayer3d/Montage';
+import {PhotoSlide} from './brands/lelayer3d/PhotoSlide';
 import {ChatCard} from './brands/nexora/ChatCard';
 import {FunnelReel, FUNNEL_REEL_FRAMES} from './brands/nexora/FunnelReel';
 import {CompareCard} from './brands/nexora/CompareCard';
@@ -164,6 +165,14 @@ export const Root: React.FC = () => (
       />
     </Folder>
     <Folder name="lelayer3d">
+      <Composition
+        id="Lelayer-PhotoSlide"
+        component={PhotoSlide}
+        durationInFrames={1}
+        fps={FPS}
+        {...FORMATS.feed}
+        defaultProps={{kind: 'item' as const, index: 1, total: 1, title: 'Peça'}}
+      />
       <Composition
         id="Lelayer-Montage"
         component={Montage}

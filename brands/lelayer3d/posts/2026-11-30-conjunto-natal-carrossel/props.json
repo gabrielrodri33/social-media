@@ -1,0 +1,125 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": {
+        "src": "assets/lelayer3d/2026-11-26-natal/fotos/conjunto-rena-arvore-noel-bandeja-rosa-02.jpg",
+        "fx": 0.5,
+        "fy": 0.6,
+        "zoom": 1.2
+      },
+      "eyebrow": "IMPRESSO EM 3D",
+      "title": "Conjunto Feliz Natal",
+      "sub": "Monte o seu conjunto ou compre as peças separadas."
+    },
+    {
+      "kind": "item",
+      "photo": {
+        "src": "assets/lelayer3d/2026-11-26-natal/fotos/noel-01.jpg",
+        "fx": 0.48,
+        "fy": 0.6,
+        "zoom": 1.6
+      },
+      "title": "Papai Noel",
+      "price": "R$ 14,99"
+    },
+    {
+      "kind": "item",
+      "photo": {
+        "src": "assets/lelayer3d/2026-11-26-natal/fotos/rena-01.jpg",
+        "fx": 0.46,
+        "fy": 0.6,
+        "zoom": 1.7
+      },
+      "title": "Rena",
+      "price": "R$ 14,99"
+    },
+    {
+      "kind": "item",
+      "photo": {
+        "src": "assets/lelayer3d/2026-11-26-natal/fotos/arvore-01.jpg",
+        "fx": 0.47,
+        "fy": 0.52,
+        "zoom": 1.6
+      },
+      "title": "Árvore de Natal",
+      "price": "R$ 14,99"
+    },
+    {
+      "kind": "item",
+      "photo": {
+        "src": "assets/lelayer3d/2026-11-26-natal/fotos/pinguim-01.jpg",
+        "fx": 0.5,
+        "fy": 0.6,
+        "zoom": 1.4
+      },
+      "title": "Pinguim",
+      "price": "R$ 14,99"
+    },
+    {
+      "kind": "item",
+      "photo": {
+        "src": "assets/lelayer3d/2026-11-26-natal/fotos/urso-polar-02.jpg",
+        "fx": 0.48,
+        "fy": 0.6,
+        "zoom": 1.5
+      },
+      "title": "Ursinho polar",
+      "price": "R$ 14,99"
+    },
+    {
+      "kind": "item",
+      "photo": {
+        "src": "assets/lelayer3d/2026-11-26-natal/fotos/conjunto-noel-arvore-urso-boneco-bandeja-marrom-01.jpg",
+        "fx": 0.79,
+        "fy": 0.5,
+        "zoom": 2.6
+      },
+      "title": "Boneco de neve",
+      "price": "R$ 14,99"
+    },
+    {
+      "kind": "item",
+      "photo": {
+        "src": "assets/lelayer3d/2026-11-26-natal/fotos/bandejas-rosa-marrom-01.jpg",
+        "fx": 0.55,
+        "fy": 0.56,
+        "zoom": 1.4
+      },
+      "title": "Bandeja",
+      "price": "R$ 25,00",
+      "sub": "Rosa ou marrom."
+    },
+    {
+      "kind": "combo",
+      "photos": [
+        {
+          "src": "assets/lelayer3d/2026-11-26-natal/fotos/conjunto-renas-noel-pinguim-bandeja-rosa-01.jpg",
+          "fx": 0.5,
+          "fy": 0.6,
+          "zoom": 1.9
+        },
+        {
+          "src": "assets/lelayer3d/2026-11-26-natal/fotos/conjunto-noel-arvore-urso-boneco-bandeja-marrom-01.jpg",
+          "fx": 0.48,
+          "fy": 0.52,
+          "zoom": 1.9
+        }
+      ],
+      "title": "Combine do seu jeito",
+      "sub": "Escolha as peças e a cor da bandeja."
+    },
+    {
+      "kind": "prices",
+      "eyebrow": "CONJUNTO COMPLETO",
+      "title": "Rena, Papai Noel, boneco de neve, árvore + bandeja",
+      "price": "R$ 69,99",
+      "lines": [
+        "Figuras: R$ 14,99 cada",
+        "Bandeja: R$ 25,00"
+      ],
+      "note": "Também tem biscoito de gengibre. Peça foto pela DM.",
+      "cta": "Encomende pela DM"
+    }
+  ]
+}

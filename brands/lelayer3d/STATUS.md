@@ -33,3 +33,7 @@
   (mãos montando na bandeja, vitrine das peças com R$ 14,99, combinações, embalagem) + card final com preços confirmados e "Encomende pela DM".
   Sem áudio (música no app). Vídeos originais vieram 576×1024 do WhatsApp: pedir os arquivos originais do celular (mais nitidez).
 - Ainda pendente: prazo de encomenda para o Natal (não mencionado no reel) e WhatsApp.
+- Carrossel catálogo `posts/2026-11-30-conjunto-natal-carrossel/` (template `Lelayer-PhotoSlide`): capa + 6 figuras + bandeja + combinações + preços.
+  Feito a partir da ideia da arte que a namorada do Gabriel gerou no ChatGPT (NÃO usada: peças da IA diferentes das reais).
+  Faltam fotos individuais de boneco de neve (usado recorte) e biscoito de gengibre (só citado em texto). Pedir fotos dessas duas peças.
+- Gabriel tem uma arte institucional "Suas ideias em forma real" com o logo em alta: pedir esse arquivo de logo.
