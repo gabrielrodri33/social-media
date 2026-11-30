@@ -1,0 +1,9 @@
+{
+  "query": "lentes de resina perto de mim",
+  "heads": ["Alguém buscou agora:", "E clicou no seu anúncio.", "Se cair numa página lenta e confusa…", "…ou numa página feita para virar conversa."],
+  "highlights": ["buscou agora:", "clicou", "lenta e confusa…", "virar conversa."],
+  "bounce": "← Voltou para a busca",
+  "finalTitle": "O anúncio traz o clique. A página transforma em conversa.",
+  "finalHighlight": "A página transforma em conversa.",
+  "cta": "Fale com a Nexora · link na bio"
+}

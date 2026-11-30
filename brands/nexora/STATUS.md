@@ -1,15 +1,92 @@
 # Nexora: status e memória
 
 ## Onde estamos (2026-11-26)
-- Gestão do Instagram migrou para este repositório. Antes, os criativos ficavam em `lp-nexora/criativos/`
-  (só um teste técnico não aprovado, `NexoraOdonto`, feed 4:5, 13 s).
+- Perfil @mkt.nexora. Gestão do Instagram feita só neste repositório.
+- `lp-nexora/criativos/` foi **removido** do repo da LP (2026-11-26). O teste técnico `NexoraOdonto`
+  continua no histórico git do lp-nexora, se precisar consultar.
 - Kit do logo copiado de `lp-nexora/nexora-brand` (somente leitura).
-- Template novo: `Nexora-StatementCard` (feed 4:5), validado com o logo oficial. Ainda sem post aprovado.
+- Templates: `Nexora-Reel` (1080×1920, cenas com texto animado, sincroniza com a voz), `Nexora-Slide` (carrossel 1080×1350),
+  `Nexora-StatementCard` (card 1080×1350), `Nexora-Story` (1080×1920 com área livre para figurinha).
+- Semana 1 (30/11 a 06/12) **produzida** em `posts/`: 4 reels, 2 carrosséis, 1 card, 7 stories. Status: draft.
+  Reels renderizados **sem narração** (chave do ElevenLabs ainda não configurada). Voz escolhida: `F6z5r8W1ZxTsvUyVlvpG`.
+
+## Frequência (decidida em 2026-11-26)
+1 post de feed por dia (alternando reel e criativo/foto/carrossel) + 1 story por dia.
+(Revisada em 2026-11-26: antes era 2 feed + 1 reel + 2 stories por dia para Nexora e VELPORA.)
 
 ## Pendências
-- [ ] Definir @ do Instagram, pilares de conteúdo e frequência da Nexora (não há briefing formal como o da VELPORA).
-- [ ] Decidir se `lp-nexora/criativos/` é removido do repo da LP ou fica como histórico.
-- [ ] Voz ElevenLabs pt-BR.
+- [ ] **Reel Black Friday (27/11)**: template novo `Nexora-Promo` (12 s). Antes de publicar, Gabriel confirma: R$ 2.500 é preço
+      real anterior; "1 dia útil" é cumprível; data de fim da oferta; o que inclui o calendário. Trilha sem licença comercial.
+- [ ] **Drive 30/11 (2026-11-26):** subiram capa, criativo, story e LEGENDA.txt (versão com fotos). **O MP4 (9,1 MB) não subiu:**
+      a ferramenta do Drive aceita ~3 MB por envio. Rascunhos antigos foram para a lixeira. Gabriel decide como subir o reel.
+- [ ] **Gabriel decide o uso do criativo estático de 30/11** (revisor-copy): substitui o reel no feed, vai para outro dia
+      (com legenda própria) ou é peça de anúncio/story. Regra atual: 1 feed por dia.
+- [ ] **30/11 refeito em 2026-11-26** (Gabriel achou o reel fraco): reel com 6 fotos Unsplash (sem rosto), véu navy, narração e
+      trilha; + criativo estático 1080×1350 (`Nexora-PhotoCard`, arquivo `criativo.md`). Aguardando o Gabriel aprovar o
+      visual ANTES de passar pelos revisores (decisão: revisão só depois do ok visual do Gabriel).
+- [ ] **Licença ElevenLabs:** voz (Eric, premade, escolhida pelo Gabriel) e trilha (sound-generation) gerados no plano GRATUITO, que não tem
+      licença comercial. Para publicar: plano pago (libera também a voz Samuel, a preferida). Amostras em assets/audio/amostras/ (Brian, Eric, Daniel).
+- [x] 30/11 (cadeira-parada): bloqueio resolvido (link da bio → WhatsApp). Copy e visual **APROVADOS** em 2026-11-26;
+      no Drive como RASCUNHO- (reel sem narração). Aguardando aprovação do Gabriel.
+- [ ] Aplicar nos outros dias da semana o que foi corrigido em 30/11 (achado do revisor-copy): 02/12 legenda com
+      "Chama no WhatsApp" → "Chame"; 04/12 e 06/12 botão "Link na bio" → WhatsApp explícito ("Chame no WhatsApp").
+- [ ] Narração: conta ElevenLabs gratuita (402). Plano pago ou outra voz.
+- [ ] **Drive fora do fluxo:** 01/12 subiu (30/11 já substituído pela versão aprovada) ao Drive (RASCUNHO-) ANTES da aprovação dos revisores. Manter como
+      rascunho e substituir depois de aprovados. Daqui em diante: só sobe com APROVADO dos dois revisores.
+- [ ] **Re-renderizar os feeds da semana 1 no padrão 1080×1350** (os carrosséis de 01/12 e 03/12 e o card de 05/12
+      foram gerados em 1080×1440 antes do padrão; os templates já estão corrigidos). Reels e stories não mudam.
+      No Drive, a substituir: 01/12 (carrossel em 1080×1440). 30/11 já está na versão aprovada. 02/12 a 06/12 não subiram:
+      geração interrompida pelo Gabriel em 2026-11-26, aguardando ordem para continuar.
+- [ ] Gabriel aprovar os 14 criativos da semana 1 (Drive, prefixo RASCUNHO-).
+- [ ] Montar templates: reel com legenda na tela, carrossel educativo, card, story.
+- [ ] Pilares de conteúdo da Nexora (não há briefing formal como o da VELPORA).
+- [ ] Chave do ElevenLabs no ambiente cloud **social-media** (Network secrets, host api.elevenlabs.io, header xi-api-key).
+      Depois: `node scripts/tts.mjs nexora <dia>` + render de novo nos 4 reels.
 
 ## Decisões
-- 2026-11-26: criativos da Nexora passam a ser produzidos aqui, no estúdio único.
+- 2026-11-27: **Higgsfield não está mais disponível** (Gabriel). Não há ferramenta para gerar pessoa/apresentador realista com
+  lip sync. Vídeo com apresentador = gravação real (celular) editada no Remotion.
+- 2026-11-26: modelos dos revisores validados contra a volta 1 do dia 30/11: revisor-copy em medium deixou passar a
+  promessa "coloca sua clínica" → fica **opus/high**; revisor-visual em sonnet só pegou a pílula de 28 px depois do item
+  "medir TODA linha de texto" no checklist → fica **sonnet/medium** com esse item.
+- 2026-11-26: **o link da bio do @mkt.nexora leva ao WhatsApp** (Gabriel). Resolve a C1 do bloqueio de 30/11:
+  CTA "Link na bio" + ícone de WhatsApp é coerente; o revisor-copy pediu deixar o WhatsApp explícito na copy.
+- 2026-11-26: chave do ElevenLabs corrigida pelo Gabriel. Teste: **402 paid_plan_required**, a conta é gratuita e o plano
+  gratuito não usa vozes da biblioteca pela API (a voz da Nexora `F6z5r8W1ZxTsvUyVlvpG` é de biblioteca). Gabriel decide:
+  plano pago ou outra voz que a conta aceite. Reels seguem sem narração até lá.
+- 2026-11-26: revisão enxuta (custo): revisor-visual roda quando um template muda + amostra semanal; copy de toda peça
+  passa por check-post + revisor-copy; vários dias por rodada de revisor.
+- 2026-11-26: criativos da Nexora produzidos aqui, no estúdio único.
+- 2026-11-26: narração dos reels em pt-BR via ElevenLabs.
+- 2026-11-27: teste do plugin GrowKaz (bonecos de palito): `growkaz-stickman-studio/projects/nexora-cadeira-vazia/`
+  (27,8 s, 9:16 720p, voz Eric, trilha + SFX gerados, 1 cena 3D, logo PNG no fim). RASCUNHO no Drive (pasta `1UlbJ_ZWugsj8x79B8tP_3x-BZjE642p0`). Gabriel curtiu muito (2026-11-27).
+  Pendências para publicar: licença da voz (plano pago ElevenLabs), render em 1080p, aprovação do Gabriel.
+- 2026-11-27: comercial 12 s "preço riscado" (`posts/2026-11-27-black-friday-3d/`, template novo `Nexora-Strike3D`): Three.js
+  (R$ 2.500 metálico cortado por laser → explosão → R$ 500), voz Eric 1,2×, SFX gerados pelo GrowKaz em `assets/audio/sfx/`.
+  Narração escrita pela sessão. Status draft; aguardando o visual do Gabriel. Mesmas pendências: R$ 2.500 real, 1 dia útil, licença da voz.
+- 2026-11-27: carrossel do sócio refeito (`posts/2026-11-27-seguidores-pacientes/`): mesma ideia ("seguidor não paga tratamento"),
+  sem promessa de resultado (removidos "pacientes todos os dias", "ticket médio", "agenda com previsibilidade", gráfico subindo),
+  slide 6 de CTA para o WhatsApp + story com enquete. `Nexora-Slide` ganhou `items` (✕/✓/cartões com ícone), `note` e `art: 'chat'`.
+- 2026-11-27: criativo estático "O paciente chamou às 9h. A clínica respondeu às 15h." (`posts/2026-11-28-recepcao-whatsapp/`),
+  tema novo (recepção / tempo de resposta). Template novo `Nexora-ChatCard` (texto + celular com conversa genérica, sem interface de terceiro).
+- 2026-11-27: criativo estático "Perguntaram 'quanto custa?'. Não responda só com o preço." (`posts/2026-11-29-quanto-custa/`),
+  par do 9h × 15h (sáb = problema, dom = solução). `Nexora-ChatCard`: selo `tone: good|bad`, celular mais alto, fonte menor com 5+ mensagens.
+  PNG do 28/11 no Drive substituído pela versão nova do template (antigo foi para a lixeira).
+- 2026-11-28: carrossel "seguidores × pacientes" publicado no perfil em 1:1 → o grid 3:4 cortou o texto (Gabriel: não refazer).
+  Regra nova: `SAFE.feedGrid` (margem 135 px) em post único e capa de carrossel; ChatCard ajustado. Publicar carrossel sempre em 4:5.
+  Story do dia 28 (enquete "quanto tempo a recepção leva para responder?") feito na pasta 2026-11-28-recepcao-whatsapp.
+- Perfil: bio atual diz "Transformamos negócios em resultados 🚀" e "Marketing & Growth" (genérico, contradiz "sem promessa milagrosa"). Sugerir bio nova.
+- 2026-11-28: posts do dia = feed 9h × 15h (re-render com margem de grid) + story enquete + reel animado `Nexora-ChatReel`
+  (`posts/2026-11-28-recepcao-reel/`, 14 s, sem voz; música entra no app pela biblioteca liberada do Instagram = sem problema de licença).
+  Drive atualizado em 2026-11-28: feed (margem nova), story e legenda na pasta do dia; reel na pasta 2026-11-28-recepcao-reel.
+- 2026-11-28: Gabriel pediu para APAGAR os 3 posts do dia sobre recepção (feed 9h × 15h, reel, story): pastas removidas do repo
+  e do Drive (lixeira). O dia 28 passa a ser sobre tráfego / landing page. "Quanto custa?" (29/11) continua. Templates ChatCard/ChatReel ficam.
+- 2026-11-28: dia refeito sobre tráfego/landing: feed `Nexora-CompareCard` (página confusa × landing), reel `Nexora-FunnelReel`
+  (busca → anúncio → página confusa/volta × landing → WhatsApp), story quiz. Telas genéricas em `studio/src/brands/nexora/Screens.tsx`.
+- 2026-11-28 (data do Gabriel): reel "cadeira parada" PUBLICADO no dia anterior (informado pelo Gabriel; falta o link em published_url).
+- 2026-11-28: reel animado narrado do dia 29 "quanto custa?" (`/video-animado`, projeto nexora-quanto-custa, 30 s 1080p).
+  Defeito do plugin: expressão 'worried'/'sad' no bigFace sai com sobrancelha de bravo; usar 'thinking' para dúvida.
+- 2026-11-30 (pedido no dia 29): posts de 30/11 = carrossel Google Maps adiantado de 01/12 (pasta renomeada para 2026-11-30-google-maps,
+  re-renderizado no padrão atual) + story existente + reel narrado novo `posts/2026-11-30-google-maps-reel/` (Nexora-Reel, voz Eric).
+  A semana anda um dia: 01/12 fica livre. Drive: pastas novas 2026-11-30-google-maps e -reel; a antiga 2026-12-01-google-maps foi para a lixeira.
+  Trilha do Nexora-Reel baixada para 0,06 sob voz. Foto "pino-mapa.jpg" tem logo do Google Maps: não usar.

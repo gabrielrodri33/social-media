@@ -1,0 +1,51 @@
+{
+  "scenes": [
+    {
+      "text": "Alguém procura “dentista perto de mim”…",
+      "highlight": "dentista perto de mim”…",
+      "eyebrow": "GOOGLE MAPS",
+      "photo": "assets/nexora/unsplash/celular-bokeh.jpg",
+      "focus": "35% 50%"
+    },
+    {
+      "text": "A sua clínica aparece?",
+      "highlight": "aparece?",
+      "photo": "assets/nexora/unsplash/recepcao-moderna.jpg",
+      "focus": "50% 50%"
+    },
+    {
+      "text": "3 critérios: relevância, distância e proeminência.",
+      "highlight": "3 critérios:",
+      "sub": "Fonte: ajuda do Perfil da Empresa no Google",
+      "photo": "assets/nexora/unsplash/celular-preto.jpg",
+      "focus": "45% 45%"
+    },
+    {
+      "text": "Relevância: categoria, serviços e horários certos.",
+      "highlight": "Relevância:",
+      "photo": "assets/nexora/unsplash/consultorio-roxo.jpg",
+      "focus": "45% 55%"
+    },
+    {
+      "text": "Distância: deixe claro onde você atende.",
+      "highlight": "Distância:",
+      "photo": "assets/nexora/unsplash/sala-espera-azul.jpg",
+      "focus": "50% 50%"
+    },
+    {
+      "text": "Proeminência: avaliações reais, respondidas, e fotos de verdade.",
+      "highlight": "Proeminência:",
+      "photo": "assets/nexora/unsplash/consultorio-monitor.jpg",
+      "focus": "40% 55%"
+    },
+    {
+      "text": "O que está tirando sua clínica do mapa?",
+      "highlight": "do mapa?",
+      "button": "Chame no WhatsApp",
+      "sub": "Link na bio.",
+      "photo": "assets/nexora/unsplash/consultorio.jpg",
+      "focus": "50% 50%"
+    }
+  ],
+  "musicSrc": "assets/nexora/audio/trilha-01.mp3"
+}

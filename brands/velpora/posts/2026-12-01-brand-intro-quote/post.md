@@ -6,6 +6,7 @@ format: feed
 pillar: brand-awareness
 composition: Velpora-QuoteCard
 frame: 59
+drive_folder: 1NHQulve8zXZQwkZbsD_U9FEyH3qJ79sa
 published_url:
 ---
 
@@ -33,6 +34,8 @@ Care Beyond Expectations. Follow along, we're just getting started.
 
 ## Notas de aprovação
 - 2026-11-26: rascunho criado. Sem logo (arquivo oficial pendente). Aguardando aprovação do Gabriel.
+
+## Revisões
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

@@ -1,0 +1,84 @@
+{
+  "clips": [
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/videos/video-37.mp4",
+      "from": 0.6,
+      "dur": 2.4,
+      "title": "Monte o seu conjunto de Natal"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/videos/video-37.mp4",
+      "from": 6.6,
+      "dur": 1.8,
+      "title": "Monte o seu conjunto de Natal"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/videos/video-37.mp4",
+      "from": 10.8,
+      "dur": 2.6,
+      "title": "Monte o seu conjunto de Natal"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/videos/video-14.mp4",
+      "from": 12.4,
+      "dur": 1.5,
+      "label": "Papai Noel",
+      "sub": "R$ 14,99"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/videos/video-17.mp4",
+      "from": 11.0,
+      "dur": 1.5,
+      "label": "Rena",
+      "sub": "R$ 14,99"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/videos/video-04.mp4",
+      "from": 7.0,
+      "dur": 1.5,
+      "label": "Pinguim",
+      "sub": "R$ 14,99"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/videos/video-10.mp4",
+      "from": 9.0,
+      "dur": 1.5,
+      "label": "Urso polar",
+      "sub": "R$ 14,99"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/videos/video-07.mp4",
+      "from": 9.5,
+      "dur": 1.5,
+      "label": "Árvore",
+      "sub": "R$ 14,99"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/videos/video-23.mp4",
+      "from": 10.0,
+      "dur": 2.4,
+      "label": "Do seu jeito",
+      "sub": "bandeja rosa ou marrom"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/videos/video-26.mp4",
+      "from": 9.0,
+      "dur": 2.0,
+      "label": "Combine as peças"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/videos/video-43.mp4",
+      "from": 7.0,
+      "dur": 2.8
+    }
+  ],
+  "endTitle": "Conjunto de Natal impresso em 3D",
+  "endLines": [
+    "Figuras: R$ 14,99 cada",
+    "Bandeja: R$ 25,00",
+    "Conjunto completo: R$ 69,99"
+  ],
+  "cta": "Encomende pela DM",
+  "handle": "@le.layer3d",
+  "endDur": 4
+}

@@ -7,20 +7,29 @@ _Atualize ao fim de cada sessão. Decisões sempre com data._
 - Estúdio Remotion configurado com a paleta e as fontes oficiais.
 - Primeiro template: `Velpora-QuoteCard` (feed 1080×1440). Primeiro rascunho: `posts/2026-12-01-brand-intro-quote/`.
 
-## Bloqueios (sem isso não dá para avançar além de posts tipográficos)
-1. **Logo oficial** (SVG ou PNG em alta, versões clara/escura e símbolo para a foto de perfil).
-2. **Fonte das fotos e vídeos.** Remotion não gera fotografia. Definir: banco de imagens licenciado
-   (ex.: Pexels/Unsplash, conferir licença), produção própria, ou geração por IA (só para lifestyle,
-   **nunca** para representar produto vendido).
-3. **Produtos aprovados** (para semanas 3 e 4). Sem produto, semana 3 vira só educativo.
-4. **@velpora.pet** disponível? Loja Shopify no ar? Política de frete (destaque SHIPPING)?
-5. **Voz ElevenLabs** (en-US): escolher a voz e liberar a chave da API.
+## Frequência (decidida em 2026-11-26)
+1 post de feed por dia (alternando reel e criativo/foto/carrossel) + 1 story por dia. Substitui a tabela do briefing §9.
+(Revisada em 2026-11-26: antes era 2 feed + 1 reel + 2 stories por dia para Nexora e VELPORA.)
+
+## Pendências
+1. **Arquivo de produção do logo oficial.** O desenho está aprovado (imagem de referência), mas é raster
+   1536×1024 com capas juntas, sem fundo transparente. Precisa de SVG ou PNG transparente.
+2. **Cores do logo vs. paleta oficial** e **uso do ®** (ver BRAND.md): sem resposta ainda.
+3. **Loja e produtos**: loja sendo finalizada, produtos entrando em breve. Até lá: nada de produto nem preço nas artes.
+4. **Troca do @** para velpora.usa.
+5. Fotos lifestyle: **Unsplash, só fotos sem rosto** (decidido em 2026-11-26). Falta a access key no ambiente social-media.
+6. Voz ElevenLabs: adiada.
 
 ## Decisões
 - 2026-11-26: copy pública 100% en-US; conversa interna em pt-BR.
+- 2026-11-26: voz da VELPORA fica para depois.
 - 2026-11-26: destaque REVIEWS fica vazio/oculto até existirem avaliações reais de clientes.
+- 2026-11-26: posts arquivados no Google Drive, `Social Media/Velpora/Posts/` (ver DRIVE.md).
+  Rascunho do primeiro post já está lá com prefixo RASCUNHO-.
 
 ## Próximos passos
+- [ ] Gabriel aprovar o plano da semana 1 (30/11 a 06/12) em `calendar.md`.
+- [ ] Gabriel: significado do nome VELPORA (reel de 02/12) e fonte das imagens lifestyle (reels de 30/11, 04/12, 06/12).
 - [ ] Aprovar (ou ajustar) o QuoteCard e a copy do primeiro post.
-- [ ] Montar templates da semana 1: apresentação da marca (reel), "the meaning of VELPORA", 3 linhas (carrossel).
+- [ ] Montar templates da semana 1: reel de texto na tela, carrossel, story de enquete.
 - [ ] Capas de destaque (precisam do logo/símbolo).
