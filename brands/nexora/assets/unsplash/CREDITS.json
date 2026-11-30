@@ -97,5 +97,32 @@
     "license": "Unsplash License (https://unsplash.com/license)",
     "description": "blue couch beside green potted plant",
     "downloaded": "2026-11-27"
+  },
+  "celular-bokeh.jpg": {
+    "id": "tE-lZyyrR60",
+    "photographer": "Daniel Eliashevskyi",
+    "photographer_url": "https://unsplash.com/@deni_eliash?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/person-holding-black-smartphone-with-bokeh-lights-background-tE-lZyyrR60?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "person holding black smartphone with bokeh lights background",
+    "downloaded": "2026-11-30"
+  },
+  "consultorio-roxo.jpg": {
+    "id": "0gI0IXURDgo",
+    "photographer": "Ozkan Guner",
+    "photographer_url": "https://unsplash.com/@dentistozkanguner?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/a-dental-room-with-a-purple-chair-and-a-white-desk-0gI0IXURDgo?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "a dental room with a purple chair and a white desk",
+    "downloaded": "2026-11-30"
+  },
+  "consultorio-monitor.jpg": {
+    "id": "NUPZa4bbi_0",
+    "photographer": "Ozkan Guner",
+    "photographer_url": "https://unsplash.com/@dentistozkanguner?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/a-dental-room-with-a-chair-and-a-monitor-NUPZa4bbi_0?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "a dental room with a chair and a monitor",
+    "downloaded": "2026-11-30"
   }
 }

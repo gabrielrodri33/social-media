@@ -86,3 +86,7 @@
 - 2026-11-28 (data do Gabriel): reel "cadeira parada" PUBLICADO no dia anterior (informado pelo Gabriel; falta o link em published_url).
 - 2026-11-28: reel animado narrado do dia 29 "quanto custa?" (`/video-animado`, projeto nexora-quanto-custa, 30 s 1080p).
   Defeito do plugin: expressão 'worried'/'sad' no bigFace sai com sobrancelha de bravo; usar 'thinking' para dúvida.
+- 2026-11-30 (pedido no dia 29): posts de 30/11 = carrossel Google Maps adiantado de 01/12 (pasta renomeada para 2026-11-30-google-maps,
+  re-renderizado no padrão atual) + story existente + reel narrado novo `posts/2026-11-30-google-maps-reel/` (Nexora-Reel, voz Eric).
+  A semana anda um dia: 01/12 fica livre. Pasta antiga do Drive (2026-12-01-google-maps) tem renders antigos: substituir ao subir.
+  Trilha do Nexora-Reel baixada para 0,06 sob voz. Foto "pino-mapa.jpg" tem logo do Google Maps: não usar.

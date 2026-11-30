@@ -36,7 +36,8 @@ Status: idea · draft · approved · published · Frequência: 1 feed/dia (alter
 | Data | Formato | Pilar | Post | Status |
 |---|---|---|---|---|
 | 2026-11-30 | reel + story | dor | [cadeira-parada](posts/2026-11-30-cadeira-parada/post.md) | published (Gabriel, publicado em 2026-11-27; link a registrar) |
-| 2026-12-01 | carrossel + story | educação | [google-maps](posts/2026-12-01-google-maps/post.md) | draft |
+| 2026-11-30 | carrossel + story (adiantado de 01/12) | educação | [google-maps](posts/2026-11-30-google-maps/post.md) | draft |
+| 2026-11-30 | reel narrado Google Maps (voz Eric) | educação | [google-maps-reel](posts/2026-11-30-google-maps-reel/post.md) | draft |
 | 2026-12-02 | reel + story | posicionamento | [garantia-pacientes](posts/2026-12-02-garantia-pacientes/post.md) | draft |
 | 2026-12-03 | carrossel + story | educação | [impulsionar-vs-google](posts/2026-12-03-impulsionar-vs-google/post.md) | draft |
 | 2026-12-04 | reel + story | método | [como-funciona](posts/2026-12-04-como-funciona/post.md) | draft |

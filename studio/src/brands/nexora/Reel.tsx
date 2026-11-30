@@ -88,7 +88,7 @@ export const Reel: React.FC<ReelProps> = (p) => {
         <NexoraLogo variant="logo" theme="dark" height={96} />
       </div>
       {p.audioSrc && <Audio src={staticFile(p.audioSrc)} />}
-      {p.musicSrc && <Audio src={staticFile(p.musicSrc)} loop volume={p.audioSrc ? 0.12 : 0.35} />}
+      {p.musicSrc && <Audio src={staticFile(p.musicSrc)} loop volume={p.audioSrc ? 0.06 : 0.35} />}
     </AbsoluteFill>
   );
 };
