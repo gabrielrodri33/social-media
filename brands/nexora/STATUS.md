@@ -88,5 +88,5 @@
   Defeito do plugin: expressão 'worried'/'sad' no bigFace sai com sobrancelha de bravo; usar 'thinking' para dúvida.
 - 2026-11-30 (pedido no dia 29): posts de 30/11 = carrossel Google Maps adiantado de 01/12 (pasta renomeada para 2026-11-30-google-maps,
   re-renderizado no padrão atual) + story existente + reel narrado novo `posts/2026-11-30-google-maps-reel/` (Nexora-Reel, voz Eric).
-  A semana anda um dia: 01/12 fica livre. Pasta antiga do Drive (2026-12-01-google-maps) tem renders antigos: substituir ao subir.
+  A semana anda um dia: 01/12 fica livre. Drive: pastas novas 2026-11-30-google-maps e -reel; a antiga 2026-12-01-google-maps foi para a lixeira.
   Trilha do Nexora-Reel baixada para 0,06 sob voz. Foto "pino-mapa.jpg" tem logo do Google Maps: não usar.
