@@ -42,3 +42,5 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | nexora/2026-12-01-impulsionar-vs-google | `17-EF2POyMhoP1v9HQ7j6NZ1PwP2e3mYe` |
 | nexora/2026-12-01-garantia-pacientes | `1fYIj4CjH3yHj13pdg2UvXiM4CZGGOEAq` (capa e legenda; MP4 pelo Gabriel) |
 | lelayer3d/2026-11-30-conjunto-natal-carrossel | `18t12FsNwEflV9_TNjM8pj6Dy_amECTru` |
+| lelayer3d/2026-12-01-amigo-secreto | `1J4OtDVhaJrS08gksvPyKSl943AD2zEHM` |
+| lelayer3d/2026-12-02-separado-ou-conjunto | `13e6MKyxZoT6qEUgGIju6UwK3VQYoxkhp` |
