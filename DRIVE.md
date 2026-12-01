@@ -24,8 +24,6 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 |---|---|
 | velpora/2026-12-01-brand-intro-quote | `1NHQulve8zXZQwkZbsD_U9FEyH3qJ79sa` |
 | nexora/2026-11-30-cadeira-parada | `1tOO9qeh5VWey3Ew-eqxYMjvzAPALHqyn` |
-| nexora/2026-12-02-garantia-pacientes | `1qzOBJS3luTGgJUNe70PkrLe5tzOO0T_0` |
-| nexora/2026-12-03-impulsionar-vs-google | `1lJAVAJcm7dSj07anA3baDAxT28Oi5vGN` |
 | nexora/2026-12-04-como-funciona | `1x18qErPM36dIiclm2t6ALnzrec0klTrY` |
 | nexora/2026-12-05-contas-no-nome | `1W2FHPcNbVW9rlDqhfbgVkP6jDW85LPYa` |
 | nexora/2026-12-06-agenda-janeiro | `1eteYz7IU_n_hibds4aCbf5ZoMuu1VlLb` |
@@ -41,4 +39,6 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | nexora/2026-11-29-quanto-custa | `1osjeI3c4LLVt0QL8CMmaWs4Cg9Ifz6TK` |
 | nexora/2026-11-30-google-maps | `1mDBc0Qvt53me48HA9Hm0b7SyHBtoFuGA` |
 | nexora/2026-11-30-google-maps-reel | `1Hq_HuXjEibEWdirL9DSJ_pzA4Ec2F3Pq` (capa e legenda; MP4 pelo Gabriel) |
+| nexora/2026-12-01-impulsionar-vs-google | `17-EF2POyMhoP1v9HQ7j6NZ1PwP2e3mYe` |
+| nexora/2026-12-01-garantia-pacientes | `1fYIj4CjH3yHj13pdg2UvXiM4CZGGOEAq` (capa e legenda; MP4 pelo Gabriel) |
 | lelayer3d/2026-11-30-conjunto-natal-carrossel | `18t12FsNwEflV9_TNjM8pj6Dy_amECTru` |

@@ -6,7 +6,7 @@ format: reel
 pillar: posicionamento
 composition: Nexora-Reel
 frame: 40
-drive_folder: 1qzOBJS3luTGgJUNe70PkrLe5tzOO0T_0
+drive_folder: 1fYIj4CjH3yHj13pdg2UvXiM4CZGGOEAq
 published_url:
 ---
 

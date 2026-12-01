@@ -92,4 +92,4 @@
   Trilha do Nexora-Reel baixada para 0,06 sob voz. Foto "pino-mapa.jpg" tem logo do Google Maps: não usar.
 - 2026-12-01: posts do dia = carrossel "impulsionar × Google" (adiantado de 03/12) + story quiz + reel "garantia de pacientes"
   (adiantado de 02/12, agora com voz Eric, fotos novas e trilha). Pastas renomeadas para 2026-12-01-*. 02 e 03/12 ficaram livres.
-  No Drive ainda existem as pastas antigas 2026-12-02-garantia-pacientes e 2026-12-03-impulsionar-vs-google (renders velhos): trocar ao subir.
+  Drive: pastas novas 2026-12-01-*; as antigas 2026-12-02/03 foram para a lixeira.

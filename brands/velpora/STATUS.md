@@ -33,3 +33,4 @@ _Atualize ao fim de cada sessão. Decisões sempre com data._
 - [ ] Aprovar (ou ajustar) o QuoteCard e a copy do primeiro post.
 - [ ] Montar templates da semana 1: reel de texto na tela, carrossel, story de enquete.
 - [ ] Capas de destaque (precisam do logo/símbolo).
+- 2026-12-01: post brand-intro-quote re-renderizado em 1080×1350 (padrão atual, margem de grid) e substituído no Drive (o antigo 1080×1440 foi para a lixeira).
