@@ -44,3 +44,5 @@ Dezembro é a janela de **presente de Natal**: como é sob encomenda, o post mai
 |---|---|---|---|
 | 2026-11-29 | reel montagem (vídeos reais do Natal, sem voz, música no app) | [natal-montagem](posts/2026-11-29-natal-montagem/post.md) | published (Gabriel, até 2026-12-01; link a registrar) |
 | 2026-11-30 | carrossel catálogo de Natal (10 slides, fotos reais, preços) | [conjunto-natal-carrossel](posts/2026-11-30-conjunto-natal-carrossel/post.md) | published (Gabriel, até 2026-12-01; link a registrar) |
+| 2026-12-01 | carrossel "amigo secreto até R$ 15" (3 slides) | [amigo-secreto](posts/2026-12-01-amigo-secreto/post.md) | draft |
+| 2026-12-02 | card "separado ou conjunto?" (R$ 84,96 × R$ 69,99) | [separado-ou-conjunto](posts/2026-12-02-separado-ou-conjunto/post.md) | draft |

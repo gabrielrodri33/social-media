@@ -1,0 +1,70 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": {
+        "src": "assets/lelayer3d/2026-11-26-natal/fotos/pinguim-01.jpg",
+        "fx": 0.4875,
+        "fy": 0.556,
+        "zoom": 1.25
+      },
+      "eyebrow": "AMIGO SECRETO",
+      "title": "Até R$ 15? Tá resolvido.",
+      "sub": "Figuras de Natal impressas em 3D por R$ 14,99."
+    },
+    {
+      "kind": "grid",
+      "eyebrow": "ESCOLHA A SUA",
+      "title": "R$ 14,99 cada",
+      "tiles": [
+        {
+          "src": "assets/lelayer3d/2026-11-26-natal/fotos/noel-01.jpg",
+          "fx": 0.465,
+          "fy": 0.523,
+          "zoom": 1.28,
+          "label": "Papai Noel"
+        },
+        {
+          "src": "assets/lelayer3d/2026-11-26-natal/fotos/rena-01.jpg",
+          "fx": 0.469,
+          "fy": 0.483,
+          "zoom": 1.58,
+          "label": "Rena"
+        },
+        {
+          "src": "assets/lelayer3d/2026-11-26-natal/fotos/arvore-01.jpg",
+          "fx": 0.495,
+          "fy": 0.525,
+          "zoom": 1.11,
+          "label": "Árvore"
+        },
+        {
+          "src": "assets/lelayer3d/2026-11-26-natal/fotos/pinguim-01.jpg",
+          "fx": 0.4875,
+          "fy": 0.556,
+          "zoom": 1.0,
+          "label": "Pinguim"
+        },
+        {
+          "src": "assets/lelayer3d/2026-11-26-natal/fotos/urso-polar-02.jpg",
+          "fx": 0.483,
+          "fy": 0.481,
+          "zoom": 1.16,
+          "label": "Ursinho polar"
+        }
+      ],
+      "tileText": "Também:\nboneco de neve\ne biscoito"
+    },
+    {
+      "kind": "prices",
+      "eyebrow": "AMIGO SECRETO",
+      "title": "Um presente diferente, feito em impressão 3D.",
+      "price": "R$ 14,99",
+      "lines": [
+        "Cada figura de Natal",
+        "Bandeja à parte: R$ 25,00"
+      ],
+      "cta": "Encomende pela DM"
+    }
+  ]
+}

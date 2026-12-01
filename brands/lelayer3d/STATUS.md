@@ -41,3 +41,5 @@
 
 ## 2026-12-01
 - PUBLICADOS (informado pelo Gabriel): carrossel de Natal, reel de montagem e um criativo institucional "Suas ideias em forma real" (fixado; feito fora daqui).
+- Produzidos: carrossel "amigo secreto" (01/12) e card "separado ou conjunto?" (02/12). PhotoSlide ganhou kinds `grid` e `bundle`.
+  Pedir ao cunhado: prazo de encomenda do Natal, WhatsApp, fotos de outras peças (não natalinas), foto do boneco de neve e do biscoito.
