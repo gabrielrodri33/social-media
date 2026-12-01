@@ -38,3 +38,6 @@
   Ajustes do Gabriel (2026-11-30): capa com conjunto de 4 peças, rena e urso reenquadrados, slide do boneco removido (sem foto individual),
   slide de combinações com 1 foto (vista de cima da coleção). Ficou com 9 slides. Pedir fotos individuais de boneco de neve e biscoito.
 - Gabriel tem uma arte institucional "Suas ideias em forma real" com o logo em alta: pedir esse arquivo de logo.
+
+## 2026-12-01
+- PUBLICADOS (informado pelo Gabriel): carrossel de Natal, reel de montagem e um criativo institucional "Suas ideias em forma real" (fixado; feito fora daqui).
