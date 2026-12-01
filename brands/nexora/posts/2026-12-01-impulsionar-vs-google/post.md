@@ -1,6 +1,6 @@
 ---
 brand: nexora
-date: 2026-12-03
+date: 2026-12-01
 status: draft
 format: carousel
 pillar: educacao

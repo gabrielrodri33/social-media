@@ -1,6 +1,6 @@
 ---
 brand: nexora
-date: 2026-12-02
+date: 2026-12-01
 status: draft
 format: reel
 pillar: posicionamento
@@ -41,9 +41,12 @@ Uma cena por linha de `voice.txt` (narração pt-BR, voz em `../../voice.json`).
 3. Nosso trabalho é colocar sua clínica na frente de quem procura o tratamento e gerar conversas no WhatsApp.
 4. Virar avaliação depende também do atendimento, do preço e da agenda.
 5. A gente ajuda nisso também. Promessa milagrosa, não.
-6. Marketing odontológico sem promessa milagrosa. [botão: Fale com a Nexora]
+6. Nexora. Marketing odontológico sem promessa milagrosa. Fale com a gente no WhatsApp: o link está na bio. [botão: Chame no WhatsApp · Link na bio.]
 
-Capa: `render/*-capa.png` (frame da 1ª cena). Música: opcional, adicionar no app em volume baixo sob a narração.
+Voz Eric 1,15×; fotos Unsplash sem rosto (contrato-assinatura, luva-instrumentos, celular-preto, calendario-mesa, cadeira-laranja, cadeira-claraboia); trilha-01 baixa.
+Capa: `render/*-capa.png` (frame da 1ª cena).
+
+- **Voz e trilha sem licença comercial** (ElevenLabs gratuito). Marcar "AI info".
 
 ## Notas de aprovação
 - 2026-11-26: produzido. Aguardando aprovação do Gabriel.

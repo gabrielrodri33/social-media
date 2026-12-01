@@ -124,5 +124,32 @@
     "license": "Unsplash License (https://unsplash.com/license)",
     "description": "a dental room with a chair and a monitor",
     "downloaded": "2026-11-30"
+  },
+  "contrato-assinatura.jpg": {
+    "id": "QI6NLgN5XnM",
+    "photographer": "Jakub Żerdzicki",
+    "photographer_url": "https://unsplash.com/@jakubzerdzicki?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/man-signing-a-document-with-a-pen-QI6NLgN5XnM?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "Man signing a document with a pen",
+    "downloaded": "2026-12-01"
+  },
+  "calendario-mesa.jpg": {
+    "id": "r1CDF8HXgJY",
+    "photographer": "Road Ahead",
+    "photographer_url": "https://unsplash.com/@roadahead_2223?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/a-close-up-of-a-calendar-on-a-table-r1CDF8HXgJY?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "a close up of a calendar on a table",
+    "downloaded": "2026-12-01"
+  },
+  "luva-instrumentos.jpg": {
+    "id": "98eodnv1abo",
+    "photographer": "Katarzyna Zygnerska",
+    "photographer_url": "https://unsplash.com/@katasha?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/gloved-hand-holding-dental-examination-tools-98eodnv1abo?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "Gloved hand holding dental examination tools",
+    "downloaded": "2026-12-01"
   }
 }
