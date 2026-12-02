@@ -2,7 +2,7 @@
 brand: velpora
 date: 2026-12-02
 status: draft
-format: carousel
+format: feed
 pillar: brand-awareness
 composition: Velpora-Slide
 frame: 0
@@ -14,6 +14,9 @@ published_url:
 Semana 1 (apresentação): mostrar as 3 linhas da marca sem mostrar produto (adiantado de 03/12; o reel "What's in a name?" de 02/12 depende do significado do nome).
 
 ## Copy da arte
+Post único (escolha do Gabriel em 2026-12-02: só a capa). OUR BRAND · Three lines. One promise. [foto: gato dormindo na cama] · Care Beyond Expectations.
+
+Carrossel completo guardado em `props.carrossel.json` (para outro dia):
 1. OUR BRAND · Three lines. One promise. [foto: gato dormindo na cama]
 2. VELPORA CARE · Care · CLEANING & HYGIENE · Everyday grooming and cleaning, made a little easier, for them and for you. [foto: cachorro sob toalha]
 3. VELPORA COMFORT · Comfort · COMFORT & LIVING · Cozy spots to rest, nap and feel right at home. [foto: cachorro na caminha]

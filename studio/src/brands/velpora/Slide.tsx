@@ -25,7 +25,7 @@ export const VelporaSlide: React.FC<VelporaSlideProps> = (p) => {
   return (
     <AbsoluteFill style={{background: V.cream, padding: `${SAFE.feed.top - 30}px ${x}px ${SAFE.feed.bottom - 30}px`, display: 'flex', flexDirection: 'column'}}>
       <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: SANS, fontWeight: 600, fontSize: 24, letterSpacing: 6, color: V.sage}}>
-        <span>{p.eyebrow ?? 'VELPORA'}</span><span>{p.index}/{p.total}</span>
+        <span>{p.eyebrow ?? 'VELPORA'}</span><span>{p.total > 1 ? `${p.index}/${p.total}` : ''}</span>
       </div>
       {p.photo && (
         <div style={{marginTop: 24, height: p.kind === 'cover' ? 600 : 640, borderRadius: 28, overflow: 'hidden', boxShadow: '0 20px 50px rgba(31,59,46,.18)'}}>

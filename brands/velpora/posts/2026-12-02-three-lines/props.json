@@ -1,14 +1,10 @@
 {
-  "slides": [
-    {"kind": "cover", "eyebrow": "OUR BRAND", "photo": "assets/velpora/unsplash/velpora-cat-bed.jpg", "focus": "60% 60%",
-     "title": "Three lines. One promise.", "emphasis": "One promise."},
-    {"kind": "line", "eyebrow": "VELPORA CARE", "photo": "assets/velpora/unsplash/velpora-dog-towel.jpg", "focus": "40% 45%",
-     "title": "Care", "sub": "CLEANING & HYGIENE", "body": "Everyday grooming and cleaning, made a little easier, for them and for you."},
-    {"kind": "line", "eyebrow": "VELPORA COMFORT", "photo": "assets/velpora/unsplash/velpora-dog-bed.jpg", "focus": "55% 75%",
-     "title": "Comfort", "sub": "COMFORT & LIVING", "body": "Cozy spots to rest, nap and feel right at home."},
-    {"kind": "line", "eyebrow": "VELPORA EVERYDAY", "photo": "assets/velpora/unsplash/velpora-walk.jpg", "focus": "55% 70%",
-     "title": "Everyday", "sub": "PET ACCESSORIES", "body": "Walks, trips and daily routines with essentials that just work."},
-    {"kind": "close", "eyebrow": "OUR PROMISE", "title": "Care beyond expectations.", "emphasis": "beyond expectations.",
-     "body": "Thoughtful essentials for happier pets. We're just getting started.", "cta": "Follow along"}
-  ]
+  "kind": "cover",
+  "eyebrow": "OUR BRAND",
+  "photo": "assets/velpora/unsplash/velpora-cat-bed.jpg",
+  "focus": "60% 60%",
+  "title": "Three lines. One promise.",
+  "emphasis": "One promise.",
+  "index": 1,
+  "total": 1
 }
