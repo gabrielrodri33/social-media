@@ -6,7 +6,7 @@ format: reel
 pillar: metodo
 composition: Nexora-Reel
 frame: 40
-drive_folder: 1x18qErPM36dIiclm2t6ALnzrec0klTrY
+drive_folder: 1aB6fgfDpvQoPESv5eoVrig0dZ0_8V_qh
 published_url:
 ---
 
