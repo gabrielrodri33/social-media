@@ -93,3 +93,6 @@
 - 2026-12-01: posts do dia = carrossel "impulsionar × Google" (adiantado de 03/12) + story quiz + reel "garantia de pacientes"
   (adiantado de 02/12, agora com voz Eric, fotos novas e trilha). Pastas renomeadas para 2026-12-01-*. 02 e 03/12 ficaram livres.
   Drive: pastas novas 2026-12-01-*; as antigas 2026-12-02/03 foram para a lixeira.
+- 2026-12-02: posts do dia = reel "como a Nexora trabalha" (adiantado de 04/12, voz + fotos) + card "contas no nome da clínica" (adiantado de 05/12) + story do card.
+  Sobra da semana planejada: só "agenda de janeiro" (06/12). Precisa de plano novo a partir de 03/12.
+  Fotos Unsplash rejeitadas hoje (não usar): laptop com gráfico "20% growth" (sugere resultado), jornal com rosto, monitor de bolsa, interface de SaaS com rostos.

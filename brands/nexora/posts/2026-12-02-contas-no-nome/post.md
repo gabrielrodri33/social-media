@@ -1,6 +1,6 @@
 ---
 brand: nexora
-date: 2026-12-05
+date: 2026-12-02
 status: draft
 format: feed
 pillar: posicionamento

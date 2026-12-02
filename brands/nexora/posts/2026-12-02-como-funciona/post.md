@@ -1,6 +1,6 @@
 ---
 brand: nexora
-date: 2026-12-04
+date: 2026-12-02
 status: draft
 format: reel
 pillar: metodo
@@ -47,6 +47,8 @@ Uma cena por linha de `voice.txt` (narração pt-BR, voz em `../../voice.json`).
 Capa: `render/*-capa.png` (frame da 1ª cena). Música: opcional, adicionar no app em volume baixo sob a narração.
 
 ## Notas de aprovação
+- 2026-12-02: adiantado de 04/12; ganhou voz Eric 1,15×, fotos Unsplash sem rosto (consultorio-roxo, celular-bokeh, caderno-anotacoes, recepcao-moderna, calendario-mesa, sala-espera-azul) e trilha baixa. CTA explícito para o WhatsApp.
+- **Voz e trilha sem licença comercial** (ElevenLabs gratuito). Marcar "AI info".
 - 2026-11-26: produzido. Aguardando aprovação do Gabriel.
 
 ## Revisões

@@ -40,8 +40,8 @@ Status: idea · draft · approved · published · Frequência: 1 feed/dia (alter
 | 2026-11-30 | reel narrado Google Maps (voz Eric) | educação | [google-maps-reel](posts/2026-11-30-google-maps-reel/post.md) | draft (no Drive; MP4 pelo Gabriel) |
 | 2026-12-01 | reel narrado (adiantado de 02/12; voz + fotos) | posicionamento | [garantia-pacientes](posts/2026-12-01-garantia-pacientes/post.md) | draft (no Drive; MP4 pelo Gabriel) |
 | 2026-12-01 | carrossel + story quiz (adiantado de 03/12) | educação | [impulsionar-vs-google](posts/2026-12-01-impulsionar-vs-google/post.md) | draft (no Drive) |
-| 2026-12-04 | reel + story | método | [como-funciona](posts/2026-12-04-como-funciona/post.md) | draft |
-| 2026-12-05 | card + story | posicionamento | [contas-no-nome](posts/2026-12-05-contas-no-nome/post.md) | draft |
+| 2026-12-02 | reel narrado (adiantado de 04/12; voz + fotos) | método | [como-funciona](posts/2026-12-02-como-funciona/post.md) | draft |
+| 2026-12-02 | card + story (adiantado de 05/12) | posicionamento | [contas-no-nome](posts/2026-12-02-contas-no-nome/post.md) | draft |
 | 2026-12-06 | reel + story | educação | [agenda-janeiro](posts/2026-12-06-agenda-janeiro/post.md) | draft |
 | 2026-11-27 | reel (oferta) | conversão | [black-friday](posts/2026-11-27-black-friday/post.md) | draft (aguardando Gabriel) |
 | 2026-11-27 | reel narrado (oferta) | conversão | [black-friday-spot](posts/2026-11-27-black-friday-spot/post.md) | draft (no Drive) |
