@@ -23,6 +23,7 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | Post | ID |
 |---|---|
 | velpora/2026-12-01-brand-intro-quote | `1NHQulve8zXZQwkZbsD_U9FEyH3qJ79sa` |
+| velpora/2026-12-02-three-lines | `1IwLJ-l2ykW2ugchLmAD7i0gjOjgBLNdX` |
 | nexora/2026-11-30-cadeira-parada | `1tOO9qeh5VWey3Ew-eqxYMjvzAPALHqyn` |
 | nexora/2026-12-02-como-funciona | `1aB6fgfDpvQoPESv5eoVrig0dZ0_8V_qh` (capa e legenda; MP4 pelo Gabriel) |
 | nexora/2026-12-02-contas-no-nome | `1FuWvlVtXJRkq1t2pIZOv93K0eI4fk22-` |

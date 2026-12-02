@@ -38,4 +38,4 @@ Público nos EUA: horários de publicação em **US Eastern (ET)**. Toda copy ab
 | Data | Formato | Pilar | Post | Status |
 |---|---|---|---|---|
 | 2026-12-01 | feed | Brand Awareness | [brand-intro-quote](posts/2026-12-01-brand-intro-quote/post.md) | draft |
-| 2026-12-02 | carrossel "Three lines. One promise." (5 slides) + story enquete | Brand Awareness | [three-lines](posts/2026-12-02-three-lines/post.md) | draft |
+| 2026-12-02 | feed único "Three lines. One promise." + story enquete (carrossel guardado) | Brand Awareness | [three-lines](posts/2026-12-02-three-lines/post.md) | draft (no Drive) |
