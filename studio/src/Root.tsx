@@ -2,6 +2,8 @@ import React from 'react';
 import {Composition, Folder} from 'remotion';
 import {FORMATS, FPS} from './shared/formats';
 import {QuoteCard} from './brands/velpora/QuoteCard';
+import {LineSlide} from './brands/velpora/LineSlide';
+import {PollStory} from './brands/velpora/PollStory';
 import {StatementCard} from './brands/nexora/StatementCard';
 import {Reel, calculateReelMetadata} from './brands/nexora/Reel';
 import {Slide} from './brands/nexora/Slide';
@@ -39,6 +41,10 @@ export const Root: React.FC = () => (
           footer: 'Care Beyond Expectations.',
         }}
       />
+      <Composition id="Velpora-LineSlide" component={LineSlide} durationInFrames={1} fps={FPS} {...FORMATS.feed}
+        defaultProps={{eyebrow: 'VELPORA CARE', title: 'Cleaning & Hygiene'}} />
+      <Composition id="Velpora-PollStory" component={PollStory} durationInFrames={1} fps={FPS} {...FORMATS.story}
+        defaultProps={{eyebrow: 'QUICK QUESTION', question: 'Which line are you most excited about?'}} />
     </Folder>
     <Folder name="Nexora">
       <Composition
