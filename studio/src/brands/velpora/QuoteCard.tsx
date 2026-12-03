@@ -19,7 +19,7 @@ export const QuoteCard: React.FC<QuoteCardProps> = ({eyebrow, quote, emphasis, f
     <AbsoluteFill style={{background: V.cream, padding: `${SAFE.feedGrid.top}px ${SAFE.feedGrid.x}px ${SAFE.feedGrid.bottom}px`}}>
       {/* moldura fina em sand */}
       <div style={{position: 'absolute', left: 44, right: 44, top: FEED_SQUARE.top + 10, bottom: FEED_SQUARE.bottom + 10, border: `2px solid ${V.sand}`, borderRadius: 6}} />
-      <div style={{fontFamily: SANS, fontWeight: 600, fontSize: 26, letterSpacing: 9, color: V.sage, opacity: o}}>{eyebrow}</div>
+      <div style={{fontFamily: SANS, fontWeight: 600, fontSize: 34, letterSpacing: 6, color: V.forest, opacity: 0.7 * o}}>{eyebrow}</div>
       <div style={{flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>
         <div style={{width: 64, height: 3, background: V.caramel, marginBottom: 44, opacity: o}} />
         <div style={{fontFamily: SERIF, fontWeight: 500, fontSize: 92, lineHeight: 1.12, letterSpacing: -1, color: V.forest,
@@ -33,7 +33,7 @@ export const QuoteCard: React.FC<QuoteCardProps> = ({eyebrow, quote, emphasis, f
           ) : quote}
         </div>
       </div>
-      <div style={{fontFamily: SANS, fontWeight: 500, fontSize: 28, letterSpacing: 2, color: V.forest, opacity: 0.75 * o}}>{footer}</div>
+      <div style={{fontFamily: SANS, fontWeight: 500, fontSize: 34, letterSpacing: 1, color: V.forest, opacity: 0.8 * o}}>{footer}</div>
     </AbsoluteFill>
   );
 };

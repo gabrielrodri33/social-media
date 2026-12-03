@@ -38,3 +38,4 @@ Público nos EUA: horários de publicação em **US Eastern (ET)**. Toda copy ab
 | Data | Formato | Pilar | Post | Status |
 |---|---|---|---|---|
 | 2026-12-01 | feed | Brand Awareness | [brand-intro-quote](posts/2026-12-01-brand-intro-quote/post.md) | draft |
+| 2026-12-03 | carousel + story | Brand Awareness | [three-lines-carousel](posts/2026-12-03-three-lines-carousel/post.md) | draft |

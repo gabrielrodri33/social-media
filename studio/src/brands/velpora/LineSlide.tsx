@@ -33,15 +33,15 @@ export const LineSlide: React.FC<LineSlideProps> = ({eyebrow, title, emphasis, s
   return (
     <AbsoluteFill style={{background: V.cream, padding: `${safe.top}px ${safe.x}px ${safe.bottom}px`}}>
       <div style={{position: 'absolute', left: 44, right: 44, top: FEED_SQUARE.top + 10, bottom: FEED_SQUARE.bottom + 10, border: `2px solid ${V.sand}`, borderRadius: 6}} />
-      <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: SANS, fontWeight: 600, fontSize: 24, letterSpacing: 8, color: V.sage}}>
+      <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: SANS, fontWeight: 600, fontSize: 34, letterSpacing: 4, color: V.forest, opacity: 0.7}}>
         <span>{eyebrow}</span>
-        {total > 1 && <span style={{letterSpacing: 3}}>{String(index).padStart(2, '0')} / {String(total).padStart(2, '0')}</span>}
+        {total > 1 && <span style={{letterSpacing: 2}}>{String(index).padStart(2, '0')} / {String(total).padStart(2, '0')}</span>}
       </div>
       <div style={{flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>
         {single && <Img src={staticFile(`assets/velpora/destaques/${badges[0]}.png`)} style={{width: 230, height: 230, marginBottom: 44}} />}
         {!single && <div style={{width: 64, height: 3, background: V.caramel, marginBottom: 40}} />}
         <Title title={title} emphasis={emphasis} size={single ? 76 : 100} />
-        {sub && <div style={{marginTop: 22, fontFamily: SANS, fontWeight: 600, fontSize: 26, letterSpacing: 6, color: V.caramel}}>{sub}</div>}
+        {sub && <div style={{marginTop: 22, fontFamily: SANS, fontWeight: 600, fontSize: 34, letterSpacing: 4, color: V.caramel}}>{sub}</div>}
         {body && <div style={{marginTop: 30, fontFamily: SANS, fontWeight: 400, fontSize: 34, lineHeight: 1.45, color: V.forest, opacity: 0.85, maxWidth: 820}}>{body}</div>}
         {badges.length > 1 && (
           <div style={{marginTop: 54, display: 'flex', gap: 28}}>
@@ -49,7 +49,7 @@ export const LineSlide: React.FC<LineSlideProps> = ({eyebrow, title, emphasis, s
           </div>
         )}
       </div>
-      {footer && <div style={{fontFamily: SANS, fontWeight: 500, fontSize: 26, letterSpacing: 2, color: V.forest, opacity: 0.75}}>{footer}</div>}
+      {footer && <div style={{fontFamily: SANS, fontWeight: 500, fontSize: 34, letterSpacing: 1, color: V.forest, opacity: 0.8}}>{footer}</div>}
     </AbsoluteFill>
   );
 };

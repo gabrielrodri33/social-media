@@ -17,8 +17,8 @@ Apresentar as 3 linhas da marca (CARE, COMFORT, EVERYDAY) antes de existir produ
 1. OUR BRAND · Three lines. *One promise.* · (ícones CARE, COMFORT, EVERYDAY) · Swipe to meet them →
 2. VELPORA CARE · Cleaning & Hygiene · FUR · PAWS · BATH TIME · Grooming and cleanup essentials for the little messes of everyday life with pets.
 3. VELPORA COMFORT · Comfort & Living · REST · NAPS · HOME · Softer places to rest, curl up and unwind, made to fit beautifully in your home.
-4. VELPORA EVERYDAY · Pet Accessories · WALKS · OUTINGS · TRAVEL · Everyday pieces for walks and adventures, as good-looking as they are practical.
-5. ONE PROMISE · Care *Beyond Expectations.* · Every piece chosen with intention: functional, beautiful and made for real routines. · Save this post. We're just getting started.
+4. VELPORA EVERYDAY · Pet Accessories · WALKS · OUTINGS · TRAVEL · Pieces for walks and adventures, as stylish as they are practical.
+5. ONE PROMISE · Care *Beyond Expectations.* · Every piece, chosen with intention: functional, beautiful and made for real routines. · Save this post. We're just getting started.
 
 ## Legenda
 Three lines, one promise.
@@ -31,10 +31,10 @@ Different routines, same standard: thoughtful essentials for dogs, cats and the 
 
 Which one are you most curious about? Tell us in the comments. 👇
 
-Save this post, and follow along. We're just getting started.
+Save this post and follow along. We're just getting started.
 
 ## Hashtags
-#velpora #petlifestyle #petcare #dogsofinstagram #catsofinstagram #doglovers #catlovers #petessentials
+#velpora #petlifestyle #petcare #doglife #catlife #petparents #doglovers #catlovers #petessentials
 
 ## Roteiro / narração
 (carrossel estático, 5 slides)
@@ -45,6 +45,9 @@ Save this post, and follow along. We're just getting started.
 - Os textos das linhas descrevem a intenção da linha, não produtos específicos (não há produto aprovado).
 
 ## Revisões
+2026-12-03 · revisor-copy · APROVADO · 0 (ajustes aplicados: vírgula da legenda, hashtags de nicho, story.md; sugestões aplicadas nos slides 4 e 5)
+2026-12-03 · revisor-visual · REPROVADO · 2 (texto pequeno < 34 px no LineSlide e no PollStory; corrigido)
+2026-12-03 · revisor-visual · APROVADO · 0 (2ª rodada; ajuste aplicado: rodapé do story 30 px acima)
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

@@ -11,7 +11,7 @@ export const PollStory: React.FC<PollStoryProps> = ({eyebrow, question, emphasis
   return (
     <AbsoluteFill style={{background: V.cream, padding: `${SAFE.story.top}px ${SAFE.story.x}px ${SAFE.story.bottom}px`}}>
       <div style={{position: 'absolute', inset: 44, border: `2px solid ${V.sand}`, borderRadius: 8}} />
-      <div style={{fontFamily: SANS, fontWeight: 600, fontSize: 28, letterSpacing: 9, color: V.sage}}>{eyebrow}</div>
+      <div style={{fontFamily: SANS, fontWeight: 600, fontSize: 36, letterSpacing: 6, color: V.forest, opacity: 0.7}}>{eyebrow}</div>
       <div style={{width: 64, height: 3, background: V.caramel, margin: '40px 0'}} />
       <div style={{fontFamily: SERIF, fontWeight: 500, fontSize: 96, lineHeight: 1.1, letterSpacing: -1, color: V.forest}}>
         {parts ? <>{parts[0]}<span style={{fontStyle: 'italic', color: V.caramel}}>{emphasis}</span>{parts[1]}</> : question}
@@ -23,7 +23,7 @@ export const PollStory: React.FC<PollStoryProps> = ({eyebrow, question, emphasis
           {badges.map((b) => <Img key={b} src={staticFile(`assets/velpora/destaques/${b}.png`)} style={{width: 270, height: 270}} />)}
         </div>
       )}
-      {footer && <div style={{fontFamily: SANS, fontWeight: 500, fontSize: 30, letterSpacing: 2, color: V.forest, opacity: 0.75, textAlign: 'center'}}>{footer}</div>}
+      {footer && <div style={{fontFamily: SANS, fontWeight: 500, fontSize: 36, letterSpacing: 1, color: V.forest, opacity: 0.8, textAlign: 'center', marginBottom: 30}}>{footer}</div>}
     </AbsoluteFill>
   );
 };

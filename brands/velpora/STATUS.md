@@ -33,3 +33,12 @@ _Atualize ao fim de cada sessão. Decisões sempre com data._
 - [ ] Aprovar (ou ajustar) o QuoteCard e a copy do primeiro post.
 - [ ] Montar templates da semana 1: reel de texto na tela, carrossel, story de enquete.
 - [ ] Capas de destaque (precisam do logo/símbolo).
+
+## 2026-12-03
+- Carrossel `posts/2026-12-03-three-lines-carousel/` (5 slides) + story de enquete "Which line are you most excited about?" (CARE/COMFORT/EVERYDAY).
+  Templates novos: `Velpora-LineSlide` (carrossel) e `Velpora-PollStory` (story com faixa livre para a figurinha).
+- Ícones = recortes circulares das capas de destaque da referência oficial em `assets/destaques/` (ver ORIGEM.md); `studio/public/assets/velpora` → `brands/velpora/assets`.
+- Revisor visual: texto mínimo 34 px. Eyebrows passaram de sage (contraste ~2,6:1) para forest a 70% em LineSlide, PollStory e QuoteCard.
+- Lembrete: o plano da semana 1 ainda não foi aprovado formalmente pelo Gabriel; ele pediu o post do dia direto.
+- Drive: pasta `2026-12-03-three-lines-carousel` (`1m1Lvp-zgjD0eheqpl5EqYSqPa1tC6SZi`), 5 slides + story + LEGENDA, prefixo `RASCUNHO-`.
+- [ ] Anotar aqui o resultado da enquete do story (ajuda a escolher a primeira linha de produto).
