@@ -6,6 +6,8 @@
 // --only=feed|story|criativo
 // - Reel com voice.mp3 + voice-timings.json (gerados por scripts/tts.mjs) sai narrado e sincronizado.
 // Saída em <dia>/render/.
+// Resolução: padrão 1440p (Gabriel, 2026-12-03): escala 4/3 sobre os layouts de 1080 → feed 1440×1800, story/reel 1440×2560.
+// --scale=1 renderiza em 1080 (prévia rápida). Os templates continuam desenhados em 1080 (FORMATS/SAFE não mudam).
 import {execFileSync} from 'node:child_process';
 import {copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
@@ -13,6 +15,7 @@ import path from 'node:path';
 const args = process.argv.slice(2);
 const dir = path.resolve(args.find((a) => !a.startsWith('--')) ?? '');
 const only = (args.find((a) => a.startsWith('--only=')) ?? '').split('=')[1];
+const SCALE = Number((args.find((a) => a.startsWith('--scale=')) ?? '--scale=1.3333333333333333').split('=')[1]);
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const studio = path.join(root, 'studio');
 const slug = path.basename(dir);
@@ -42,7 +45,7 @@ const hs = (() => {
 const remotion = (cmd, comp, file, props, extra = []) => {
   const pf = path.join(tmp, `${slug}-${path.basename(file)}.json`);
   writeFileSync(pf, JSON.stringify(props));
-  execFileSync('npx', ['remotion', cmd, 'src/index.ts', comp, file, `--props=${pf}`, ...extra, ...hs], {cwd: studio, stdio: ['ignore', 'ignore', 'inherit']});
+  execFileSync('npx', ['remotion', cmd, 'src/index.ts', comp, file, `--props=${pf}`, `--scale=${SCALE}`, ...extra, ...hs], {cwd: studio, stdio: ['ignore', 'ignore', 'inherit']});
   console.log('OK', path.relative(root, file));
 };
 

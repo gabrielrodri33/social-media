@@ -115,6 +115,9 @@ Comando que guia a sessão principal por este fluxo: **`/produzir-dia <marca> <d
   - Criativos de feed e carrossel: **1080×1350**, com **todo o conteúdo no quadrado central 1080×1080**
     (y 135 a 1215) e margem lateral de 90 px. As faixas de cima e de baixo recebem só fundo.
   - No código: `studio/src/shared/formats.ts` (`FORMATS`, `SAFE`, `FEED_SQUARE`). Nunca números soltos.
+  - **Resolução de entrega: 1440p no mínimo (Gabriel, 2026-12-03).** Os templates continuam desenhados em 1080 (layout e área segura),
+    e o `scripts/render-post.mjs` renderiza com escala 4/3: feed/carrossel **1440×1800**, story/reel **1440×2560** (`--scale=1` = prévia em 1080).
+    Animações GrowKaz: `--resolution 1440p`. O Instagram exibe no máximo ~1080 de largura; o ganho vem de chegar com mais margem à recompressão dele.
   - **Imagens que aparecem no grid do perfil (post único e capa de carrossel): margem lateral 135 px** (`SAFE.feedGrid`).
     O grid do Instagram é 3:4; carrossel publicado em 1:1 perde 135 px de cada lado (aconteceu em 2026-11-28 no @mkt.nexora).
     Ao publicar carrossel no app, tocar no ícone de expandir para manter 4:5.

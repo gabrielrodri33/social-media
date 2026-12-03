@@ -1,4 +1,5 @@
 // Formatos padrão (decididos pelo Gabriel em 2026-11-26). Use sempre estes, não números soltos.
+// Layout em 1080; a ENTREGA sai em 1440p (escala 4/3 no scripts/render-post.mjs, decisão de 2026-12-03).
 export const FORMATS = {
   feed: {width: 1080, height: 1350}, // criativos de feed e carrossel (4:5)
   story: {width: 1080, height: 1920}, // Stories e Reels (9:16)

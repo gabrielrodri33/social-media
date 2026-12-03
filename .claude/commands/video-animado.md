@@ -22,7 +22,7 @@ Setup validado em 2026-11-27 com `nexora-cadeira-vazia` (Gabriel aprovou: "ficou
 ```bash
 node scripts/animacao-voz.mjs <marca> <roteiro.txt> <pasta-tmp> --tempo=1.15
 cd growkaz-stickman-studio
-python3 tools/new_project.py --name <slug> --voice <pasta-tmp>/voice.mp3 --script <pasta-tmp>/script.json --aspect 9:16 --resolution 1080p --title "<Título>" --captions --style nexora
+python3 tools/new_project.py --name <slug> --voice <pasta-tmp>/voice.mp3 --script <pasta-tmp>/script.json --aspect 9:16 --resolution 1440p --title "<Título>" --captions --style nexora
 python3 tools/parse_script.py --project projects/<slug> --script projects/<slug>/input/script.json
 python3 tools/beats.py --project projects/<slug>
 ```
