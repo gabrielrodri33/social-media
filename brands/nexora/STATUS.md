@@ -103,7 +103,7 @@
 - 2026-12-03: Gabriel disse que o post do dia "já está postado" (não especificou se reel garantia, carrossel ou ambos: confirmar e
   preencher published_url). Pediu um post totalmente novo; das 5 ideias escolheu a 3: **reel animado "Clínica que vive só de indicação"**
   (pilar Dor, tema inédito). `/video-animado`, projeto `growkaz-stickman-studio/projects/nexora-so-indicacao/`, 37,7 s, 14 cenas,
-  voz Eric 1,15×, logo aos 33,9 s, −14,4 LUFS. Ficha em `posts/2026-12-03-so-indicacao-reel/`. Não subiu ao Drive (final 13 MB, cópia de 4,9 MB
-  ainda acima do limite de ~3 MB da ferramenta). Ideias não usadas (guardar): reel "avaliação 1 estrela" (recomendada), carrossel
+  voz Eric 1,15×, logo aos 33,9 s, −14,4 LUFS. Ficha em `posts/2026-12-03-so-indicacao-reel/`. No Drive (2026-12-03): pasta `2026-12-03-so-indicacao-reel`
+  (`10s6y9_z8A25rEG34CRJb4rCZJP7vNItV`) com `RASCUNHO-` MP4 720p 2,3 MB + capa + LEGENDA.txt; final 1080p (13 MB) só local, o Gabriel sobe se quiser. Ideias não usadas (guardar): reel "avaliação 1 estrela" (recomendada), carrossel
   "o que o CFO não deixa postar" (conferir a resolução antes), feed "Google Ads é caro?".
   Container novo precisou de `pip install numpy scipy` e `npm install` no growkaz-stickman-studio.

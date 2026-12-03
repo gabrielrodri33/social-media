@@ -38,3 +38,19 @@
   Ajustes do Gabriel (2026-11-30): capa com conjunto de 4 peças, rena e urso reenquadrados, slide do boneco removido (sem foto individual),
   slide de combinações com 1 foto (vista de cima da coleção). Ficou com 9 slides. Pedir fotos individuais de boneco de neve e biscoito.
 - Gabriel tem uma arte institucional "Suas ideias em forma real" com o logo em alta: pedir esse arquivo de logo.
+
+## 2026-12-03
+- Pasta `posts/2026-12-03-arquitetura-reel/` (fora do plano da semana 1, a pedido do Gabriel):
+  - **Reel** (18,9 s, `Lelayer-Montage`): projeto de arquitetura impresso em 3D (mídias de 01/12 no Drive): impressão camada por camada,
+    peça saindo da impressora, cubos com suportes, resultado (25 cubos vermelhos). Card final "Também imprimimos para arquitetura e design",
+    CTA "Orçamento pela DM". Sem preço, prazo nem material.
+  - **Story** (10 s): "Produção de hoje" com os 4 vídeos de 03/12 (peças vermelhas planas na impressora) + "Encomendas pela DM".
+  - Drive: `RASCUNHO-` reel, story, capa e LEGENDA.txt em `Posts/2026-12-03-arquitetura-reel` (`1QJk8R9f2i3c6eyG-4raQM-GWPdYaDF0-`).
+  - Decisão de formato: reel para o projeto (processo + resultado conta história em movimento); story para a produção do dia (bastidor efêmero).
+- `Montage.tsx` ganhou: foto como clipe (`.jpg/.png`, zoom lento), `rate` (velocidade, timelapse), `focus` (object-position),
+  `fit: contain` (foto inteira sobre fundo desfocado) e `endDur: 0` (sem card final, usado no story).
+- Mídias em `assets/2026-12-01-arquitetura/` e `assets/2026-12-03-producao/`; vídeos em `videos/` (fora do git, como manda o .gitignore).
+- **Pendências novas:**
+  - [ ] Confirmar com o cliente/escritório que pode mostrar o projeto de arquitetura (antes de publicar o reel).
+  - [ ] O que são as peças vermelhas planas de 03/12? (o story não nomeia; se forem de cliente, mesma pergunta de autorização).
+  - [ ] Vídeos de novo vieram do WhatsApp (464×832 e 576×1024): pedir os originais do celular.

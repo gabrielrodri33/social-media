@@ -1,10 +1,11 @@
 import React from 'react';
-import {AbsoluteFill, CalculateMetadataFunction, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, CalculateMetadataFunction, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {SAFE} from '../../shared/formats';
 import {L, L_DISPLAY, L_FONT} from './brand';
 
 // Reel 1080×1920: cortes de vídeos reais + rótulos + card final. Áudio original mudo (música entra no app).
-export type MontageClip = {src: string; from: number; dur: number; label?: string; sub?: string; title?: string};
+// src .jpg/.png = foto (zoom lento); rate = velocidade do vídeo (ex.: 3 = timelapse); focus = object-position.
+export type MontageClip = {src: string; from: number; dur: number; label?: string; sub?: string; title?: string; rate?: number; focus?: string; fit?: 'cover' | 'contain'};
 export type MontageProps = {clips: MontageClip[]; endTitle: string; endLines: string[]; cta: string; handle: string; endDur?: number};
 const FPS = 30;
 export const calculateMontageMetadata: CalculateMetadataFunction<MontageProps> = ({props}) => ({
@@ -20,7 +21,12 @@ const Clip: React.FC<{c: MontageClip; frames: number}> = ({c, frames}) => {
   return (
     <AbsoluteFill style={{background: L.black}}>
       <AbsoluteFill style={{transform: `scale(${z})`}}>
-        <OffthreadVideo src={staticFile(c.src)} trimBefore={Math.round(c.from * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+        {/\.(jpe?g|png|webp)$/i.test(c.src)
+          ? (c.fit === 'contain'
+            ? <><Img src={staticFile(c.src)} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(40px) brightness(.45)', transform: 'scale(1.15)'}} />
+                <Img src={staticFile(c.src)} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'contain'}} /></>
+            : <Img src={staticFile(c.src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: c.focus ?? '50% 50%'}} />)
+          : <OffthreadVideo src={staticFile(c.src)} trimBefore={Math.round(c.from * fps)} playbackRate={c.rate ?? 1} muted style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: c.focus ?? '50% 50%'}} />}
       </AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(5,7,11,.55) 0%, transparent 28%, transparent 62%, rgba(5,7,11,.7) 100%)'}} />
       {c.title && (
@@ -68,7 +74,7 @@ export const Montage: React.FC<MontageProps> = ({clips, endTitle, endLines, cta,
         const frames = Math.round(c.dur * FPS), from = at; at += frames;
         return <Sequence key={i} from={from} durationInFrames={frames}><Clip c={c} frames={frames} /></Sequence>;
       })}
-      <Sequence from={at} durationInFrames={Math.round(endDur * FPS)}><End endTitle={endTitle} endLines={endLines} cta={cta} handle={handle} /></Sequence>
+      {endDur > 0 && <Sequence from={at} durationInFrames={Math.round(endDur * FPS)}><End endTitle={endTitle} endLines={endLines} cta={cta} handle={handle} /></Sequence>}
     </AbsoluteFill>
   );
 };

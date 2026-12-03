@@ -29,6 +29,8 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | nexora/2026-12-04-como-funciona | `1x18qErPM36dIiclm2t6ALnzrec0klTrY` |
 | nexora/2026-12-05-contas-no-nome | `1W2FHPcNbVW9rlDqhfbgVkP6jDW85LPYa` |
 | nexora/2026-12-06-agenda-janeiro | `1eteYz7IU_n_hibds4aCbf5ZoMuu1VlLb` |
+| nexora/2026-12-03-so-indicacao-reel | `10s6y9_z8A25rEG34CRJb4rCZJP7vNItV` (MP4 recomprimido, 720p, 2,3 MB) |
+| lelayer3d/2026-12-03-arquitetura-reel (reel + story "Produção de hoje") | `1QJk8R9f2i3c6eyG-4raQM-GWPdYaDF0-` (MP4s recomprimidos ~2 MB) |
 | nexora/2026-11-27-black-friday | `1YaOZwn3gTxk7txFYdwt_7t2dLVy7_R2l` (MP4 recomprimido a 1,5 MB para caber no envio) |
 | nexora/2026-11-27-black-friday-spot | `1rEKgXj9-KusKNAyhnCHZPjbbbf55iCf9` (MP4 recomprimido) |
 | nexora/2026-11-27-black-friday-cinematico | `1wJOfnSvYROcovGXmZQH4uSiMmS7iMeMx` (MP4 recomprimido) |
