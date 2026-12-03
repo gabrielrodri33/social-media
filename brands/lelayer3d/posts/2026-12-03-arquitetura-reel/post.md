@@ -17,7 +17,7 @@ processo na impressora → peças saindo com suporte → resultado final (as pe�
 ## Copy da arte
 "Um projeto de arquitetura, impresso em 3D" · "Camada por camada" (trecho acelerado 2×) · "Saindo da impressora" ·
 "Antes do acabamento / com os suportes" · "O resultado" (foto das peças na mesa) ·
-[final] Também imprimimos para arquitetura e design · Peças sob medida para o seu projeto · Em lote, como este · Conte sua ideia pela DM ·
+[final] Também imprimimos para arquitetura e design · Peças sob medida para o seu projeto · Conte sua ideia pela DM ·
 [botão] Orçamento pela DM · @le.layer3d
 
 ## Legenda
@@ -36,7 +36,7 @@ Sem narração. ~19 s. Vídeos reais de 2026-12-01 (`assets/2026-12-01-arquitetu
 
 ## Notas de aprovação
 - **Confirmar com o dono que o cliente autoriza mostrar o projeto** antes de publicar (não citar nome de cliente nem escritório).
-- Não afirmar material, prazo nem preço (nada disso aparece). "Em lote, como este": o próprio vídeo mostra várias peças por mesa.
+- Não afirmar material, prazo nem preço (nada disso aparece).
 - Impressora com marca do fabricante visível nos vídeos: é o equipamento real, sem associação comercial sugerida.
 
 ## Revisões

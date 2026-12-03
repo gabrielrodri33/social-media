@@ -6,7 +6,8 @@ import {L, L_DISPLAY, L_FONT} from './brand';
 // Reel 1080×1920: cortes de vídeos reais + rótulos + card final. Áudio original mudo (música entra no app).
 // src .jpg/.png = foto (zoom lento); rate = velocidade do vídeo (ex.: 3 = timelapse); focus = object-position.
 export type MontageClip = {src: string; from: number; dur: number; label?: string; sub?: string; title?: string; rate?: number; focus?: string; fit?: 'cover' | 'contain'};
-export type MontageProps = {clips: MontageClip[]; endTitle: string; endLines: string[]; cta: string; handle: string; endDur?: number};
+// overlayTitle: título fixo por cima dos cortes (não repete a cada corte), some com efeito após overlayDur segundos.
+export type MontageProps = {clips: MontageClip[]; endTitle: string; endLines: string[]; cta: string; handle: string; endDur?: number; overlayTitle?: string; overlayDur?: number};
 const FPS = 30;
 export const calculateMontageMetadata: CalculateMetadataFunction<MontageProps> = ({props}) => ({
   durationInFrames: Math.round((props.clips.reduce((a, c) => a + c.dur, 0) + (props.endDur ?? 3.5)) * FPS),
@@ -44,6 +45,24 @@ const Clip: React.FC<{c: MontageClip; frames: number}> = ({c, frames}) => {
   );
 };
 
+// Entra subindo; sai letra por letra (sobe, desfoca e some), em ~0,7 s.
+const OverlayTitle: React.FC<{text: string; frames: number}> = ({text, frames}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const inS = spring({frame: f - 3, fps, config: {damping: 16}});
+  const exitStart = frames - Math.round(0.7 * fps);
+  const chars = [...text];
+  return (
+    <div style={{position: 'absolute', top: SAFE.story.top, left: SAFE.story.x, right: 170, fontFamily: L_DISPLAY, fontWeight: 800, fontSize: 84, lineHeight: 1.05,
+      color: L.white, textShadow: '0 6px 30px rgba(0,0,0,.7)', opacity: inS, transform: `translateY(${(1 - inS) * 30}px)`}}>
+      {chars.map((ch, i) => {
+        const o = spring({frame: f - exitStart - i * 0.8, fps, config: {damping: 200}, durationInFrames: 12});
+        return <span key={i} style={{display: 'inline-block', whiteSpace: 'pre', opacity: 1 - o, transform: `translateY(${-o * 50}px)`, filter: `blur(${o * 10}px)`}}>{ch}</span>;
+      })}
+    </div>
+  );
+};
+
 const End: React.FC<Pick<MontageProps, 'endTitle' | 'endLines' | 'cta' | 'handle'>> = ({endTitle, endLines, cta, handle}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -66,7 +85,7 @@ const End: React.FC<Pick<MontageProps, 'endTitle' | 'endLines' | 'cta' | 'handle
   );
 };
 
-export const Montage: React.FC<MontageProps> = ({clips, endTitle, endLines, cta, handle, endDur = 3.5}) => {
+export const Montage: React.FC<MontageProps> = ({clips, endTitle, endLines, cta, handle, endDur = 3.5, overlayTitle, overlayDur = 4}) => {
   let at = 0;
   return (
     <AbsoluteFill style={{background: L.black}}>
@@ -74,6 +93,7 @@ export const Montage: React.FC<MontageProps> = ({clips, endTitle, endLines, cta,
         const frames = Math.round(c.dur * FPS), from = at; at += frames;
         return <Sequence key={i} from={from} durationInFrames={frames}><Clip c={c} frames={frames} /></Sequence>;
       })}
+      {overlayTitle && <Sequence from={0} durationInFrames={Math.round(overlayDur * FPS)}><OverlayTitle text={overlayTitle} frames={Math.round(overlayDur * FPS)} /></Sequence>}
       {endDur > 0 && <Sequence from={at} durationInFrames={Math.round(endDur * FPS)}><End endTitle={endTitle} endLines={endLines} cta={cta} handle={handle} /></Sequence>}
     </AbsoluteFill>
   );

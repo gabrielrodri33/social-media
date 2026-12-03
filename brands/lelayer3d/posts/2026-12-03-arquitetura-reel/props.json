@@ -1,14 +1,50 @@
 {
   "clips": [
-    {"src": "assets/lelayer3d/2026-12-01-arquitetura/videos/video-08.51.12.mp4", "from": 1.0, "dur": 2.8, "title": "Um projeto de arquitetura, impresso em 3D"},
-    {"src": "assets/lelayer3d/2026-12-01-arquitetura/videos/video-08.51.12.mp4", "from": 14.0, "dur": 2.2, "rate": 2, "label": "Camada por camada"},
-    {"src": "assets/lelayer3d/2026-12-01-arquitetura/videos/video-08.51.12.mp4", "from": 28.0, "dur": 2.0, "rate": 2},
-    {"src": "assets/lelayer3d/2026-12-01-arquitetura/videos/video-08.51.08.mp4", "from": 0.0, "dur": 2.6, "label": "Saindo da impressora"},
-    {"src": "assets/lelayer3d/2026-12-01-arquitetura/foto-cubos-mesa-impressora.jpg", "from": 0, "dur": 2.4, "label": "Antes do acabamento", "sub": "com os suportes"},
-    {"src": "assets/lelayer3d/2026-12-01-arquitetura/foto-cubos-mesa.jpg", "from": 0, "dur": 3.4, "fit": "contain", "label": "O resultado"}
+    {
+      "src": "assets/lelayer3d/2026-12-01-arquitetura/videos/video-08.51.12.mp4",
+      "from": 1.0,
+      "dur": 2.8,
+      "title": "Um projeto de arquitetura, impresso em 3D"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-01-arquitetura/videos/video-08.51.12.mp4",
+      "from": 14.0,
+      "dur": 2.2,
+      "rate": 2,
+      "label": "Camada por camada"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-01-arquitetura/videos/video-08.51.12.mp4",
+      "from": 28.0,
+      "dur": 2.0,
+      "rate": 2
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-01-arquitetura/videos/video-08.51.08.mp4",
+      "from": 0.0,
+      "dur": 2.6,
+      "label": "Saindo da impressora"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-01-arquitetura/foto-cubos-mesa-impressora.jpg",
+      "from": 0,
+      "dur": 2.4,
+      "label": "Antes do acabamento",
+      "sub": "com os suportes"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-01-arquitetura/foto-cubos-mesa.jpg",
+      "from": 0,
+      "dur": 3.4,
+      "fit": "contain",
+      "label": "O resultado"
+    }
   ],
   "endTitle": "Também imprimimos para arquitetura e design",
-  "endLines": ["Peças sob medida para o seu projeto", "Em lote, como este", "Conte sua ideia pela DM"],
+  "endLines": [
+    "Peças sob medida para o seu projeto",
+    "Conte sua ideia pela DM"
+  ],
   "cta": "Orçamento pela DM",
   "handle": "@le.layer3d"
 }

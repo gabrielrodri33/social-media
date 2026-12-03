@@ -107,3 +107,4 @@
   (`10s6y9_z8A25rEG34CRJb4rCZJP7vNItV`) com `RASCUNHO-` MP4 720p 2,3 MB + capa + LEGENDA.txt; final 1080p (13 MB) só local, o Gabriel sobe se quiser. Ideias não usadas (guardar): reel "avaliação 1 estrela" (recomendada), carrossel
   "o que o CFO não deixa postar" (conferir a resolução antes), feed "Google Ads é caro?".
   Container novo precisou de `pip install numpy scipy` e `npm install` no growkaz-stickman-studio.
+- 2026-12-03: carrossel "Impulsionar ≠ Google" subido ao Drive (pasta `1lJAVAJcm7dSj07anA3baDAxT28Oi5vGN`): 6 slides + story + LEGENDA.txt, prefixo `RASCUNHO-`.

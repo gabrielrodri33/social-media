@@ -54,3 +54,6 @@
   - [ ] Confirmar com o cliente/escritório que pode mostrar o projeto de arquitetura (antes de publicar o reel).
   - [ ] O que são as peças vermelhas planas de 03/12? (o story não nomeia; se forem de cliente, mesma pergunta de autorização).
   - [ ] Vídeos de novo vieram do WhatsApp (464×832 e 576×1024): pedir os originais do celular.
+- Ajustes do Gabriel (2026-12-03): reel sem a linha "Em lote, como este" no card final; story com "Produção de hoje" só nos primeiros 4 s
+  (não repete a cada corte; sai letra por letra subindo com desfoque) e sem "Encomendas pela DM". Novo no `Montage`: `overlayTitle` + `overlayDur`.
+  Drive: vídeos antigos foram para a lixeira e as versões novas subiram na mesma pasta.
