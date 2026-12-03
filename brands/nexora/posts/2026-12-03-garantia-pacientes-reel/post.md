@@ -35,10 +35,9 @@ Prefere uma conversa honesta sobre o que dá para fazer na sua clínica? Chame a
 
 ## Roteiro / narração
 6 cenas com foto Unsplash sem rosto (celular-preto, espelho-sonda, celular-bokeh, sala-espera-azul, cadeira-laranja,
-cadeira-claraboia; créditos em assets/unsplash/CREDITS.json). Versão atual **sem narração** (tempo de leitura, ~27 s) e **sem trilha**:
-música entra no app pela biblioteca do Instagram (sem problema de licença).
-`voice.txt` pronto (6 falas = 6 cenas) para a versão narrada: `node scripts/tts.mjs nexora 2026-12-03-garantia-pacientes-reel`
-numa sessão no ambiente social-media, depois render de novo (+ `musicSrc` se quiser trilha sob a voz).
+cadeira-claraboia; créditos em assets/unsplash/CREDITS.json). **Narrado** (2026-12-03): voz Eric 1,15× (`voice-speed.txt`),
+`voice.txt` = 6 falas = 6 cenas, cenas no tempo da fala (25 s). Sem trilha no render: música entra no app pela biblioteca
+do Instagram, em volume baixo sob a voz.
 
 Capa: `render/*-capa.png` (1ª cena).
 
@@ -46,6 +45,7 @@ Capa: `render/*-capa.png` (1ª cena).
 - 2026-11-26: produzido (só texto, para 02/12; não saiu).
 - 2026-12-03: movido para 03/12 (pasta renomeada) e refeito com fotos; CTA com WhatsApp explícito. Story do dia = quiz do carrossel
   (o story antigo de caixa de perguntas foi removido; se quiser, vira story de outro dia). Aguardando ok visual do Gabriel.
+- 2026-12-03: narração gerada (Eric, 1,15×). **Conta ElevenLabs ainda no plano gratuito = sem licença comercial**; marcar "AI info".
 
 ## Revisões
 

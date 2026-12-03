@@ -97,3 +97,6 @@
   (voice.txt pronto). Não subiu ao Drive: aguarda ok visual do Gabriel → revisores → Drive. A pasta antiga do Drive
   `1qzOBJS3luTGgJUNe70PkrLe5tzOO0T_0` (2026-12-02-garantia-pacientes) tem render antigo: renomear/reaproveitar na subida.
   O 02/12 ficou sem post (passou).
+- 2026-12-03: reel garantia **narrado** (Eric 1,15×, 25 s). A chave do ElevenLabs foi salva também no ambiente **Default**
+  (Network secrets, header `xi-api-key`, sem prefixo; a 1ª tentativa caiu em `Authorization` e a API recusou). A conta segue
+  **free** (checado em /v1/user/subscription): a voz continua sem licença comercial até o upgrade.
