@@ -24,6 +24,9 @@
       3 números do João (+5 anos tráfego, +R$ 1 milhão investido, +7 anos vendas). **Fora por decisão pendente do Gabriel:**
       "+R$ 10 milhões gerados" e "R$ 1,1 milhão vendido num mês" (alegação de resultado, contraria "sem promessa milagrosa").
       Ainda faltam: números do Gabriel, 3 linhas de experiência do João, cargos, fotos. Nomes dos hospitais só com autorização.
+      2026-12-03 (3ª rodada): números do Gabriel definidos por ele (+5 anos de desenvolvimento, +3 anos com dados na saúde, 2 hospitais de
+      grande porte em SP). Proposta: "full-stack" vai no cargo ("Sócio e desenvolvedor *full-stack*") e a experiência traduz em benefício
+      ("Site e landing page do zero", "Relatório com dados de verdade", "Pós em Segurança Cibernética"), aguardando ok do Gabriel.
 - [ ] **Reel Black Friday (27/11)**: template novo `Nexora-Promo` (12 s). Antes de publicar, Gabriel confirma: R$ 2.500 é preço
       real anterior; "1 dia útil" é cumprível; data de fim da oferta; o que inclui o calendário. Trilha sem licença comercial.
 - [ ] **Drive 30/11 (2026-11-26):** subiram capa, criativo, story e LEGENDA.txt (versão com fotos). **O MP4 (9,1 MB) não subiu:**

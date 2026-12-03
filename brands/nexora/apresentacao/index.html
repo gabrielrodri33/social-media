@@ -215,7 +215,9 @@ body.render #ctl{display:none}
   // "*palavra*" → <em>, cada palavra numa máscara própria (.w > .wi)
   function words(raw) {
     let it = false;
-    return String(raw).split(/\s+/).filter(Boolean).map((tok) => {
+    // trecho em itálico com várias palavras não quebra no meio (vira uma palavra só)
+    raw = String(raw).replace(/\*([^*]+)\*/g, (m, g) => '*' + g.replace(/ /g, '\u00A0') + '*');
+    return raw.split(/[ \t\n]+/).filter(Boolean).map((tok) => {
       let h = it ? '<em>' : '';
       for (const ch of tok) {
         if (ch === '*') { h += it ? '</em>' : '<em>'; it = !it; } else h += esc(ch);
@@ -270,6 +272,7 @@ body.render #ctl{display:none}
   const fitH = (el, max, start, min) => { let s = start; el.style.fontSize = s + 'px'; while (el.offsetHeight > max && s > min) { s -= 4; el.style.fontSize = s + 'px'; } };
   fitW($('#s1name'), 900, 330, 150);
   fitH($('#s2role'), 330, 112, 64);
+  $('#s2tag').style.top = (1170 + $('#s2role').offsetHeight + 40) + 'px'; // etiqueta sempre abaixo do cargo
   $$('.lbl').forEach((l) => fitW(l, 900, 50, 32));
   // números grandes (ex.: 1.000.000): mede com o valor final e reduz até caber
   $$('.stat').forEach((el, i) => {
