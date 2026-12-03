@@ -20,6 +20,10 @@
       com SFX gerados; música pela biblioteca do Instagram). **Renderizados com DADOS DE EXEMPLO** (cargo, números e experiência inventados
       como espaço reservado, faixa vermelha na tela, sem foto). Faltam do Gabriel: nome completo, cargo, foto, 3 números comprováveis e
       3 linhas de experiência, para cada um. Depois: `exemplo: false`, render, revisores, Drive.
+      2026-12-03 (2ª rodada): entraram a experiência do Gabriel (full-stack, dados em hospitais de SP, pós em Segurança Cibernética) e
+      3 números do João (+5 anos tráfego, +R$ 1 milhão investido, +7 anos vendas). **Fora por decisão pendente do Gabriel:**
+      "+R$ 10 milhões gerados" e "R$ 1,1 milhão vendido num mês" (alegação de resultado, contraria "sem promessa milagrosa").
+      Ainda faltam: números do Gabriel, 3 linhas de experiência do João, cargos, fotos. Nomes dos hospitais só com autorização.
 - [ ] **Reel Black Friday (27/11)**: template novo `Nexora-Promo` (12 s). Antes de publicar, Gabriel confirma: R$ 2.500 é preço
       real anterior; "1 dia útil" é cumprível; data de fim da oferta; o que inclui o calendário. Trilha sem licença comercial.
 - [ ] **Drive 30/11 (2026-11-26):** subiram capa, criativo, story e LEGENDA.txt (versão com fotos). **O MP4 (9,1 MB) não subiu:**

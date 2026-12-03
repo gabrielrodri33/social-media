@@ -271,6 +271,14 @@ body.render #ctl{display:none}
   fitW($('#s1name'), 900, 330, 150);
   fitH($('#s2role'), 330, 112, 64);
   $$('.lbl').forEach((l) => fitW(l, 900, 50, 32));
+  // números grandes (ex.: 1.000.000): mede com o valor final e reduz até caber
+  $$('.stat').forEach((el, i) => {
+    const n = nums[i], v = el.querySelector('.val'), dec = (String(n.valor).split('.')[1] || '').length;
+    v.textContent = n.valor.toLocaleString('pt-BR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+    fitW(el.querySelector('.num'), 900, 220, 110);
+    v.style.display = 'inline-block'; v.style.minWidth = v.offsetWidth + 'px'; // largura fixa: o sufixo não "dança" na contagem
+    v.textContent = '0';
+  });
   $$('.item .txt').forEach((t) => fitH(t, 150, 66, 40));
   const pathLen = $('#s1path').getTotalLength();
   $('#s1under').setAttribute('width', Math.min(900, $('#s1name').scrollWidth));

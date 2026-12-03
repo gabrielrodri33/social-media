@@ -10,38 +10,38 @@
 
 window.PESSOAS = {
   gabriel: {
-    exemplo: true,
+    exemplo: true, // falta: cargo, foto e os 3 números
     nome: 'Gabriel',
     sobrenome: '',
-    cargo: 'Sócio e *estrategista* de tráfego',
+    cargo: 'Sócio e responsável por *tecnologia*', // sugestão, confirmar
     foto: null,
-    numeros: [
-      { valor: 5, prefixo: '+', sufixo: 'anos', rotulo: 'de *experiência* em marketing' },
-      { valor: 40, prefixo: '+', sufixo: '', rotulo: 'clínicas *atendidas*' },
-      { valor: 1200, prefixo: '', sufixo: '', rotulo: 'campanhas no *Google Ads*' },
+    numeros: [ // EXEMPLO: trocar por números reais
+      { valor: 5, prefixo: '+', sufixo: 'anos', rotulo: 'de *desenvolvimento*' },
+      { valor: 3, prefixo: '+', sufixo: 'anos', rotulo: 'com dados na *saúde*' },
+      { valor: 4, prefixo: '', sufixo: 'hospitais', rotulo: 'de *grande* porte em SP' },
     ],
     experiencia: [
-      '*Google Ads* para saúde',
-      'Landing pages de *agendamento*',
-      'Relatório mensal *sem* enrolação',
+      'Desenvolvedor *full-stack*',
+      'Dados em grandes *hospitais* de SP',
+      'Pós-graduado em *Segurança* Cibernética',
     ],
   },
 
   joao: {
-    exemplo: true,
+    exemplo: true, // falta: cargo, foto e as 3 linhas de experiência
     nome: 'João',
     sobrenome: '',
-    cargo: 'Sócio e *diretor* de conteúdo',
+    cargo: 'Sócio e gestor de *tráfego* pago', // sugestão, confirmar
     foto: null,
     numeros: [
-      { valor: 7, prefixo: '+', sufixo: 'anos', rotulo: 'de *experiência* criativa' },
-      { valor: 900, prefixo: '+', sufixo: '', rotulo: 'posts *publicados*' },
-      { valor: 30, prefixo: '', sufixo: '', rotulo: 'marcas de *saúde*' },
+      { valor: 5, prefixo: '+', sufixo: 'anos', rotulo: 'em *tráfego* pago' },
+      { valor: 1000000, prefixo: '+R$', sufixo: '', rotulo: '*investidos* em campanhas' },
+      { valor: 7, prefixo: '+', sufixo: 'anos', rotulo: 'em *vendas*' },
     ],
-    experiencia: [
-      'Conteúdo que *explica*',
-      'Identidade visual de *clínicas*',
-      'Vídeo curto para *Reels*',
+    experiencia: [ // EXEMPLO: trocar
+      'Google Ads e *Meta* Ads',
+      'Campanhas para a *saúde*',
+      'Do clique à *venda*',
     ],
   },
 };
