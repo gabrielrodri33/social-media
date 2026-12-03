@@ -90,3 +90,10 @@
   re-renderizado no padrão atual) + story existente + reel narrado novo `posts/2026-11-30-google-maps-reel/` (Nexora-Reel, voz Eric).
   A semana anda um dia: 01/12 fica livre. Drive: pastas novas 2026-11-30-google-maps e -reel; a antiga 2026-12-01-google-maps foi para a lixeira.
   Trilha do Nexora-Reel baixada para 0,06 sob voz. Foto "pino-mapa.jpg" tem logo do Google Maps: não usar.
+- 2026-12-03: posts do dia = **feed** carrossel "Impulsionar ≠ Google" (re-render 1080×1350 com listas ✓/✕, nota e cartões; CTA
+  "Chame no WhatsApp") + story quiz; **reel** "Vocês garantem pacientes?" movido de 02/12 (pasta `2026-12-03-garantia-pacientes-reel`),
+  refeito com 6 fotos Unsplash, **sem voz e sem trilha** (música pelo app). Story de caixa de perguntas do 02/12 removido.
+  A sessão abriu no ambiente Default (sem ElevenLabs/Unsplash) e não pôde trocar para o social-media: narração pendente
+  (voice.txt pronto). Não subiu ao Drive: aguarda ok visual do Gabriel → revisores → Drive. A pasta antiga do Drive
+  `1qzOBJS3luTGgJUNe70PkrLe5tzOO0T_0` (2026-12-02-garantia-pacientes) tem render antigo: renomear/reaproveitar na subida.
+  O 02/12 ficou sem post (passou).

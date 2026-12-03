@@ -8,34 +8,60 @@
     },
     {
       "kind": "point",
+      "number": "01",
       "title": "No Google, o paciente já está procurando.",
       "highlight": "já está procurando.",
-      "body": "Quem digita \"lentes de resina perto de mim\" já decidiu que quer resolver. Falta escolher onde."
+      "itemStyle": "check",
+      "items": [
+        {"text": "Digita \"lentes de resina perto de mim\""},
+        {"text": "Já decidiu que quer resolver"},
+        {"text": "Só falta escolher onde"}
+      ],
+      "note": "Você aparece para uma procura que já existe."
     },
     {
       "kind": "point",
+      "number": "02",
       "title": "No Instagram, você chama a atenção de quem não estava procurando.",
       "highlight": "não estava procurando.",
-      "body": "Ótimo para ser lembrado e criar desejo. Mas a decisão costuma levar mais tempo."
+      "itemStyle": "check",
+      "items": [
+        {"text": "Ótimo para a clínica ser lembrada"},
+        {"text": "Bom para criar desejo pelo tratamento"},
+        {"text": "Mas a decisão costuma levar mais tempo"}
+      ]
     },
     {
       "kind": "point",
+      "number": "03",
       "title": "O botão \"impulsionar\" sem objetivo compra alcance, não conversa.",
       "highlight": "alcance,",
-      "body": "Sem público, objetivo e mensagem definidos, o resultado vira curtida. Curtida não senta na cadeira."
+      "itemStyle": "x",
+      "items": [
+        {"text": "Sem público definido"},
+        {"text": "Sem objetivo de conversa"},
+        {"text": "Sem mensagem para quem vê"}
+      ],
+      "note": "Vira curtida. E curtida não senta na cadeira."
     },
     {
       "kind": "point",
-      "title": "Não é um ou outro. Cada um tem um papel.",
-      "highlight": "Cada um tem um papel.",
-      "body": "Google para quem já busca. Instagram para ser lembrado. Os dois levando para o WhatsApp da recepção."
+      "eyebrow": "NÃO É UM OU OUTRO",
+      "title": "Cada canal tem um papel.",
+      "highlight": "um papel.",
+      "itemStyle": "card",
+      "items": [
+        {"icon": "search", "text": "Google", "sub": "Para quem já busca o tratamento."},
+        {"icon": "phone", "text": "Instagram", "sub": "Para a clínica ser lembrada."},
+        {"icon": "chat", "text": "WhatsApp da recepção", "sub": "Onde os dois devem chegar."}
+      ]
     },
     {
       "kind": "cta",
       "title": "Não sabe qual faz sentido para sua clínica?",
       "highlight": "qual faz sentido",
       "body": "A gente indica por onde começar, de acordo com o momento da clínica.",
-      "button": "Fale com a Nexora"
+      "button": "Chame no WhatsApp"
     }
   ]
 }

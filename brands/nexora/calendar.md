@@ -38,8 +38,8 @@ Status: idea · draft · approved · published · Frequência: 1 feed/dia (alter
 | 2026-11-30 | reel + story | dor | [cadeira-parada](posts/2026-11-30-cadeira-parada/post.md) | published (Gabriel, publicado em 2026-11-27; link a registrar) |
 | 2026-11-30 | carrossel + story (adiantado de 01/12) | educação | [google-maps](posts/2026-11-30-google-maps/post.md) | draft (no Drive) |
 | 2026-11-30 | reel narrado Google Maps (voz Eric) | educação | [google-maps-reel](posts/2026-11-30-google-maps-reel/post.md) | draft (no Drive; MP4 pelo Gabriel) |
-| 2026-12-02 | reel + story | posicionamento | [garantia-pacientes](posts/2026-12-02-garantia-pacientes/post.md) | draft |
-| 2026-12-03 | carrossel + story | educação | [impulsionar-vs-google](posts/2026-12-03-impulsionar-vs-google/post.md) | draft |
+| 2026-12-03 | carrossel + story quiz (refeito no visual novo) | educação | [impulsionar-vs-google](posts/2026-12-03-impulsionar-vs-google/post.md) | draft (aguardando ok visual) |
+| 2026-12-03 | reel com fotos, sem voz (movido de 02/12) | posicionamento | [garantia-pacientes-reel](posts/2026-12-03-garantia-pacientes-reel/post.md) | draft (aguardando ok visual) |
 | 2026-12-04 | reel + story | método | [como-funciona](posts/2026-12-04-como-funciona/post.md) | draft |
 | 2026-12-05 | card + story | posicionamento | [contas-no-nome](posts/2026-12-05-contas-no-nome/post.md) | draft |
 | 2026-12-06 | reel + story | educação | [agenda-janeiro](posts/2026-12-06-agenda-janeiro/post.md) | draft |
