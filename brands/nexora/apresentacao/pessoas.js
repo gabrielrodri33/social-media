@@ -10,10 +10,10 @@
 
 window.PESSOAS = {
   gabriel: {
-    exemplo: true, // falta: foto (e confirmar cargo e linhas 01/02 da experiência)
+    exemplo: true, // falta: foto
     nome: 'Gabriel',
     sobrenome: '',
-    cargo: 'Sócio e desenvolvedor *full-stack*', // proposta, confirmar
+    cargo: 'Sócio e desenvolvedor *full-stack*',
     foto: null,
     numeros: [
       { valor: 5, prefixo: '+', sufixo: 'anos', rotulo: 'de *desenvolvimento*' },
@@ -21,7 +21,7 @@ window.PESSOAS = {
       { valor: 2, prefixo: '', sufixo: 'hospitais', rotulo: 'de *grande* porte em SP' },
     ],
     experiencia: [ // não repetir a cena de números: aqui entra o que isso vira para a clínica
-      'Site e landing page *do zero*',
+      'Landing page ou sistema completo *do zero*',
       'Relatório com dados *de verdade*',
       'Pós em Segurança *Cibernética*',
     ],

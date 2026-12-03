@@ -26,7 +26,9 @@
       Ainda faltam: números do Gabriel, 3 linhas de experiência do João, cargos, fotos. Nomes dos hospitais só com autorização.
       2026-12-03 (3ª rodada): números do Gabriel definidos por ele (+5 anos de desenvolvimento, +3 anos com dados na saúde, 2 hospitais de
       grande porte em SP). Proposta: "full-stack" vai no cargo ("Sócio e desenvolvedor *full-stack*") e a experiência traduz em benefício
-      ("Site e landing page do zero", "Relatório com dados de verdade", "Pós em Segurança Cibernética"), aguardando ok do Gabriel.
+      ("Landing page ou sistema completo do zero", "Relatório com dados de verdade", "Pós em Segurança Cibernética"), aprovado pelo Gabriel.
+      Faixa navy atrás da foto (cena 2) removida a pedido do Gabriel. Gabriel perguntou por um vídeo único dos dois com narração ElevenLabs:
+      conta ElevenLabs conferida em 2026-12-03 = plano free (sem licença comercial, sem clonagem, ~3,1 mil caracteres restantes).
 - [ ] **Reel Black Friday (27/11)**: template novo `Nexora-Promo` (12 s). Antes de publicar, Gabriel confirma: R$ 2.500 é preço
       real anterior; "1 dia útil" é cumprível; data de fim da oferta; o que inclui o calendário. Trilha sem licença comercial.
 - [ ] **Drive 30/11 (2026-11-26):** subiram capa, criativo, story e LEGENDA.txt (versão com fotos). **O MP4 (9,1 MB) não subiu:**
