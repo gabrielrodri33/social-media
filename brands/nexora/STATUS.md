@@ -15,6 +15,11 @@
 (Revisada em 2026-11-26: antes era 2 feed + 1 reel + 2 stories por dia para Nexora e VELPORA.)
 
 ## Pendências
+- [ ] **Vídeos de apresentação pessoal (Gabriel e João), 2026-12-03:** HTML + GSAP em `brands/nexora/apresentacao/`
+      (`index.html?p=gabriel|joao`, dados em `pessoas.js`, render `node brands/nexora/apresentacao/render.mjs <pessoa>` → MP4 1080×1920 15 s
+      com SFX gerados; música pela biblioteca do Instagram). **Renderizados com DADOS DE EXEMPLO** (cargo, números e experiência inventados
+      como espaço reservado, faixa vermelha na tela, sem foto). Faltam do Gabriel: nome completo, cargo, foto, 3 números comprováveis e
+      3 linhas de experiência, para cada um. Depois: `exemplo: false`, render, revisores, Drive.
 - [ ] **Reel Black Friday (27/11)**: template novo `Nexora-Promo` (12 s). Antes de publicar, Gabriel confirma: R$ 2.500 é preço
       real anterior; "1 dia útil" é cumprível; data de fim da oferta; o que inclui o calendário. Trilha sem licença comercial.
 - [ ] **Drive 30/11 (2026-11-26):** subiram capa, criativo, story e LEGENDA.txt (versão com fotos). **O MP4 (9,1 MB) não subiu:**
