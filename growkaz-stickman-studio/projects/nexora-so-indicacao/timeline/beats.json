@@ -1,0 +1,98 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 2.494,
+  "text": "Mês passado, a agenda da clínica estava ótima.",
+  "end": 2.627
+ },
+ {
+  "i": 1,
+  "start": 2.627,
+  "speechStart": 2.777,
+  "speechEnd": 5.109,
+  "text": "Este mês, horário vago no meio da semana.",
+  "end": 5.2
+ },
+ {
+  "i": 2,
+  "start": 5.2,
+  "speechStart": 5.35,
+  "speechEnd": 6.784,
+  "text": "E ninguém sabe explicar por quê.",
+  "end": 7.018
+ },
+ {
+  "i": 3,
+  "start": 7.018,
+  "speechStart": 7.168,
+  "speechEnd": 13.457,
+  "text": "Quando a clínica vive só de indicação, ela depende de alguém lembrar dela. Indicação é ótima.",
+  "end": 13.459
+ },
+ {
+  "i": 4,
+  "start": 13.459,
+  "speechStart": 13.609,
+  "speechEnd": 16.364,
+  "text": "Paciente satisfeito indicando é o melhor elogio.",
+  "end": 16.659
+ },
+ {
+  "i": 5,
+  "start": 16.659,
+  "speechStart": 16.809,
+  "speechEnd": 20.908,
+  "text": "Mas ela não chega quando você quer, e não dá para prever o próximo mês. Por isso:",
+  "end": 20.778
+ },
+ {
+  "i": 6,
+  "start": 20.778,
+  "speechStart": 20.928,
+  "speechEnd": 22.15,
+  "text": "indicação, e mais.",
+  "end": 22.605
+ },
+ {
+  "i": 7,
+  "start": 22.605,
+  "speechStart": 22.755,
+  "speechEnd": 27.278,
+  "text": "Aparecer para quem já procura dentista no bairro, e um perfil que mostra o seu trabalho.",
+  "end": 27.512
+ },
+ {
+  "i": 8,
+  "start": 27.512,
+  "speechStart": 27.662,
+  "speechEnd": 28.893,
+  "text": "Sem promessa milagrosa.",
+  "end": 29.077
+ },
+ {
+  "i": 9,
+  "start": 29.077,
+  "speechStart": 29.227,
+  "speechEnd": 30.751,
+  "text": "Só não depender só da sorte.",
+  "end": 31.045
+ },
+ {
+  "i": 10,
+  "start": 31.045,
+  "speechStart": 31.195,
+  "speechEnd": 33.214,
+  "text": "Quer entender de onde vêm os seus pacientes hoje?",
+  "end": 33.67
+ },
+ {
+  "i": 11,
+  "start": 33.67,
+  "speechStart": 33.82,
+  "speechEnd": 36.183,
+  "text": "Chame a gente no WhatsApp: link na bio.",
+  "end": 37.683
+ }
+]
