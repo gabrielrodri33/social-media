@@ -33,7 +33,26 @@
       "sub": "com os suportes"
     },
     {
-      "src": "assets/lelayer3d/2026-12-01-arquitetura/foto-cubos-mesa.jpg",
+      "src": "assets/lelayer3d/2026-12-01-arquitetura/resultado-peca-unica.jpg",
+      "from": 0,
+      "dur": 2.2,
+      "label": "Peça por peça",
+      "focus": "45% 60%"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-01-arquitetura/resultado-tres-pecas.jpg",
+      "from": 0,
+      "dur": 2.0,
+      "focus": "45% 60%"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-01-arquitetura/resultado-composicao-cima.jpg",
+      "from": 0,
+      "dur": 2.0,
+      "fit": "contain"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-01-arquitetura/resultado-composicao-frente.jpg",
       "from": 0,
       "dur": 3.4,
       "fit": "contain",

@@ -12,11 +12,11 @@ published_url:
 
 ## Objetivo
 Mostrar que a lelayer3d também atende **projetos de arquitetura e design** (público novo, além de presentes e decoração):
-processo na impressora → peças saindo com suporte → resultado final (as peças vermelhas). Vídeos e fotos reais enviados em 2026-12-01.
+processo na impressora → peças saindo com suporte → resultado final (as peças vermelhas). Vídeos e fotos reais enviados em 2026-12-01; fotos do resultado montado em 2026-12-03.
 
 ## Copy da arte
 "Um projeto de arquitetura, impresso em 3D" · "Camada por camada" (trecho acelerado 2×) · "Saindo da impressora" ·
-"Antes do acabamento / com os suportes" · "O resultado" (foto das peças na mesa) ·
+"Antes do acabamento / com os suportes" · "Peça por peça" (módulo montado) · 3 peças empilhadas · composição vista de cima · "O resultado" (composição de frente; fotos novas de 03/12) ·
 [final] Também imprimimos para arquitetura e design · Peças sob medida para o seu projeto · Conte sua ideia pela DM ·
 [botão] Orçamento pela DM · @le.layer3d
 

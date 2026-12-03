@@ -57,3 +57,6 @@
 - Ajustes do Gabriel (2026-12-03): reel sem a linha "Em lote, como este" no card final; story com "Produção de hoje" só nos primeiros 4 s
   (não repete a cada corte; sai letra por letra subindo com desfoque) e sem "Encomendas pela DM". Novo no `Montage`: `overlayTitle` + `overlayDur`.
   Drive: vídeos antigos foram para a lixeira e as versões novas subiram na mesma pasta.
+- 2026-12-03 (tarde): fotos novas do resultado (5, peças montadas em composição sobre móvel branco, fundo cinza). No reel, saiu a foto antiga
+  dos cubos soltos na mesa e entraram 4 novas (`assets/2026-12-01-arquitetura/resultado-*.jpg`): peça única, 3 empilhadas, composição de cima,
+  composição de frente ("O resultado"). Reel agora 25 s. `resultado-peca-unica-cima.jpg` guardada, não usada (repete a peça única).
