@@ -60,3 +60,5 @@
 - 2026-12-03 (tarde): fotos novas do resultado (5, peças montadas em composição sobre móvel branco, fundo cinza). No reel, saiu a foto antiga
   dos cubos soltos na mesa e entraram 4 novas (`assets/2026-12-01-arquitetura/resultado-*.jpg`): peça única, 3 empilhadas, composição de cima,
   composição de frente ("O resultado"). Reel agora 25 s. `resultado-peca-unica-cima.jpg` guardada, não usada (repete a peça única).
+- Reel e story re-renderizados em 1440×2560 (28 MB e 18 MB): entregues ao Gabriel direto pelo app (passam do limite de ~3 MB do upload ao Drive).
+  No Drive ficaram as cópias de 720p. Entrega de arquivo grande: aguardando decisão (Claude Code local + Drive para computador, ou receptor Apps Script).
