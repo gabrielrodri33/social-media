@@ -1,13 +1,15 @@
 ---
 brand: lelayer3d
 date: 2026-12-01
-status: draft
+status: published
 format: carousel
 pillar: produto
 composition: Lelayer-PhotoSlide
 frame: 0
 drive_folder: 1J4OtDVhaJrS08gksvPyKSl943AD2zEHM
-published_url:
+published_url: https://www.instagram.com/p/DgZ5OWlJSwS/
+published_date: 2026-12-01
+
 ---
 
 ## Objetivo

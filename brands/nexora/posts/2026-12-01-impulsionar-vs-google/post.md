@@ -1,12 +1,14 @@
 ---
 brand: nexora
 date: 2026-12-01
-status: draft
+status: published
 format: carousel
 pillar: educacao
 composition: Nexora-Slide
 drive_folder: 17-EF2POyMhoP1v9HQ7j6NZ1PwP2e3mYe
-published_url:
+published_url: https://www.instagram.com/p/DgZ03Yvm5FZ/
+published_date: 2026-12-01
+
 ---
 
 ## Objetivo

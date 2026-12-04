@@ -7,7 +7,9 @@ pillar: produto
 composition: Lelayer-Montage
 frame: 438
 drive_folder:
-published_url:
+published_url: https://www.instagram.com/reel/DgVrje8oRQj/
+published_date: 2026-11-29
+
 ---
 
 ## Objetivo

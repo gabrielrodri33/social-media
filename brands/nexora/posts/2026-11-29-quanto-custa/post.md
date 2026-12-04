@@ -1,13 +1,15 @@
 ---
 brand: nexora
 date: 2026-11-29
-status: draft
+status: published
 format: feed
 pillar: educacao
 composition: Nexora-ChatCard
 frame: 0
 drive_folder: 1osjeI3c4LLVt0QL8CMmaWs4Cg9Ifz6TK
-published_url:
+published_url: https://www.instagram.com/p/DgVd8CfiSJl/
+published_date: 2026-11-29
+
 ---
 
 ## Objetivo

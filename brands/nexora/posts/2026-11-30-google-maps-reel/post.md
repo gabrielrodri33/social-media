@@ -1,13 +1,15 @@
 ---
 brand: nexora
 date: 2026-11-30
-status: draft
+status: published
 format: reel
 pillar: educacao
 composition: Nexora-Reel
 frame: 60
 drive_folder: 1Hq_HuXjEibEWdirL9DSJ_pzA4Ec2F3Pq
-published_url:
+published_url: https://www.instagram.com/reel/DgXTNZ1iTsW/
+published_date: 2026-11-30
+
 ---
 
 ## Objetivo

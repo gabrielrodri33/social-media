@@ -1,13 +1,15 @@
 ---
 brand: lelayer3d
 date: 2026-12-03
-status: draft
+status: published
 format: reel
 pillar: servico
 composition: Lelayer-Montage
 frame: 30
 drive_folder: 1QJk8R9f2i3c6eyG-4raQM-GWPdYaDF0-
-published_url:
+published_url: https://www.instagram.com/reel/DgfS7dEIvkB/
+published_date: 2026-12-03
+
 ---
 
 ## Objetivo

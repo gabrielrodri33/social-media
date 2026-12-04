@@ -1,13 +1,15 @@
 ---
 brand: nexora
 date: 2026-12-03
-status: draft
+status: published
 format: reel
 pillar: dor
 composition: growkaz-stickman (projeto nexora-so-indicacao)
 frame: 0
 drive_folder: 10s6y9_z8A25rEG34CRJb4rCZJP7vNItV
-published_url:
+published_url: https://www.instagram.com/reel/DggL0M-i08p/
+published_date: 2026-12-03
+
 ---
 
 ## Objetivo

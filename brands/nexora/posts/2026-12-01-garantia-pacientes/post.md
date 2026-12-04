@@ -1,13 +1,15 @@
 ---
 brand: nexora
 date: 2026-12-01
-status: draft
+status: published
 format: reel
 pillar: posicionamento
 composition: Nexora-Reel
 frame: 40
 drive_folder: 1fYIj4CjH3yHj13pdg2UvXiM4CZGGOEAq
-published_url:
+published_url: https://www.instagram.com/reel/DgbAVYMCCqg/
+published_date: 2026-12-01
+
 ---
 
 ## Objetivo

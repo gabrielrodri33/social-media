@@ -1,13 +1,15 @@
 ---
 brand: nexora
 date: 2026-11-29
-status: draft
+status: published
 format: reel
 pillar: educacao
 composition: growkaz-stickman (projeto nexora-quanto-custa)
 frame: 0
 drive_folder: 1QidQcnF8h2l8Fu6YpNmz9z3ridviAoza
-published_url:
+published_url: https://www.instagram.com/reel/DgVFer2CwsS/
+published_date: 2026-11-29
+
 ---
 
 ## Objetivo

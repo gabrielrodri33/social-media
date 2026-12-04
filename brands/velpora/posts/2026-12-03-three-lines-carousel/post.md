@@ -1,13 +1,15 @@
 ---
 brand: velpora
 date: 2026-12-03
-status: draft
+status: published
 format: carousel
 pillar: brand-awareness
 composition: Velpora-LineSlide
 frame: 0
 drive_folder: 1m1Lvp-zgjD0eheqpl5EqYSqPa1tC6SZi
-published_url:
+published_url: https://www.instagram.com/p/Dgh0x4hFoE0/
+published_date: 2026-12-04
+
 ---
 
 ## Objetivo

@@ -7,7 +7,9 @@ pillar: posicionamento
 composition: Nexora-StatementCard
 frame: 0
 drive_folder: 1FuWvlVtXJRkq1t2pIZOv93K0eI4fk22-
-published_url:
+published_url: https://www.instagram.com/p/Dgc1jW8Bu1L/
+published_date: 2026-12-02
+
 ---
 
 ## Objetivo

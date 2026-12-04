@@ -7,7 +7,9 @@ pillar: produto
 composition: Lelayer-PhotoSlide
 frame: 0
 drive_folder: 18t12FsNwEflV9_TNjM8pj6Dy_amECTru
-published_url:
+published_url: https://www.instagram.com/p/DgYE2gxpc-Y/
+published_date: 2026-11-30
+
 ---
 
 ## Objetivo

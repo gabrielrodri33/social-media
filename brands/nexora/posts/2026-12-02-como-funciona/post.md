@@ -7,7 +7,9 @@ pillar: metodo
 composition: Nexora-Reel
 frame: 40
 drive_folder: 1aB6fgfDpvQoPESv5eoVrig0dZ0_8V_qh
-published_url:
+published_url: https://www.instagram.com/reel/Dgdnxn4C1Th/
+published_date: 2026-12-02
+
 ---
 
 ## Objetivo
