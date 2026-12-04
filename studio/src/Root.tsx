@@ -17,6 +17,7 @@ import {PhotoSlide} from './brands/lelayer3d/PhotoSlide';
 import {ChatCard} from './brands/nexora/ChatCard';
 import {FunnelReel, FUNNEL_REEL_FRAMES} from './brands/nexora/FunnelReel';
 import {CompareCard} from './brands/nexora/CompareCard';
+import {SwapCard} from './brands/nexora/SwapCard';
 import {ChatReel, CHAT_REEL_FRAMES} from './brands/nexora/ChatReel';
 import {Strike3D, calculateStrikeMetadata} from './brands/nexora/Strike3D';
 
@@ -160,6 +161,14 @@ export const Root: React.FC = () => (
         fps={FPS}
         {...FORMATS.feed}
         defaultProps={{title: 'Título', badLabel: 'Ruim', goodLabel: 'Bom'}}
+      />
+      <Composition
+        id="Nexora-SwapCard"
+        component={SwapCard}
+        durationInFrames={1}
+        fps={FPS}
+        {...FORMATS.feed}
+        defaultProps={{title: 'Título', rows: [{bad: 'Ruim', good: 'Bom'}]}}
       />
       <Composition
         id="Nexora-PhotoCard"

@@ -1,0 +1,277 @@
+{
+ "title": "Avaliação 1 estrela",
+ "duration": 37.803,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 3.0,
+   "line": "Chegou uma avaliação de uma estrela no Google da sua clínica.",
+   "scene": "celular: card de avaliação 1 estrela, dentista chocado",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "phonebuzz",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 3.0,
+   "end": 7.6,
+   "line": "O primeiro impulso é rebater, pedir para tirar do ar ou fingir que não viu.",
+   "scene": "bp 3 impulsos: REBATER / TIRAR DO AR / FINGIR QUE NÃO VIU",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -17
+    },
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -17
+    },
+    {
+     "at": 3.2,
+     "name": "pop",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 7.6,
+   "end": 9.0,
+   "line": "Não faça nada disso.",
+   "scene": "bp os 3 cards riscados com X",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "buzz",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 9.0,
+   "end": 12.05,
+   "line": "Respire e responda em público, com calma e educação.",
+   "scene": "clinic: dentista respira, pega o celular; COM CALMA",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "sfx": []
+  },
+  {
+   "id": "s05",
+   "start": 12.05,
+   "end": 16.15,
+   "line": "Agradeça o retorno, sem discutir e sem expor nada do atendimento.",
+   "scene": "celular: resposta sendo digitada + checklist",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "tick",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 16.15,
+   "end": 19.0,
+   "line": "O sigilo do paciente vem antes de qualquer defesa.",
+   "scene": "bp ficha do paciente + cadeado SIGILO",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "blip",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 19.0,
+   "end": 21.65,
+   "line": "Convide para continuar a conversa no particular.",
+   "scene": "bp público → particular (balões)",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "swish",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 21.65,
+   "end": 25.25,
+   "line": "Avaliação falsa? Aí sim, denuncie pelo próprio Google.",
+   "scene": "bp card com bandeira DENUNCIAR, SÓ SE FOR FALSA",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.9,
+     "name": "ding",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 25.25,
+   "end": 28.45,
+   "line": "Lembre: quem lê a sua resposta é o próximo paciente.",
+   "scene": "close paciente novo lendo, balão com avaliação + resposta",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": -1
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   },
+   "sfx": []
+  },
+  {
+   "id": "s10",
+   "start": 28.45,
+   "end": 30.95,
+   "line": "E peça avaliação a quem saiu satisfeito.",
+   "scene": "clinic: paciente satisfeito se despede, dentista pede",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "sfx": []
+  },
+  {
+   "id": "s11",
+   "start": 30.95,
+   "end": 32.8,
+   "line": "Sem brinde, sem troca.",
+   "scene": "bp presente riscado",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": 32.8,
+   "end": 34.55,
+   "line": "Reputação também é marketing.",
+   "scene": "bp estrelas acendendo, REPUTAÇÃO TAMBÉM É MARKETING",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "shimmer",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 34.55,
+   "end": 37.803,
+   "line": "A Nexora cuida disso com você.",
+   "scene": "encerramento dentista acena, pílula WhatsApp, topo livre p/ logo",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -27
+   },
+   "sfx": [],
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 9.0,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 9.0,
+   "end": 37.803,
+   "mood": "hopeful",
+   "intensity": 0.45
+  }
+ ]
+}

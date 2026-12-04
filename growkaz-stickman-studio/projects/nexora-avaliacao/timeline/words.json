@@ -1,0 +1,530 @@
+{
+ "source": "script:script.json",
+ "words": [
+  {
+   "word": "Chegou",
+   "start": 0.0,
+   "end": 0.303
+  },
+  {
+   "word": "uma",
+   "start": 0.323,
+   "end": 0.424
+  },
+  {
+   "word": "avaliação",
+   "start": 0.444,
+   "end": 0.929
+  },
+  {
+   "word": "de",
+   "start": 0.949,
+   "end": 0.99
+  },
+  {
+   "word": "uma",
+   "start": 1.02,
+   "end": 1.1
+  },
+  {
+   "word": "estrela",
+   "start": 1.121,
+   "end": 1.514
+  },
+  {
+   "word": "no",
+   "start": 1.565,
+   "end": 1.636
+  },
+  {
+   "word": "Google",
+   "start": 1.676,
+   "end": 1.979
+  },
+  {
+   "word": "da",
+   "start": 1.999,
+   "end": 2.1
+  },
+  {
+   "word": "sua",
+   "start": 2.15,
+   "end": 2.291
+  },
+  {
+   "word": "clínica.",
+   "start": 2.322,
+   "end": 2.928
+  },
+  {
+   "word": "O",
+   "start": 3.059,
+   "end": 3.11
+  },
+  {
+   "word": "primeiro",
+   "start": 3.17,
+   "end": 3.432
+  },
+  {
+   "word": "impulso",
+   "start": 3.453,
+   "end": 3.786
+  },
+  {
+   "word": "é",
+   "start": 3.806,
+   "end": 3.826
+  },
+  {
+   "word": "rebater,",
+   "start": 3.867,
+   "end": 4.472
+  },
+  {
+   "word": "pedir",
+   "start": 4.603,
+   "end": 4.977
+  },
+  {
+   "word": "para",
+   "start": 5.037,
+   "end": 5.199
+  },
+  {
+   "word": "tirar",
+   "start": 5.23,
+   "end": 5.502
+  },
+  {
+   "word": "do",
+   "start": 5.563,
+   "end": 5.643
+  },
+  {
+   "word": "ar",
+   "start": 5.724,
+   "end": 5.926
+  },
+  {
+   "word": "ou",
+   "start": 6.138,
+   "end": 6.239
+  },
+  {
+   "word": "fingir",
+   "start": 6.279,
+   "end": 6.613
+  },
+  {
+   "word": "que",
+   "start": 6.653,
+   "end": 6.714
+  },
+  {
+   "word": "não",
+   "start": 6.743,
+   "end": 6.855
+  },
+  {
+   "word": "viu.",
+   "start": 6.885,
+   "end": 7.218
+  },
+  {
+   "word": "Não",
+   "start": 7.824,
+   "end": 7.945
+  },
+  {
+   "word": "faça",
+   "start": 7.976,
+   "end": 8.188
+  },
+  {
+   "word": "nada",
+   "start": 8.228,
+   "end": 8.42
+  },
+  {
+   "word": "disso.",
+   "start": 8.46,
+   "end": 8.864
+  },
+  {
+   "word": "Respire",
+   "start": 9.106,
+   "end": 9.621
+  },
+  {
+   "word": "e",
+   "start": 9.671,
+   "end": 9.712
+  },
+  {
+   "word": "responda",
+   "start": 9.752,
+   "end": 10.085
+  },
+  {
+   "word": "em",
+   "start": 10.106,
+   "end": 10.146
+  },
+  {
+   "word": "público,",
+   "start": 10.197,
+   "end": 10.661
+  },
+  {
+   "word": "com",
+   "start": 10.681,
+   "end": 10.803
+  },
+  {
+   "word": "calma",
+   "start": 10.863,
+   "end": 11.176
+  },
+  {
+   "word": "e",
+   "start": 11.237,
+   "end": 11.277
+  },
+  {
+   "word": "educação.",
+   "start": 11.297,
+   "end": 11.893
+  },
+  {
+   "word": "Agradeça",
+   "start": 12.176,
+   "end": 12.68
+  },
+  {
+   "word": "o",
+   "start": 12.71,
+   "end": 12.73
+  },
+  {
+   "word": "retorno,",
+   "start": 12.781,
+   "end": 13.266
+  },
+  {
+   "word": "sem",
+   "start": 13.306,
+   "end": 13.457
+  },
+  {
+   "word": "discutir",
+   "start": 13.498,
+   "end": 13.992
+  },
+  {
+   "word": "e",
+   "start": 14.144,
+   "end": 14.245
+  },
+  {
+   "word": "sem",
+   "start": 14.296,
+   "end": 14.457
+  },
+  {
+   "word": "expor",
+   "start": 14.497,
+   "end": 14.74
+  },
+  {
+   "word": "nada",
+   "start": 14.841,
+   "end": 15.133
+  },
+  {
+   "word": "do",
+   "start": 15.163,
+   "end": 15.224
+  },
+  {
+   "word": "atendimento.",
+   "start": 15.255,
+   "end": 15.961
+  },
+  {
+   "word": "O",
+   "start": 16.295,
+   "end": 16.355
+  },
+  {
+   "word": "sigilo",
+   "start": 16.456,
+   "end": 16.799
+  },
+  {
+   "word": "do",
+   "start": 16.839,
+   "end": 16.9
+  },
+  {
+   "word": "paciente",
+   "start": 16.941,
+   "end": 17.375
+  },
+  {
+   "word": "vem",
+   "start": 17.415,
+   "end": 17.557
+  },
+  {
+   "word": "antes",
+   "start": 17.597,
+   "end": 17.819
+  },
+  {
+   "word": "de",
+   "start": 17.839,
+   "end": 17.89
+  },
+  {
+   "word": "qualquer",
+   "start": 17.94,
+   "end": 18.233
+  },
+  {
+   "word": "defesa.",
+   "start": 18.293,
+   "end": 18.858
+  },
+  {
+   "word": "Convide",
+   "start": 19.142,
+   "end": 19.556
+  },
+  {
+   "word": "para",
+   "start": 19.596,
+   "end": 19.727
+  },
+  {
+   "word": "continuar",
+   "start": 19.767,
+   "end": 20.161
+  },
+  {
+   "word": "a",
+   "start": 20.191,
+   "end": 20.211
+  },
+  {
+   "word": "conversa",
+   "start": 20.252,
+   "end": 20.605
+  },
+  {
+   "word": "no",
+   "start": 20.645,
+   "end": 20.696
+  },
+  {
+   "word": "particular.",
+   "start": 20.726,
+   "end": 21.383
+  },
+  {
+   "word": "Avaliação",
+   "start": 21.827,
+   "end": 22.322
+  },
+  {
+   "word": "falsa?",
+   "start": 22.362,
+   "end": 22.907
+  },
+  {
+   "word": "Aí",
+   "start": 23.19,
+   "end": 23.391
+  },
+  {
+   "word": "sim,",
+   "start": 23.452,
+   "end": 23.674
+  },
+  {
+   "word": "denuncie",
+   "start": 23.704,
+   "end": 24.068
+  },
+  {
+   "word": "pelo",
+   "start": 24.098,
+   "end": 24.24
+  },
+  {
+   "word": "próprio",
+   "start": 24.27,
+   "end": 24.523
+  },
+  {
+   "word": "Google.",
+   "start": 24.563,
+   "end": 25.017
+  },
+  {
+   "word": "Lembre:",
+   "start": 25.401,
+   "end": 25.865
+  },
+  {
+   "word": "quem",
+   "start": 26.198,
+   "end": 26.339
+  },
+  {
+   "word": "lê",
+   "start": 26.41,
+   "end": 26.501
+  },
+  {
+   "word": "a",
+   "start": 26.531,
+   "end": 26.551
+  },
+  {
+   "word": "sua",
+   "start": 26.592,
+   "end": 26.703
+  },
+  {
+   "word": "resposta",
+   "start": 26.733,
+   "end": 27.147
+  },
+  {
+   "word": "é",
+   "start": 27.167,
+   "end": 27.188
+  },
+  {
+   "word": "o",
+   "start": 27.228,
+   "end": 27.258
+  },
+  {
+   "word": "próximo",
+   "start": 27.298,
+   "end": 27.631
+  },
+  {
+   "word": "paciente.",
+   "start": 27.672,
+   "end": 28.308
+  },
+  {
+   "word": "E",
+   "start": 28.52,
+   "end": 28.601
+  },
+  {
+   "word": "peça",
+   "start": 28.682,
+   "end": 28.914
+  },
+  {
+   "word": "avaliação",
+   "start": 28.934,
+   "end": 29.418
+  },
+  {
+   "word": "a",
+   "start": 29.449,
+   "end": 29.47
+  },
+  {
+   "word": "quem",
+   "start": 29.51,
+   "end": 29.65
+  },
+  {
+   "word": "saiu",
+   "start": 29.702,
+   "end": 29.893
+  },
+  {
+   "word": "satisfeito.",
+   "start": 29.934,
+   "end": 30.59
+  },
+  {
+   "word": "Sem",
+   "start": 31.196,
+   "end": 31.387
+  },
+  {
+   "word": "brinde,",
+   "start": 31.428,
+   "end": 31.811
+  },
+  {
+   "word": "sem",
+   "start": 31.912,
+   "end": 32.094
+  },
+  {
+   "word": "troca.",
+   "start": 32.144,
+   "end": 32.549
+  },
+  {
+   "word": "Reputação",
+   "start": 32.932,
+   "end": 33.548
+  },
+  {
+   "word": "também",
+   "start": 33.588,
+   "end": 33.87
+  },
+  {
+   "word": "é",
+   "start": 33.901,
+   "end": 33.922
+  },
+  {
+   "word": "marketing.",
+   "start": 33.972,
+   "end": 34.477
+  },
+  {
+   "word": "A",
+   "start": 34.628,
+   "end": 34.678
+  },
+  {
+   "word": "Nexora",
+   "start": 34.759,
+   "end": 35.163
+  },
+  {
+   "word": "cuida",
+   "start": 35.193,
+   "end": 35.396
+  },
+  {
+   "word": "disso",
+   "start": 35.436,
+   "end": 35.597
+  },
+  {
+   "word": "com",
+   "start": 35.617,
+   "end": 35.718
+  },
+  {
+   "word": "você.",
+   "start": 35.759,
+   "end": 36.303
+  }
+ ]
+}

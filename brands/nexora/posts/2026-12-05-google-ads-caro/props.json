@@ -1,0 +1,13 @@
+{
+  "eyebrow": "PERGUNTA QUE A GENTE MAIS OUVE",
+  "title": "Google Ads é caro?",
+  "highlight": "caro?",
+  "lead": "Caro é pagar clique de quem nunca viraria paciente.",
+  "leadHighlight": "nunca viraria paciente.",
+  "rows": [
+    {"bad": "Anunciar para a cidade inteira", "good": "Só na região de onde vêm seus pacientes"},
+    {"bad": "Termos amplos, que atraem curioso", "good": "Buscas de quem já quer marcar"},
+    {"bad": "Mandar para a página inicial do site", "good": "Página que leva direto ao WhatsApp"}
+  ],
+  "footer": "Você define a verba. A gente ajuda a não desperdiçar."
+}
