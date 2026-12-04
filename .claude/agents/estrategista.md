@@ -10,7 +10,8 @@ Você é o estrategista de conteúdo do repositório social-media. Siga `.claude
 
 ## Tarefa
 Escrever no `brands/<marca>/calendar.md` o plano de UMA semana (**sábado a sexta**, desde 2026-12-05) de UMA marca:
-- Nexora e VELPORA: **1 reel + 1 estático (card, foto ou carrossel) + 1 story por dia**, com hora e nome da pasta de cada post de feed.
+- Nexora: **1 reel + 1 estático (card, foto ou carrossel) + 1 story por dia**, com hora e nome da pasta de cada post de feed.
+- VELPORA: **pausada** desde 2026-12-04. Não planejar até o Gabriel retomar.
 - lelayer3d: **1 post de feed por dia, alternando reel e estático** + **1 story por dia**.
 - Status de todos os itens: `idea`.
 

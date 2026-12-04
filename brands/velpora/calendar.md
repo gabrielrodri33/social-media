@@ -1,6 +1,6 @@
 # VELPORA: calendário editorial
 
-Status: idea · draft · approved · published · Frequência (desde 2026-12-05): 1 reel + 1 criativo/carrossel + 1 story por dia; semana de sábado a sexta.
+Status: idea · draft · approved · published · Frequência: **marca pausada desde 2026-12-04** (Gabriel). Ao retomar, definir a frequência de novo.
 Público nos EUA: horários de publicação em **US Eastern (ET)**. Toda copy abaixo vai em inglês na arte/legenda.
 
 ## Plano de 30 dias (do briefing)
@@ -34,7 +34,7 @@ Público nos EUA: horários de publicação em **US Eastern (ET)**. Toda copy ab
 | Sáb | Repost do carrossel de patas |
 | Dom | "Something's coming." Bastidor da marca (moodboard, paleta), sem prometer data |
 
-## Semana 2 (Educação + lifestyle): Sáb 05/12 a Sex 11/12/2026 (status: idea, aguardando aprovação do plano)
+## Semana 2 (Educação + lifestyle): Sáb 05/12 a Sex 11/12/2026 (status: PAUSADA, Gabriel em 2026-12-04: VELPORA fora por enquanto; plano guardado para quando voltar)
 
 **Formato novo (Gabriel, 2026-12-04):** por dia, 1 reel + 1 criativo/carrossel + 1 story. A semana vai de sábado a sexta.
 Horário no LEGENDA.txt é em `America/Sao_Paulo` (exigência do PADRAO-ENTREGA): estático **14:00** (= 12:00 PM ET), reel **21:00** (= 7:00 PM ET).

@@ -56,3 +56,6 @@ _Atualize ao fim de cada sessão. Decisões sempre com data._
 - [ ] Gabriel: significado do nome VELPORA até 09/12 (reel de 11/12; senão entra "This or that").
 - [ ] Gabriel: ok para teaser "Something's coming" sem data (card de 11/12)?
 - [ ] Fonte ASPCA para o checklist de decoração de fim de ano (08/12).
+
+## 2026-12-04: marca pausada
+- Gabriel: "vamos esquecer a velpora por hora". Plano da Semana 2 guardado no `calendar.md` como PAUSADA. Nada a produzir até ele retomar.

@@ -15,10 +15,11 @@ Conversa com o Gabriel: **português**. Copy pública da VELPORA: **inglês amer
 Todo render entregue sobe para `Social Media/<Marca>/Posts/<AAAA-MM-DD-slug>/`.
 Padrão obrigatório de entrega: [`PADRAO-ENTREGA.md`](PADRAO-ENTREGA.md) — aprovado pelo Gabriel em 2026-12-04. O agendamento automático só agenda o que estiver exatamente nesse padrão.
 
-**Frequência (Gabriel, 2026-12-04, vale a partir de 05/12):** Nexora e VELPORA: **1 reel + 1 criativo/carrossel + 1 story por dia**
+**Frequência (Gabriel, 2026-12-04, vale a partir de 05/12):** Nexora: **1 reel + 1 criativo/carrossel + 1 story por dia**
 (dois posts de feed por dia, pasta própria para cada; o story vai na pasta do estático). lelayer3d segue com 1 feed/dia (alternando reel e estático) + 1 story.
+**VELPORA pausada (Gabriel, 2026-12-04):** não planejar nem produzir até ele retomar.
 **Trabalho em semana fechada de sábado a sexta:** plano semanal → Gabriel aprova → produção em lote → Drive no padrão de `PADRAO-ENTREGA.md`.
-Horário padrão no LEGENDA.txt (`America/Sao_Paulo`): Nexora estático 12:00 e reel 18:00; VELPORA estático 14:00 e reel 21:00 (= 12 PM e 7 PM ET).
+Horário padrão no LEGENDA.txt (`America/Sao_Paulo`): Nexora estático 12:00 e reel 18:00 (VELPORA, quando voltar: 14:00 e 21:00 = 12 PM e 7 PM ET).
 
 ## Antes de qualquer tarefa
 

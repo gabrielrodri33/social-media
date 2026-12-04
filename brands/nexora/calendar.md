@@ -44,19 +44,21 @@ As linhas de 05/12 e 06/12 da Semana 1 foram substituídas por esta semana.
 | Sáb 05/12 | 12:00 | Criativo | Educação | "Google Ads é caro?" Caro é pagar clique de quem nunca viraria paciente (já produzido, draft no Drive). | Salve | `2026-12-05-google-ads-caro` | aprovação do Gabriel |
 | Sáb 05/12 | 18:00 | Reel | Dor | "Respondeu 3 horas depois? Ela já marcou em outra clínica." Quem pede orçamento no WhatsApp fala com mais de uma clínica: resposta rápida + mensagem pronta. Sem estatística. | Diagnóstico gratuito (WhatsApp) | `2026-12-05-whatsapp-demora-reel` | — |
 | Dom 06/12 | 12:00 | Carrossel | Método | "4 perguntas que o relatório de marketing da sua clínica precisa responder": quanto investiu, quantas conversas chegaram, de onde vieram, quanto custou cada uma. | Salve | `2026-12-06-relatorio-4-perguntas` | — |
-| Dom 06/12 | 18:00 | Reel | Educação | "A bio do Instagram da clínica em 3 linhas": especialidade + bairro, o diferencial, link direto para o WhatsApp. | Siga | `2026-12-06-bio-instagram-reel` | — (substitui `agenda-janeiro`, já marcado `published`) |
+| Dom 06/12 | 18:00 | Reel | Dor | **Landing page.** "Faça o teste agora: abra o link do seu anúncio no celular, no 4G." Demorou, cortou texto, o botão sumiu? O clique pago foi embora. Sem estatística de abandono. | Diagnóstico gratuito | `2026-12-06-teste-celular-reel` | — (substitui `agenda-janeiro`, já marcado `published`) |
 | Seg 07/12 | 12:00 | Card | Posicionamento | "Antes e depois no Instagram da clínica: pode?" O que o CFO restringe e por que a Nexora não usa. | Envie para seu sócio | `2026-12-07-antes-depois-cfo` | **texto vigente da norma do CFO sobre publicidade** (fonte oficial). Sem fonte, não sai. |
 | Seg 07/12 | 18:00 | Reel | Método | "De onde vieram seus últimos 10 pacientes?" É a primeira pergunta do diagnóstico. Se a resposta é "não sei", o problema começa aí. | Diagnóstico gratuito | `2026-12-07-ultimos-10-pacientes-reel` | — |
 | Ter 08/12 | 12:00 | Carrossel | Educação | "Como pedir avaliação no Google (com mensagem pronta)": momento certo, link direto, texto para copiar. Sem brinde em troca (política do Google). | Salve | `2026-12-08-pedir-avaliacao` | — |
-| Ter 08/12 | 18:00 | Reel | Educação | "Seu paciente gostou. Por que não avaliou?" Ninguém pediu, ou pediram do jeito errado. | Siga | `2026-12-08-pedir-avaliacao-reel` | — |
-| Qua 09/12 | 12:00 | Carrossel | Educação | "5 posts que a clínica pode fazer sem antes e depois": equipe, bastidor da esterilização, dúvida frequente, estrutura, explicação de procedimento. | Salve | `2026-12-09-posts-sem-antes-depois` | fotos de banco sem rosto (Unsplash) |
-| Qua 09/12 | 18:00 | Reel | Posicionamento | "O que a Nexora não faz": não garante paciente, não usa antes e depois, não deixa conta no nosso nome, não prende com fidelidade. | Siga | `2026-12-09-o-que-nao-fazemos-reel` | **Gabriel: o contrato tem fidelidade ou multa?** Se tiver, o item sai. |
-| Qui 10/12 | 12:00 | Card | Educação | "'Dentista perto de mim' ou 'implante dentário em Moema'?" Quanto mais específica a busca, mais perto de marcar. | Salve | `2026-12-10-busca-especifica` | — |
+| Ter 08/12 | 18:00 | Reel | Educação | **Landing page.** "O que a página da clínica precisa mostrar antes de qualquer rolagem": tratamento + bairro no título, botão do WhatsApp, foto real da clínica, endereço. | Salve | `2026-12-08-primeira-tela-reel` | foto real da clínica: Unsplash sem rosto ou mockup rotulado "exemplo" |
+| Qua 09/12 | 12:00 | Carrossel | Educação | **Landing page.** "Site ou landing page: qual a diferença?" O site apresenta a clínica inteira; a landing page tem um tratamento, um público e um botão. Para anúncio, a segunda. | Salve | `2026-12-09-site-ou-landing` | — |
+| Qua 09/12 | 18:00 | Reel | Posicionamento | "O que a Nexora não faz": não garante paciente, não usa antes e depois, não deixa conta nem página no nosso nome. (Fidelidade/multa: fora, decisão do Gabriel.) | Siga | `2026-12-09-o-que-nao-fazemos-reel` | — |
+| Qui 10/12 | 12:00 | Card | Educação | **Landing page.** "Quem buscou 'implante dentário' não quer cair numa página de clareamento." Uma página por tratamento anunciado. | Salve | `2026-12-10-pagina-por-tratamento` | **Gabriel: a Nexora entrega uma página por tratamento?** Se não, o card vira "o anúncio e a página falam do mesmo tratamento" |
 | Qui 10/12 | 18:00 | Reel | Dor | "Seu anúncio aparece para quem procura 'dentista grátis'?" Palavras negativas: o dinheiro que vaza sem ninguém ver. | Diagnóstico gratuito | `2026-12-10-palavras-negativas-reel` | — |
 | Sex 11/12 | 12:00 | Card | Conversão | "Diagnóstico gratuito: o que você recebe" (3 itens). | Chame no WhatsApp | `2026-12-11-diagnostico-o-que-recebe` | **escopo real do diagnóstico** (`content/site.ts` do lp-nexora ou Gabriel) |
-| Sex 11/12 | 18:00 | Reel | Conversão | "Antes de contratar qualquer agência, faça 3 perguntas": as contas ficam no nome de quem? O que entra no relatório? Vocês garantem resultado? (Se sim, desconfie.) | Diagnóstico gratuito | `2026-12-11-perguntas-agencia-reel` | — |
+| Sex 11/12 | 18:00 | Reel | Conversão | "Antes de contratar qualquer agência, faça 3 perguntas": as contas e a landing page ficam no nome de quem? O que entra no relatório? Vocês garantem resultado? (Se sim, desconfie.) | Diagnóstico gratuito | `2026-12-11-perguntas-agencia-reel` | — |
 
-Pilares no feed: Educação 6, Dor 2, Método 2, Posicionamento 2, Conversão 2.
+Pilares no feed: Educação 5, Dor 3, Método 2, Posicionamento 2, Conversão 2. **Landing page em 4 posts** (06, 08, 09 e 10/12) + citada em 09 e 11/12
+(pedido do Gabriel em 2026-12-04). Não repetir o gancho já publicado em 28/11 ("O anúncio traz o clique. A página transforma em conversa").
+Sem taxa de conversão, tempo de carregamento ou estatística de abandono: nada de número sem fonte.
 
 ### Stories (1 por dia, na pasta do estático)
 | Data | Story (figurinha + texto) | Depende de |
@@ -65,7 +67,7 @@ Pilares no feed: Educação 6, Dor 2, Método 2, Posicionamento 2, Conversão 2.
 | Dom 06/12 | Caixa de perguntas: "Que dúvida sobre o marketing da sua clínica você quer ver aqui?" (as respostas viram pauta) | — |
 | Seg 07/12 | Enquete: "Você sabe de onde vieram seus últimos 10 pacientes?" Sei / Mais ou menos / Não faço ideia | — |
 | Ter 08/12 | Quiz: "Pode dar brinde em troca de avaliação no Google?" Pode / Não pode (resposta: não pode) | link da política do Google na ficha |
-| Qua 09/12 | Bastidor: a tela de produção de um post + figurinha de reação | — |
+| Qua 09/12 | Enquete: "Seu anúncio leva o paciente para onde?" Instagram / Site / Página própria / Direto no WhatsApp | — |
 | Qui 10/12 | Enquete: "Você já olhou os termos de pesquisa do seu Google Ads?" Já olhei / O que é isso? | — |
 | Sex 11/12 | Figurinha de link para o WhatsApp: "Diagnóstico gratuito, sem compromisso" | — |
 

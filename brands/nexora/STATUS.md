@@ -153,7 +153,9 @@
 - Plano em `calendar.md` (Semana 2), status `idea`, **aguardando aprovação do Gabriel**. 14 feeds + 7 stories. Estático 12:00, reel 18:00.
 - Sábado 05/12 reaproveita `google-ads-caro` (criativo + story, já em draft no Drive). 06/12 ganhou reel novo (bio do Instagram)
   porque `agenda-janeiro` está marcado `published`.
-- [ ] Gabriel: o contrato tem fidelidade/multa? (reel de 09/12)
+- 2026-12-04 (ajuste do Gabriel): **nada sobre fidelidade ou multa** em nenhum post. Mais landing page no roteiro: 4 posts (06, 08, 09, 10/12)
+  substituíram bio do Instagram, reel de avaliação, "5 posts sem antes e depois" e "busca específica" (guardados como pauta futura).
+- [ ] Gabriel: a Nexora entrega uma landing page por tratamento? (card de 10/12)
 - [ ] Gabriel ou fonte oficial: texto vigente da norma do CFO sobre publicidade (card de 07/12).
 - [ ] Escopo real do diagnóstico gratuito (card de 11/12).
 - [ ] Licença ElevenLabs (plano gratuito sem uso comercial): até resolver, reels da semana sem narração (texto na tela + música do app).
