@@ -13,6 +13,7 @@ Conversa com o Gabriel: **português**. Copy pública da VELPORA: **inglês amer
 
 **Arquivo final dos posts: Google Drive, pasta "Social Media"** (IDs e convenção em [`DRIVE.md`](DRIVE.md)).
 Todo render entregue sobe para `Social Media/<Marca>/Posts/<AAAA-MM-DD-slug>/`.
+Padrão obrigatório de entrega: [`PADRAO-ENTREGA.md`](PADRAO-ENTREGA.md) — aprovado pelo Gabriel em 2026-12-04. O agendamento automático só agenda o que estiver exatamente nesse padrão.
 
 **Frequência (revisada em 2026-11-26), igual para as 3 marcas:** 1 post de feed por dia (alternando reel e criativo/foto/carrossel) + 1 story por dia.
 São 6 peças por dia no total (~42/semana). Produza em lote semanal a partir de templates reaproveitáveis.
@@ -60,7 +61,7 @@ O status fica no frontmatter de `post.md` e no `calendar.md`. **Só marque `appr
 4. **Confira os frames** (abra o PNG; em vídeo, extraia frames do início, meio e fim) antes de entregar.
 5. Narração (reel): `node scripts/tts.mjs <marca> <dia>` gera `voice.mp3` + `voice-timings.json`; renderize de novo
    e as cenas passam a seguir o tempo da fala. Sem voz, o reel usa tempo de leitura.
-6. Suba o render para o Drive (ver `DRIVE.md`), grave `drive_folder:` no `post.md` e atualize `calendar.md`.
+6. Suba o render para o Drive (ver `DRIVE.md`), seguindo PADRAO-ENTREGA.md (LEGENDA.txt com TIPO/DATA/HORA, nomes de mídia 01.mp4/01.jpg/capa.jpg, sem RASCUNHO- na versão final), grave `drive_folder:` no `post.md` e atualize `calendar.md`.
 
 ## Operação de agentes
 

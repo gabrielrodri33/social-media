@@ -18,6 +18,7 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 - Grave o ID da subpasta no frontmatter do `post.md` (`drive_folder:`).
 - Antes de criar pasta, procure se já existe (`title contains` + `parentId`) para não duplicar.
 - Upload pela ferramenta do Google Drive com referência de arquivo (`sha256:<hash>:<caminho>`), sem conversão.
+- Padrão de entrega obrigatório: [`PADRAO-ENTREGA.md`](PADRAO-ENTREGA.md) é a fonte da verdade (aprovado pelo Gabriel em 2026-12-04). Resumo: pasta `YYYY-MM-DD-slug`; `LEGENDA.txt` final com cabeçalho `TIPO` / `DATA` / `HORA` (fuso `America/Sao_Paulo`, padrão `18:00`); mídia nomeada `01.mp4` / `01.jpg` / `capa.jpg` (carrossel: `01.jpg`, `02.jpg`…; story: `01-story.png` / `01-story.mp4`); só a versão final sem `RASCUNHO-` pode ser agendada pelo Mestre.
 
 ## Subpastas de posts já criadas
 | Post | ID |
