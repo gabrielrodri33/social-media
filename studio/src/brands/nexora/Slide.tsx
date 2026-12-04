@@ -70,7 +70,7 @@ export const Slide: React.FC<SlideProps> = ({kind, index, total, eyebrow, title,
       <AbsoluteFill style={{padding: `${SAFE.feed.top}px ${kind === 'cover' ? SAFE.feedGrid.x : SAFE.feed.x}px ${SAFE.feed.bottom}px`}}>
         <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
           <NexoraLogo variant={kind === 'point' ? 'symbol' : 'logo'} theme="dark" height={kind === 'point' ? 64 : 84} />
-          <div style={{fontFamily: FONT, fontWeight: 600, fontSize: 26, letterSpacing: 3, color: C.sky}}>{index}/{total}</div>
+          <div style={{fontFamily: FONT, fontWeight: 600, fontSize: 34, letterSpacing: 3, color: C.sky}}>{index}/{total}</div>
         </div>
         <div style={{flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>
           {eyebrow && <Pill>{eyebrow}</Pill>}
@@ -98,7 +98,7 @@ export const Slide: React.FC<SlideProps> = ({kind, index, total, eyebrow, title,
                   {it.icon && <div style={{flex: 'none', width: 66, height: 66, borderRadius: 18, background: `${C.cyan}1f`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Icon name={it.icon} size={40} color={C.cyan} /></div>}
                   <div>
                     <div style={{fontFamily: DISPLAY, fontWeight: 700, fontSize: 36, color: C.white}}>{it.text}</div>
-                    {it.sub && <div style={{marginTop: 4, fontFamily: FONT, fontSize: 28, lineHeight: 1.3, color: C.ice}}>{it.sub}</div>}
+                    {it.sub && <div style={{marginTop: 4, fontFamily: FONT, fontSize: 34, lineHeight: 1.25, color: C.ice}}>{it.sub}</div>}
                   </div>
                 </div>
               ))}
@@ -112,7 +112,7 @@ export const Slide: React.FC<SlideProps> = ({kind, index, total, eyebrow, title,
           )}
           {button && <div style={{marginTop: 48, display: 'flex'}}><CtaButton label={button} size={40} /></div>}
         </div>
-        <div style={{fontFamily: FONT, fontWeight: 600, fontSize: 28, color: C.sky, alignSelf: kind === 'cta' ? 'flex-start' : 'flex-end'}}>
+        <div style={{fontFamily: FONT, fontWeight: 600, fontSize: 34, color: C.sky, alignSelf: kind === 'cta' ? 'flex-start' : 'flex-end'}}>
           {kind === 'cta' ? 'Link na bio · @mkt.nexora' : 'Arraste →'}
         </div>
       </AbsoluteFill>

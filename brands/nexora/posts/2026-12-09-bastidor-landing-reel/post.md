@@ -46,6 +46,7 @@ Sem narração (tempo de leitura). **Música: adicionar no app** (biblioteca lib
 
 ## Revisões
 2026-12-04 · revisor-copy · APROVADO · 0
+2026-12-04 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

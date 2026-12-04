@@ -40,6 +40,8 @@ Estático, sem narração.
 
 ## Revisões
 2026-12-04 · revisor-copy · APROVADO · 0
+2026-12-04 · revisor-visual · REPROVADO · 1
+2026-12-04 · sessão principal · correção aplicada no template (StatementCard/Slide): textos pequenos de 26/28 para 34 px; feed re-renderizado.
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:
