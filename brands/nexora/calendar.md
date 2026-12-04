@@ -32,65 +32,49 @@ Status: idea · draft · approved · published · Frequência (desde 2026-12-05)
 | Sáb | Repost do card + link do WhatsApp |
 | Dom | Enquete: "Já planejou janeiro?" Sim / Ainda não |
 
-## Semana 2: Sáb 05/12 a Sex 11/12/2026 (status: idea; versão 3, refeita em 2026-12-04 a pedido do Gabriel)
+## Semana 2: Sáb 05/12 a Sex 11/12/2026 (status: idea; versão 4, refeita em 2026-12-04 a pedido do Gabriel)
 
-**Formato (Gabriel, 2026-12-04):** por dia, 1 reel + 1 criativo/carrossel + 1 story. Semana de sábado a sexta.
-Horário (`America/Sao_Paulo`): estático **12:00**, reel **18:00**. Uma pasta por post de feed (repo e Drive, mesmo nome);
-o story do dia vai na pasta do estático. As linhas de 05/12 e 06/12 da Semana 1 foram substituídas por esta semana.
-**Versão 3:** mantém as pautas da versão 1 que o Gabriel aprovou ("negócios de marketing", dor) e **acrescenta landing page**
-(jornada do paciente no sábado + 3 posts dedicados + citação na sexta). Nada sobre fidelidade ou multa.
-Não cabe tudo em 14 posts: o que sobrou está em "Pauta guardada", abaixo, para a semana 3.
+**Formato:** por dia, 1 reel (18:00) + 1 criativo/carrossel (12:00) + 1 story, horário de São Paulo. Uma pasta por post de feed.
+**Versão 4:** o Gabriel reprovou a v3 (temas repetidos do que já saiu: WhatsApp que demora, site × landing page; e "uma landing page por tratamento" não faz sentido).
+Mantido só o reel da jornada do paciente. Todos os outros temas são novos no perfil. Landing page entra pelo lado prático (confiança, botão, remarketing, medição, bastidor).
 
-| Data | Hora | Formato | Pilar | Tema / gancho | CTA | Pasta | Depende de |
-|---|---|---|---|---|---|---|---|
-| Sáb 05/12 | 12:00 | Criativo | Educação | "Google Ads é caro?" Caro é pagar clique de quem nunca viraria paciente (já produzido, draft no Drive). | Salve | `2026-12-05-google-ads-caro` | aprovação do Gabriel |
-| Sáb 05/12 | 18:00 | Reel narrado | Método | **Landing page. A jornada do paciente, narrada (ideia do Gabriel):** a voz explica cada etapa e quem é responsável por ela: paciente busca → Google Ads mostra a clínica entre os primeiros para quem está perto → landing page dedicada leva ao botão → WhatsApp: a recepção tira dúvidas e agenda. O reel de 28/11 foi sem voz e parava na 1ª mensagem; este explica e vai até o agendamento. Roteiro abaixo. | Chame no WhatsApp | `2026-12-05-jornada-paciente-reel` | voz ElevenLabs (plano gratuito, sem licença comercial; saldo de caracteres a conferir). Formato: **bonecos animados GrowKaz** (Gabriel, 2026-12-04) |
-| Dom 06/12 | 12:00 | Carrossel | Educação | **Landing page.** "Site ou landing page: qual a diferença?" O site apresenta a clínica inteira; a landing page tem um tratamento, um público e um botão. Para anúncio, a segunda. | Salve | `2026-12-06-site-ou-landing` | — |
-| Dom 06/12 | 18:00 | Reel | Dor | "Respondeu 3 horas depois? Ela já marcou em outra clínica." O 4º passo da jornada: quem chama no WhatsApp fala com mais de uma clínica. Template `Nexora-ChatReel`. Sem estatística. | Diagnóstico gratuito | `2026-12-06-whatsapp-demora-reel` | — |
-| Seg 07/12 | 12:00 | Card | Posicionamento | "Antes e depois no Instagram da clínica: pode?" O que o CFO restringe e por que a Nexora não usa. | Envie para seu sócio | `2026-12-07-antes-depois-cfo` | **texto vigente da norma do CFO** (fonte oficial). Sem ela até 06/12, entra "4 perguntas que o relatório precisa responder". |
-| Seg 07/12 | 18:00 | Reel | Método | "De onde vieram seus últimos 10 pacientes?" É a primeira pergunta do diagnóstico. Se a resposta é "não sei", o problema começa aí. | Diagnóstico gratuito | `2026-12-07-ultimos-10-pacientes-reel` | — |
-| Ter 08/12 | 12:00 | Carrossel | Educação | "Como pedir avaliação no Google (com mensagem pronta)": momento certo, link direto, texto para copiar. Sem brinde em troca (política do Google). | Salve | `2026-12-08-pedir-avaliacao` | — |
-| Ter 08/12 | 18:00 | Reel | Educação | **Landing page.** "O que a página da clínica precisa mostrar antes de qualquer rolagem": tratamento + bairro no título, botão do WhatsApp, foto real da clínica, endereço. | Salve | `2026-12-08-primeira-tela-reel` | tela genérica rotulada "exemplo" |
-| Qua 09/12 | 12:00 | Carrossel | Educação | "5 posts que a clínica pode fazer sem antes e depois": equipe, bastidor da esterilização, dúvida frequente, estrutura, explicação de procedimento. | Salve | `2026-12-09-posts-sem-antes-depois` | fotos de banco sem rosto (Unsplash) |
-| Qua 09/12 | 18:00 | Reel | Posicionamento | "O que a Nexora não faz": não garante paciente, não usa antes e depois, não deixa conta nem página no nosso nome. | Siga | `2026-12-09-o-que-nao-fazemos-reel` | — |
-| Qui 10/12 | 12:00 | Card | Educação | **Landing page.** "Quem buscou 'implante dentário' não quer cair numa página de clareamento." Uma página por tratamento anunciado. | Salve | `2026-12-10-pagina-por-tratamento` | **Gabriel: a Nexora entrega uma página por tratamento?** Se não, vira "o anúncio e a página falam do mesmo tratamento". |
-| Qui 10/12 | 18:00 | Reel | Dor | "Seu anúncio aparece para quem procura 'dentista grátis'?" Palavras negativas: o dinheiro que vaza sem ninguém ver. | Diagnóstico gratuito | `2026-12-10-palavras-negativas-reel` | — |
-| Sex 11/12 | 12:00 | Card | Conversão | "Diagnóstico gratuito: o que você recebe" (3 itens). | Chame no WhatsApp | `2026-12-11-diagnostico-o-que-recebe` | **escopo real do diagnóstico** (`content/site.ts` do lp-nexora ou Gabriel) |
-| Sex 11/12 | 18:00 | Reel | Conversão | "Antes de contratar qualquer agência, faça 3 perguntas": as contas e a landing page ficam no nome de quem? O que entra no relatório? Vocês garantem resultado? (Se sim, desconfie.) | Diagnóstico gratuito | `2026-12-11-perguntas-agencia-reel` | — |
+| Data | Hora | Formato | Pilar | Tema / gancho | Pasta | Depende de |
+|---|---|---|---|---|---|---|
+| Sáb 05/12 | 12:00 | Criativo | Educação | "Google Ads é caro?" (já produzido, rascunho no Drive) | `2026-12-05-google-ads-caro` | aprovação |
+| Sáb 05/12 | 18:00 | Reel narrado, bonecos | Método | **Jornada do paciente:** busca → Google Ads → landing page → WhatsApp → agendamento, a voz explicando a função de cada parte. Roteiro abaixo. | `2026-12-05-jornada-paciente-reel` | licença/saldo ElevenLabs |
+| Dom 06/12 | 12:00 | Carrossel | Educação (LP) | "O que faz o paciente confiar numa página que ele nunca viu": foto real da clínica e da equipe, endereço com mapa, avaliações do Google, nome e CRO do responsável técnico. | `2026-12-06-pagina-confianca` | confirmar na norma do CFO a exigência de nome + CRO do responsável técnico |
+| Dom 06/12 | 18:00 | Reel | Dor | "Fez limpeza há um ano e nunca mais voltou." Marketing não é só paciente novo: lembrete de retorno pelo WhatsApp. | `2026-12-06-paciente-sumiu-reel` | — |
+| Seg 07/12 | 12:00 | Card | Educação | "Seu anúncio roda às 3h da manhã?" Programar o anúncio para quando alguém pode responder. | `2026-12-07-horario-anuncio` | — |
+| Seg 07/12 | 18:00 | Reel | Educação (LP) | "Ela entrou na página e não chamou. E agora?" Remarketing: o anúncio volta a aparecer para quem já visitou. | `2026-12-07-remarketing-reel` | — |
+| Ter 08/12 | 12:00 | Carrossel | Posicionamento | "Foto de banco ou foto real da clínica?" O paciente quer ver onde vai sentar e quem vai atender. | `2026-12-08-foto-real` | — |
+| Ter 08/12 | 18:00 | Reel | Educação (LP) | "O botão que já manda a mensagem pronta": o paciente toca e chega "Oi, vi o anúncio e quero agendar". Menos atrito, e a clínica sabe de onde ele veio. | `2026-12-08-mensagem-pronta-reel` | — |
+| Qua 09/12 | 12:00 | Card | Posicionamento | "Google Ads não é da noite para o dia." O que esperar do 1º mês: ajuste, teste, aprendizado. Sem número. | `2026-12-09-primeiro-mes` | — |
+| Qua 09/12 | 18:00 | Reel | Método (LP) | Bastidor: "Como a gente monta a landing page de uma clínica", do briefing ao botão do WhatsApp. | `2026-12-09-bastidor-landing-reel` | tela de trabalho sem dado de cliente |
+| Qui 10/12 | 12:00 | Carrossel | Educação | "3 mitos do Instagram de clínica": precisa postar todo dia; precisa fazer dancinha; data comemorativa resolve. | `2026-12-10-mitos-instagram` | — |
+| Qui 10/12 | 18:00 | Reel | Método (LP) | "Dá para saber quantos pacientes vieram do anúncio?" Clique no botão contado, conversa registrada, relatório no fim do mês. | `2026-12-10-medir-anuncio-reel` | — |
+| Sex 11/12 | 12:00 | Card | Conversão | Diagnóstico gratuito: o que a Nexora olha (Google, anúncio, página). | `2026-12-11-diagnostico` | escopo real do diagnóstico (Gabriel) |
+| Sex 11/12 | 18:00 | Reel | Método | "Antes de planejar 2027, olhe 3 números": de onde vieram os pacientes, quanto custou cada conversa, quantas viraram consulta. | `2026-12-11-numeros-2027-reel` | — |
 
-Pilares no feed: Educação 6, Método 2, Dor 2, Posicionamento 2, Conversão 2. Landing page: 4 posts dedicados (05, 06, 08, 10/12) + citada em 11/12.
-Sem taxa de conversão, tempo de carregamento ou estatística de abandono: nada de número sem fonte. Não repetir o gancho de 28/11
-("O anúncio traz o clique. A página transforma em conversa").
+Landing page: 6 posts (05, 06, 07, 08, 09, 10/12).
 
-### Roteiro proposto: reel narrado de 05/12 (jornada do paciente)
-Uma linha por cena (vira `voice.txt`). Cerca de 40 s, ~600 caracteres.
+### Roteiro: reel narrado de 05/12 (jornada do paciente, bonecos animados GrowKaz)
 1. Terça à noite, o dente incomodando. Ela pega o celular e busca: dentista perto de mim.
 2. Aqui entra o Google Ads: ele mostra o anúncio da sua clínica entre os primeiros resultados, para quem está perto e procurando agora.
-3. Ela toca no anúncio e cai na landing page: uma página feita só para aquele tratamento, com o que ela precisa saber e um botão direto para o WhatsApp.
+3. Ela toca no anúncio e cai na landing page: uma página feita para tirar as dúvidas dela e levar direto ao WhatsApp.
 4. No WhatsApp, a recepção da clínica tira as dúvidas e marca a avaliação.
 5. O anúncio traz. A página convence. O WhatsApp agenda. Cada parte tem uma função, e nenhuma pode falhar.
 6. Quer montar esse caminho na sua clínica? Chame a Nexora no WhatsApp.
 
-Formato: **bonecos animados GrowKaz** (decidido pelo Gabriel em 2026-12-04; mesmo estilo de "só de indicação"), via `/video-animado nexora jornada-paciente`.
-Fora da arte e da voz: "alta conversão", "topo garantido", qualquer número.
-
-### Pauta guardada (não coube; candidata à semana 3)
-- Reel "Abra o link do seu anúncio no celular, no 4G" (landing page).
-- Carrossel "4 perguntas que o relatório de marketing precisa responder" (reserva do card do CFO).
-- Reel "A bio do Instagram da clínica em 3 linhas".
-- Card "'Dentista perto de mim' ou 'implante dentário em Moema'?".
-- Reel "Seu paciente gostou. Por que não avaliou?".
-
-### Stories (1 por dia, na pasta do estático)
-| Data | Story (figurinha + texto) | Depende de |
-|---|---|---|
-| Sáb 05/12 | Quiz já pronto em `google-ads-caro` | — |
-| Dom 06/12 | Enquete: "Seu anúncio leva o paciente para onde?" Instagram / Site / Página própria / Direto no WhatsApp | — |
-| Seg 07/12 | Enquete: "Você sabe de onde vieram seus últimos 10 pacientes?" Sei / Mais ou menos / Não faço ideia | — |
-| Ter 08/12 | Quiz: "Pode dar brinde em troca de avaliação no Google?" Pode / Não pode (resposta: não pode) | link da política do Google na ficha |
-| Qua 09/12 | Caixa de perguntas: "Que dúvida sobre o marketing da sua clínica você quer ver aqui?" | — |
-| Qui 10/12 | Enquete: "Você já olhou os termos de pesquisa do seu Google Ads?" Já olhei / O que é isso? | — |
-| Sex 11/12 | Figurinha de link para o WhatsApp: "Diagnóstico gratuito, sem compromisso" | — |
+### Stories (na pasta do estático)
+| Data | Story |
+|---|---|
+| Sáb 05/12 | Quiz já pronto em `google-ads-caro` |
+| Dom 06/12 | Enquete: "Sua clínica tem foto real da equipe no Google?" Tem / Não tem |
+| Seg 07/12 | Enquete: "Você sabe em que horário seu anúncio roda?" Sei / Não faço ideia |
+| Ter 08/12 | Caixa de perguntas: "Qual a primeira mensagem que mais chega no WhatsApp da clínica?" |
+| Qua 09/12 | Bastidor: tela de montagem de uma página + figurinha de reação |
+| Qui 10/12 | Enquete: "Você sabe quantas conversas vieram do anúncio mês passado?" Sei / Não |
+| Sex 11/12 | Figurinha de link para o WhatsApp: "Diagnóstico gratuito" |
 
 ## Publicados / produzidos
 | Data | Formato | Pilar | Post | Status |
