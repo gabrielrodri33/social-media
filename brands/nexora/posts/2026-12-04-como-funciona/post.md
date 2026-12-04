@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-04
-status: draft
+status: published
 format: reel
 pillar: metodo
 composition: Nexora-Reel
@@ -48,6 +48,7 @@ Capa: `render/*-capa.png` (frame da 1ª cena). Música: opcional, adicionar no a
 
 ## Notas de aprovação
 - 2026-11-26: produzido. Aguardando aprovação do Gabriel.
+- 2026-12-04: Gabriel informou que este tema (4 passos) já foi publicado. Data e link a registrar.
 
 ## Revisões
 

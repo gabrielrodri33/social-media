@@ -110,3 +110,6 @@
 - 2026-12-03: carrossel "Impulsionar ≠ Google" subido ao Drive (pasta `1FslGO5GYZPeycU0gRUA6HNa32fKIv4gx`): 6 slides + story + LEGENDA.txt, prefixo `RASCUNHO-`.
 - 2026-12-03: a pasta antiga do carrossel no Drive estava na **lixeira** (upload caiu lá sem aparecer). Pasta nova `1FslGO5GYZPeycU0gRUA6HNa32fKIv4gx`.
   Lição: antes de subir numa pasta listada no DRIVE.md, conferir `trashed: false` (get_file_metadata).
+- 2026-12-04: Gabriel informou que o reel "Como a Nexora trabalha, em 4 passos" (`posts/2026-12-04-como-funciona`) **já foi publicado**,
+  sem informar data e link. Marcado `published`. As mudanças feitas hoje nele (fotos, CTA, voz nova) foram revertidas para a pasta ficar fiel ao publicado.
+  O post de hoje precisa de um tema novo.

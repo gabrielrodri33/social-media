@@ -41,7 +41,7 @@ Status: idea · draft · approved · published · Frequência: 1 feed/dia (alter
 | 2026-12-03 | carrossel + story quiz (refeito no visual novo) | educação | [impulsionar-vs-google](posts/2026-12-03-impulsionar-vs-google/post.md) | draft (aguardando ok visual) |
 | 2026-12-03 | reel animado narrado "só de indicação" (bonecos, voz Eric) | dor | [so-indicacao-reel](posts/2026-12-03-so-indicacao-reel/post.md) | draft (aguardando Gabriel) |
 | 2026-12-03 | reel com fotos, narrado (movido de 02/12) | posicionamento | [garantia-pacientes-reel](posts/2026-12-03-garantia-pacientes-reel/post.md) | draft (aguardando ok visual) |
-| 2026-12-04 | reel + story | método | [como-funciona](posts/2026-12-04-como-funciona/post.md) | draft |
+| 2026-12-04 | reel + story | método | [como-funciona](posts/2026-12-04-como-funciona/post.md) | published (Gabriel, informado em 2026-12-04; data e link a registrar) |
 | 2026-12-05 | card + story | posicionamento | [contas-no-nome](posts/2026-12-05-contas-no-nome/post.md) | draft |
 | 2026-12-06 | reel + story | educação | [agenda-janeiro](posts/2026-12-06-agenda-janeiro/post.md) | draft |
 | 2026-11-27 | reel (oferta) | conversão | [black-friday](posts/2026-11-27-black-friday/post.md) | draft (aguardando Gabriel) |
