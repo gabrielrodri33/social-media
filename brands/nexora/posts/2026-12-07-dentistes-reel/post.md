@@ -42,6 +42,7 @@ Sem narração (tempo de leitura). **Música: adicionar no app** (biblioteca lib
 - 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
 
 ## Revisões
+2026-12-04 · revisor-copy · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

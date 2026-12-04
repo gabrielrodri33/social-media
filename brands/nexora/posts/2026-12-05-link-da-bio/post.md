@@ -21,7 +21,7 @@ LINK DA BIO / **Linktree com 8 botões? O paciente só quer um: agendar.** / Col
 ## Legenda
 Linktree com 8 botões? O paciente só quer um: agendar. 📲
 
-Site, Instagram, Facebook, convênios, blog, endereço, avaliações, WhatsApp… Quem chegou até o link da bio já quer falar com a clínica.
+Site, Instagram, Facebook, convênios, blog, endereço, avaliações, WhatsApp… Quem chega até o link da bio, na maioria das vezes, já quer falar com a clínica.
 
 O jeito mais simples: link direto para o WhatsApp da recepção, com uma mensagem pronta. Ou para uma página com um botão só.
 
@@ -37,6 +37,7 @@ Estático, sem narração.
 - 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
 
 ## Revisões
+2026-12-04 · revisor-copy · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

@@ -3,522 +3,527 @@
   {
    "word": "Terça",
    "start": 0,
-   "end": 0.414
+   "end": 0.353
   },
   {
    "word": "à",
-   "start": 0.434,
-   "end": 0.454
+   "start": 0.374,
+   "end": 0.403
   },
   {
    "word": "noite,",
-   "start": 0.504,
-   "end": 0.949
+   "start": 0.454,
+   "end": 0.858
   },
   {
    "word": "o",
-   "start": 1.06,
-   "end": 1.13
+   "start": 0.909,
+   "end": 0.99
   },
   {
    "word": "dente",
-   "start": 1.202,
-   "end": 1.454
+   "start": 1.06,
+   "end": 1.303
   },
   {
    "word": "incomodando.",
-   "start": 1.484,
-   "end": 2.262
+   "start": 1.333,
+   "end": 2.11
   },
   {
    "word": "Ela",
-   "start": 2.786,
-   "end": 2.989
+   "start": 2.393,
+   "end": 2.595
   },
   {
    "word": "pega",
-   "start": 3.029,
-   "end": 3.221
+   "start": 2.645,
+   "end": 2.847
   },
   {
    "word": "o",
-   "start": 3.241,
-   "end": 3.261
+   "start": 2.867,
+   "end": 2.887
   },
   {
    "word": "celular",
-   "start": 3.291,
-   "end": 3.664
+   "start": 2.928,
+   "end": 3.331
   },
   {
    "word": "e",
-   "start": 3.695,
-   "end": 3.715
+   "start": 3.372,
+   "end": 3.392
   },
   {
    "word": "busca:",
-   "start": 3.766,
-   "end": 4.281
+   "start": 3.453,
+   "end": 3.857
   },
   {
    "word": "dentista",
-   "start": 4.432,
-   "end": 4.826
+   "start": 4.038,
+   "end": 4.432
   },
   {
    "word": "perto",
-   "start": 4.866,
-   "end": 5.088
+   "start": 4.472,
+   "end": 4.664
   },
   {
    "word": "de",
-   "start": 5.129,
-   "end": 5.179
+   "start": 4.704,
+   "end": 4.755
   },
   {
    "word": "mim.",
-   "start": 5.23,
-   "end": 5.543
+   "start": 4.805,
+   "end": 5.017
   },
   {
    "word": "Aqui",
-   "start": 5.926,
-   "end": 6.169
+   "start": 5.26,
+   "end": 5.462
   },
   {
    "word": "entra",
-   "start": 6.239,
-   "end": 6.441
+   "start": 5.512,
+   "end": 5.674
   },
   {
    "word": "o",
-   "start": 6.461,
-   "end": 6.482
+   "start": 5.694,
+   "end": 5.714
   },
   {
    "word": "Google",
-   "start": 6.532,
-   "end": 6.845
+   "start": 5.775,
+   "end": 6.077
   },
   {
    "word": "Ads:",
-   "start": 6.896,
-   "end": 7.38
+   "start": 6.108,
+   "end": 6.491
   },
   {
    "word": "ele",
-   "start": 7.663,
-   "end": 7.814
-  },
-  {
-   "word": "mostra",
-   "start": 7.864,
-   "end": 8.188
-  },
-  {
-   "word": "o",
-   "start": 8.208,
-   "end": 8.238
-  },
-  {
-   "word": "anúncio",
-   "start": 8.278,
-   "end": 8.611
-  },
-  {
-   "word": "da",
-   "start": 8.652,
-   "end": 8.712
-  },
-  {
-   "word": "sua",
-   "start": 8.753,
-   "end": 8.894
-  },
-  {
-   "word": "clínica",
-   "start": 8.924,
-   "end": 9.329
-  },
-  {
-   "word": "entre",
-   "start": 9.57,
-   "end": 9.874
-  },
-  {
-   "word": "os",
-   "start": 9.903,
-   "end": 9.984
-  },
-  {
-   "word": "primeiros",
-   "start": 10.035,
-   "end": 10.368
-  },
-  {
-   "word": "resultados,",
-   "start": 10.398,
-   "end": 11.156
-  },
-  {
-   "word": "para",
-   "start": 11.337,
-   "end": 11.509
-  },
-  {
-   "word": "quem",
-   "start": 11.55,
-   "end": 11.681
-  },
-  {
-   "word": "está",
-   "start": 11.721,
-   "end": 11.872
-  },
-  {
-   "word": "perto",
-   "start": 11.943,
-   "end": 12.226
-  },
-  {
-   "word": "e",
-   "start": 12.257,
-   "end": 12.286
-  },
-  {
-   "word": "procurando",
-   "start": 12.317,
-   "end": 12.7
-  },
-  {
-   "word": "agora.",
-   "start": 12.721,
-   "end": 13.195
-  },
-  {
-   "word": "Ela",
-   "start": 13.639,
-   "end": 13.831
-  },
-  {
-   "word": "toca",
-   "start": 13.871,
-   "end": 14.053
-  },
-  {
-   "word": "no",
-   "start": 14.083,
-   "end": 14.134
-  },
-  {
-   "word": "anúncio",
-   "start": 14.174,
-   "end": 14.557
-  },
-  {
-   "word": "e",
-   "start": 14.638,
-   "end": 14.71
-  },
-  {
-   "word": "cai",
-   "start": 14.77,
-   "end": 14.931
-  },
-  {
-   "word": "na",
-   "start": 14.972,
-   "end": 15.043
-  },
-  {
-   "word": "landing",
-   "start": 15.093,
-   "end": 15.365
-  },
-  {
-   "word": "page:",
-   "start": 15.406,
-   "end": 15.84
-  },
-  {
-   "word": "uma",
-   "start": 16.083,
-   "end": 16.234
-  },
-  {
-   "word": "página",
-   "start": 16.274,
-   "end": 16.617
-  },
-  {
-   "word": "feita",
-   "start": 16.678,
-   "end": 16.94
-  },
-  {
-   "word": "para",
-   "start": 16.981,
-   "end": 17.143
-  },
-  {
-   "word": "tirar",
-   "start": 17.183,
-   "end": 17.445
-  },
-  {
-   "word": "as",
-   "start": 17.496,
-   "end": 17.557
-  },
-  {
-   "word": "dúvidas",
-   "start": 17.617,
-   "end": 17.96
-  },
-  {
-   "word": "dela",
-   "start": 18.01,
-   "end": 18.303
-  },
-  {
-   "word": "e",
-   "start": 18.485,
-   "end": 18.586
-  },
-  {
-   "word": "levar",
-   "start": 18.626,
-   "end": 18.858
-  },
-  {
-   "word": "direto",
-   "start": 18.909,
-   "end": 19.313
-  },
-  {
-   "word": "ao",
-   "start": 19.373,
-   "end": 19.475
-  },
-  {
-   "word": "WhatsApp.",
-   "start": 19.495,
-   "end": 20.252
-  },
-  {
-   "word": "No",
-   "start": 20.535,
-   "end": 20.636
-  },
-  {
-   "word": "WhatsApp,",
-   "start": 20.656,
-   "end": 21.262
-  },
-  {
-   "word": "a",
-   "start": 21.392,
-   "end": 21.443
-  },
-  {
-   "word": "recepção",
-   "start": 21.494,
-   "end": 21.937
-  },
-  {
-   "word": "da",
-   "start": 21.968,
-   "end": 22.029
-  },
-  {
-   "word": "clínica",
-   "start": 22.069,
-   "end": 22.493
-  },
-  {
-   "word": "tira",
-   "start": 22.523,
-   "end": 22.786
-  },
-  {
-   "word": "as",
-   "start": 22.806,
-   "end": 22.867
-  },
-  {
-   "word": "dúvidas",
-   "start": 22.917,
-   "end": 23.29
-  },
-  {
-   "word": "e",
-   "start": 23.341,
-   "end": 23.371
-  },
-  {
-   "word": "marca",
-   "start": 23.422,
-   "end": 23.704
-  },
-  {
-   "word": "a",
-   "start": 23.724,
-   "end": 23.745
-  },
-  {
-   "word": "avaliação.",
-   "start": 23.775,
-   "end": 24.442
-  },
-  {
-   "word": "O",
-   "start": 24.724,
-   "end": 24.775
-  },
-  {
-   "word": "anúncio",
-   "start": 24.825,
-   "end": 25.097
-  },
-  {
-   "word": "traz.",
-   "start": 25.148,
-   "end": 25.592
-  },
-  {
-   "word": "A",
-   "start": 25.804,
-   "end": 25.865
-  },
-  {
-   "word": "página",
-   "start": 25.936,
-   "end": 26.208
-  },
-  {
-   "word": "convence.",
-   "start": 26.258,
-   "end": 26.814
-  },
-  {
-   "word": "O",
-   "start": 27.026,
-   "end": 27.086
-  },
-  {
-   "word": "WhatsApp",
-   "start": 27.137,
-   "end": 27.601
-  },
-  {
-   "word": "agenda.",
-   "start": 27.672,
-   "end": 28.177
-  },
-  {
-   "word": "Cada",
-   "start": 28.389,
-   "end": 28.661
-  },
-  {
-   "word": "parte",
-   "start": 28.722,
-   "end": 29.035
-  },
-  {
-   "word": "tem",
-   "start": 29.075,
-   "end": 29.227
-  },
-  {
-   "word": "uma",
-   "start": 29.267,
-   "end": 29.368
-  },
-  {
-   "word": "função,",
-   "start": 29.409,
-   "end": 29.903
-  },
-  {
-   "word": "e",
-   "start": 30.055,
-   "end": 30.156
-  },
-  {
-   "word": "nenhuma",
-   "start": 30.206,
-   "end": 30.57
+   "start": 6.673,
+   "end": 6.815
   },
   {
    "word": "pode",
-   "start": 30.61,
-   "end": 30.791
+   "start": 6.845,
+   "end": 7.017
   },
   {
-   "word": "falhar.",
-   "start": 30.822,
-   "end": 31.225
+   "word": "mostrar",
+   "start": 7.057,
+   "end": 7.43
   },
   {
-   "word": "Quer",
-   "start": 31.437,
-   "end": 31.589
+   "word": "o",
+   "start": 7.47,
+   "end": 7.491
   },
   {
-   "word": "montar",
-   "start": 31.639,
-   "end": 31.902
+   "word": "anúncio",
+   "start": 7.542,
+   "end": 7.844
   },
   {
-   "word": "esse",
-   "start": 31.943,
-   "end": 32.063
-  },
-  {
-   "word": "caminho",
-   "start": 32.083,
-   "end": 32.337
-  },
-  {
-   "word": "na",
-   "start": 32.366,
-   "end": 32.427
+   "word": "da",
+   "start": 7.884,
+   "end": 7.956
   },
   {
    "word": "sua",
-   "start": 32.457,
-   "end": 32.589
+   "start": 7.996,
+   "end": 8.147
   },
   {
-   "word": "clínica?",
-   "start": 32.619,
-   "end": 33.093
+   "word": "clínica",
+   "start": 8.188,
+   "end": 8.581
   },
   {
-   "word": "Chame",
-   "start": 33.336,
-   "end": 33.638
+   "word": "entre",
+   "start": 8.622,
+   "end": 8.814
   },
   {
-   "word": "a",
-   "start": 33.658,
-   "end": 33.679
+   "word": "os",
+   "start": 8.834,
+   "end": 8.884
   },
   {
-   "word": "Nexora",
-   "start": 33.719,
-   "end": 34.163
+   "word": "primeiros",
+   "start": 8.944,
+   "end": 9.338
+  },
+  {
+   "word": "resultados,",
+   "start": 9.379,
+   "end": 10.126
+  },
+  {
+   "word": "para",
+   "start": 10.257,
+   "end": 10.368
+  },
+  {
+   "word": "quem",
+   "start": 10.409,
+   "end": 10.51
+  },
+  {
+   "word": "está",
+   "start": 10.53,
+   "end": 10.661
+  },
+  {
+   "word": "perto",
+   "start": 10.731,
+   "end": 11.125
+  },
+  {
+   "word": "e",
+   "start": 11.237,
+   "end": 11.337
+  },
+  {
+   "word": "procurando",
+   "start": 11.377,
+   "end": 11.791
+  },
+  {
+   "word": "agora.",
+   "start": 11.822,
+   "end": 12.246
+  },
+  {
+   "word": "Ela",
+   "start": 12.579,
+   "end": 12.761
+  },
+  {
+   "word": "toca",
+   "start": 12.811,
+   "end": 13.023
   },
   {
    "word": "no",
-   "start": 34.214,
-   "end": 34.264
+   "start": 13.054,
+   "end": 13.114
+  },
+  {
+   "word": "anúncio",
+   "start": 13.144,
+   "end": 13.518
+  },
+  {
+   "word": "e",
+   "start": 13.578,
+   "end": 13.679
+  },
+  {
+   "word": "cai",
+   "start": 13.74,
+   "end": 13.882
+  },
+  {
+   "word": "na",
+   "start": 13.922,
+   "end": 13.992
+  },
+  {
+   "word": "landing",
+   "start": 14.033,
+   "end": 14.265
+  },
+  {
+   "word": "page:",
+   "start": 14.305,
+   "end": 14.75
+  },
+  {
+   "word": "uma",
+   "start": 15.032,
+   "end": 15.174
+  },
+  {
+   "word": "página",
+   "start": 15.224,
+   "end": 15.547
+  },
+  {
+   "word": "feita",
+   "start": 15.608,
+   "end": 15.87
+  },
+  {
+   "word": "para",
+   "start": 15.91,
+   "end": 16.062
+  },
+  {
+   "word": "tirar",
+   "start": 16.103,
+   "end": 16.345
+  },
+  {
+   "word": "as",
+   "start": 16.385,
+   "end": 16.456
+  },
+  {
+   "word": "dúvidas",
+   "start": 16.506,
+   "end": 16.86
+  },
+  {
+   "word": "dela",
+   "start": 16.92,
+   "end": 17.173
+  },
+  {
+   "word": "e",
+   "start": 17.303,
+   "end": 17.415
+  },
+  {
+   "word": "levar",
+   "start": 17.465,
+   "end": 17.708
+  },
+  {
+   "word": "direto",
+   "start": 17.758,
+   "end": 18.212
+  },
+  {
+   "word": "ao",
+   "start": 18.283,
+   "end": 18.364
   },
   {
    "word": "WhatsApp.",
-   "start": 34.295,
-   "end": 35.011
+   "start": 18.394,
+   "end": 19.02
+  },
+  {
+   "word": "No",
+   "start": 19.403,
+   "end": 19.515
+  },
+  {
+   "word": "WhatsApp,",
+   "start": 19.545,
+   "end": 20.141
+  },
+  {
+   "word": "a",
+   "start": 20.202,
+   "end": 20.262
+  },
+  {
+   "word": "recepção",
+   "start": 20.303,
+   "end": 20.666
+  },
+  {
+   "word": "da",
+   "start": 20.686,
+   "end": 20.746
+  },
+  {
+   "word": "clínica",
+   "start": 20.777,
+   "end": 21.09
+  },
+  {
+   "word": "tira",
+   "start": 21.12,
+   "end": 21.302
+  },
+  {
+   "word": "as",
+   "start": 21.322,
+   "end": 21.383
+  },
+  {
+   "word": "dúvidas",
+   "start": 21.433,
+   "end": 21.786
+  },
+  {
+   "word": "e",
+   "start": 21.847,
+   "end": 21.867
+  },
+  {
+   "word": "marca",
+   "start": 21.948,
+   "end": 22.241
+  },
+  {
+   "word": "a",
+   "start": 22.261,
+   "end": 22.281
+  },
+  {
+   "word": "avaliação.",
+   "start": 22.311,
+   "end": 23.028
+  },
+  {
+   "word": "O",
+   "start": 23.179,
+   "end": 23.22
+  },
+  {
+   "word": "anúncio",
+   "start": 23.27,
+   "end": 23.533
+  },
+  {
+   "word": "traz.",
+   "start": 23.573,
+   "end": 24.037
+  },
+  {
+   "word": "A",
+   "start": 24.219,
+   "end": 24.28
+  },
+  {
+   "word": "página",
+   "start": 24.381,
+   "end": 24.704
+  },
+  {
+   "word": "convence.",
+   "start": 24.744,
+   "end": 25.29
+  },
+  {
+   "word": "O",
+   "start": 25.502,
+   "end": 25.562
+  },
+  {
+   "word": "WhatsApp",
+   "start": 25.612,
+   "end": 25.965
+  },
+  {
+   "word": "agenda.",
+   "start": 26.037,
+   "end": 26.501
+  },
+  {
+   "word": "Cada",
+   "start": 26.632,
+   "end": 26.884
+  },
+  {
+   "word": "parte",
+   "start": 26.935,
+   "end": 27.248
+  },
+  {
+   "word": "tem",
+   "start": 27.288,
+   "end": 27.399
+  },
+  {
+   "word": "uma",
+   "start": 27.43,
+   "end": 27.53
+  },
+  {
+   "word": "função,",
+   "start": 27.57,
+   "end": 28.045
+  },
+  {
+   "word": "e",
+   "start": 28.157,
+   "end": 28.217
+  },
+  {
+   "word": "nenhuma",
+   "start": 28.267,
+   "end": 28.56
+  },
+  {
+   "word": "pode",
+   "start": 28.601,
+   "end": 28.752
+  },
+  {
+   "word": "falhar.",
+   "start": 28.792,
+   "end": 29.247
+  },
+  {
+   "word": "Quer",
+   "start": 29.58,
+   "end": 29.721
+  },
+  {
+   "word": "montar",
+   "start": 29.771,
+   "end": 30.044
+  },
+  {
+   "word": "esse",
+   "start": 30.084,
+   "end": 30.196
+  },
+  {
+   "word": "caminho",
+   "start": 30.236,
+   "end": 30.509
+  },
+  {
+   "word": "na",
+   "start": 30.539,
+   "end": 30.599
+  },
+  {
+   "word": "sua",
+   "start": 30.64,
+   "end": 30.761
+  },
+  {
+   "word": "clínica?",
+   "start": 30.802,
+   "end": 31.326
+  },
+  {
+   "word": "Chame",
+   "start": 31.538,
+   "end": 31.79
+  },
+  {
+   "word": "a",
+   "start": 31.811,
+   "end": 31.831
+  },
+  {
+   "word": "Nexora",
+   "start": 31.862,
+   "end": 32.245
+  },
+  {
+   "word": "no",
+   "start": 32.285,
+   "end": 32.357
+  },
+  {
+   "word": "WhatsApp.",
+   "start": 32.377,
+   "end": 33.113
   }
  ]
 }

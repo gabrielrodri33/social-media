@@ -167,3 +167,21 @@
 - 2026-12-04: **Gabriel reprovou a v3** (temas já feitos; "landing page por tratamento" sem sentido; não quer HTML, plano vai no chat). Semana 2 refeita (v4):
   só o reel da jornada ficou; resto é tema novo no perfil. Antes de planejar, conferir a lista de temas já publicados no calendar.md.
 - 2026-12-04: "Google Ads é caro?" publicado hoje (Gabriel). Sábado 05/12 ganhou criativo novo: "Linktree com 8 botões?" + story enquete.
+- 2026-12-04: **plano v4 aprovado pelo Gabriel; produção da semana 2 feita em lote** (14 pastas: 7 estáticos com story + 7 reels; status `draft`).
+  - Seg 07/12 18:00: reel de remarketing trocado por **"dentistês"** (remarketing de saúde esbarra nas políticas de anúncio personalizado do Google/Meta). Remarketing fica como pauta.
+  - Revisor-copy reprovou 3 e a sessão principal corrigiu:
+    - jornada: "ele **pode** mostrar…" e tela "PODE APARECER NO TOPO"; voz regerada.
+    - página-confiança: sem nomes de pacientes copiados.
+    - diagnóstico: só o escopo já publicado.
+  - Ajustes aplicados:
+    - CTA do paciente-sumiu: "Sua clínica fala com quem já é paciente?".
+    - Conta do números-2027: "contatos que vieram do anúncio".
+    - Tirados "na primeira semana" e "todo mês".
+    - Pergunta do story foto-real reescrita.
+  - **Pendências para o Gabriel:**
+    - Licença da voz da jornada: ElevenLabs free não tem licença comercial. Opções: plano pago ou decisão dele.
+    - Escopo real do diagnóstico, para ampliar o card.
+    - Nexora organiza retornos de paciente? Se sim, o CTA antigo volta.
+    - Norma do CFO sobre avaliações identificadas e sobre CRO na página.
+  - Reels sem narração saem sem música: adicionar no app. A jornada leva o rótulo "AI info".
+  - Novo script `scripts/pacote-drive.py <pasta> [--final]`: monta `render/drive/` no padrão do Drive. A cópia do reel sai em 720p quando passa de 3 MB.

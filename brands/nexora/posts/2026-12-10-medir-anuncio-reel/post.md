@@ -26,7 +26,7 @@ Reel de método: como se mede o que veio do anúncio (cliques no botão, mensage
 ## Legenda
 Dá para saber quantos pacientes vieram do anúncio? Dá para chegar bem perto. 📊
 
-Cada toque no botão do WhatsApp da página é contado. A mensagem pronta mostra que a conversa veio do anúncio. E quantas viraram consulta, quem sabe é a recepção: por isso a gente pergunta, todo mês.
+Cada toque no botão do WhatsApp da página é contado. A mensagem pronta mostra que a conversa veio do anúncio. E quantas viraram consulta, quem sabe é a recepção: por isso a gente pergunta.
 
 Sem caixa-preta: tudo vai para o relatório.
 
@@ -42,6 +42,7 @@ Sem narração (tempo de leitura). **Música: adicionar no app** (biblioteca lib
 - 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
 
 ## Revisões
+2026-12-04 · revisor-copy · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

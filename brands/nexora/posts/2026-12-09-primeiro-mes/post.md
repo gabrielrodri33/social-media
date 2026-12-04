@@ -23,7 +23,7 @@ Google Ads não é da noite para o dia. ⏳
 
 No primeiro mês, a campanha aprende: testamos termos de busca, região e horário, olhamos o que traz conversa no WhatsApp e cortamos o que não traz.
 
-Desconfie de quem promete agenda cheia na primeira semana. O que dá para prometer é método e transparência: você vê tudo no relatório.
+Desconfie de quem promete agenda cheia. O que dá para prometer é método e transparência: você vê tudo no relatório.
 
 Quer entender como seria o primeiro mês na sua clínica? Chame a gente no WhatsApp: link na bio.
 
@@ -37,6 +37,7 @@ Estático, sem narração.
 - 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
 
 ## Revisões
+2026-12-04 · revisor-copy · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

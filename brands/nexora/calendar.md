@@ -42,17 +42,17 @@ Mantido só o reel da jornada do paciente. Todos os outros temas são novos no p
 |---|---|---|---|---|---|---|
 | Sáb 05/12 | 12:00 | Criativo | Educação | "Linktree com 8 botões? O paciente só quer um: agendar." O link da bio vai direto para o WhatsApp (ou para a página com o botão). ("Google Ads é caro?" já foi publicado em 04/12.) | `2026-12-05-link-da-bio` | — |
 | Sáb 05/12 | 18:00 | Reel narrado, bonecos | Método | **Jornada do paciente:** busca → Google Ads → landing page → WhatsApp → agendamento, a voz explicando a função de cada parte. Roteiro abaixo. | `2026-12-05-jornada-paciente-reel` | licença/saldo ElevenLabs |
-| Dom 06/12 | 12:00 | Carrossel | Educação (LP) | "O que faz o paciente confiar numa página que ele nunca viu": foto real da clínica e da equipe, endereço com mapa, avaliações do Google, nome e CRO do responsável técnico. | `2026-12-06-pagina-confianca` | confirmar na norma do CFO a exigência de nome + CRO do responsável técnico |
-| Dom 06/12 | 18:00 | Reel | Dor | "Fez limpeza há um ano e nunca mais voltou." Marketing não é só paciente novo: lembrete de retorno pelo WhatsApp. | `2026-12-06-paciente-sumiu-reel` | — |
+| Dom 06/12 | 12:00 | Carrossel | Educação (LP) | "O que faz o paciente confiar numa página que ele nunca viu": foto real da clínica e da equipe, endereço com mapa, link para as avaliações do Google (sem copiar nomes de pacientes). CRO saiu (norma não confirmada). | `2026-12-06-pagina-confianca` | — |
+| Dom 06/12 | 18:00 | Reel | Dor | "Fez limpeza há um ano e nunca mais voltou." Marketing não é só paciente novo: lembrete de retorno pelo WhatsApp. CTA: "Sua clínica fala com quem já é paciente?" | `2026-12-06-paciente-sumiu-reel` | — |
 | Seg 07/12 | 12:00 | Card | Educação | "Seu anúncio roda às 3h da manhã?" Programar o anúncio para quando alguém pode responder. | `2026-12-07-horario-anuncio` | — |
-| Seg 07/12 | 18:00 | Reel | Educação (LP) | "Ela entrou na página e não chamou. E agora?" Remarketing: o anúncio volta a aparecer para quem já visitou. | `2026-12-07-remarketing-reel` | — |
+| Seg 07/12 | 18:00 | Reel | Educação (LP) | "Dentistês": "Reabilitação oral com implantes osseointegrados" × "implante dentário perto de mim". A página fala a língua do paciente. (Trocado na produção em 2026-12-04: remarketing de saúde esbarra nas políticas de anúncio personalizado do Google e da Meta; fica como pauta, a reavaliar.) | `2026-12-07-dentistes-reel` | — |
 | Ter 08/12 | 12:00 | Carrossel | Posicionamento | "Foto de banco ou foto real da clínica?" O paciente quer ver onde vai sentar e quem vai atender. | `2026-12-08-foto-real` | — |
 | Ter 08/12 | 18:00 | Reel | Educação (LP) | "O botão que já manda a mensagem pronta": o paciente toca e chega "Oi, vi o anúncio e quero agendar". Menos atrito, e a clínica sabe de onde ele veio. | `2026-12-08-mensagem-pronta-reel` | — |
 | Qua 09/12 | 12:00 | Card | Posicionamento | "Google Ads não é da noite para o dia." O que esperar do 1º mês: ajuste, teste, aprendizado. Sem número. | `2026-12-09-primeiro-mes` | — |
 | Qua 09/12 | 18:00 | Reel | Método (LP) | Bastidor: "Como a gente monta a landing page de uma clínica", do briefing ao botão do WhatsApp. | `2026-12-09-bastidor-landing-reel` | tela de trabalho sem dado de cliente |
 | Qui 10/12 | 12:00 | Carrossel | Educação | "3 mitos do Instagram de clínica": precisa postar todo dia; precisa fazer dancinha; data comemorativa resolve. | `2026-12-10-mitos-instagram` | — |
 | Qui 10/12 | 18:00 | Reel | Método (LP) | "Dá para saber quantos pacientes vieram do anúncio?" Clique no botão contado, conversa registrada, relatório no fim do mês. | `2026-12-10-medir-anuncio-reel` | — |
-| Sex 11/12 | 12:00 | Card | Conversão | Diagnóstico gratuito: o que a Nexora olha (Google, anúncio, página). | `2026-12-11-diagnostico` | escopo real do diagnóstico (Gabriel) |
+| Sex 11/12 | 12:00 | Card | Conversão | Diagnóstico gratuito: o que a Nexora olha (perfil no Google, Instagram, concorrência no bairro: só o escopo já publicado). | `2026-12-11-diagnostico` | ampliar se o Gabriel confirmar anúncios/página no escopo |
 | Sex 11/12 | 18:00 | Reel | Método | "Antes de planejar 2027, olhe 3 números": de onde vieram os pacientes, quanto custou cada conversa, quantas viraram consulta. | `2026-12-11-numeros-2027-reel` | — |
 
 Landing page: 6 posts (05, 06, 07, 08, 09, 10/12).

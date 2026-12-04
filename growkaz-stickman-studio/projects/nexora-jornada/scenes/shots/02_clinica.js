@@ -34,7 +34,7 @@ registerShot('s04', { draw(g, t, info) {
   const cx = E.W / 2, cy = E.H * 0.47, z = 1 + 0.04 * ease.inOut(t / info.dur);
   g.save(); g.translate(cx, cy); g.scale(z, z); g.translate(-cx, -cy);
   for (let i = -5; i <= 5; i++) { seg(g, [[cx + i * 170, cy - 760], [cx + i * 170 + 60, cy + 760]], 3, alpha(c, 0.18)); seg(g, [[cx - 700, cy + i * 160], [cx + 700, cy + i * 160 - 40]], 3, alpha(c, 0.18)); }
-  text(g, 'OS PRIMEIROS RESULTADOS', cx, E.H * 0.235, { size: 50, color: ui.cream, font: FONTS.ui, weight: 900, spacing: 3, alpha: ease.out(prog(t, 0, 0.3)) });
+  text(g, 'PODE APARECER NO TOPO', cx, E.H * 0.235, { size: 50, color: ui.cream, font: FONTS.ui, weight: 900, spacing: 3, alpha: ease.out(prog(t, 0, 0.3)) });
   const R = 360 * ease.out(prog(t, tP - 0.2, tP + 0.5));
   if (R > 0) { circle(g, cx, cy, R, alpha(ui.gold, 0.1)); g.setLineDash([16, 14]); ring(g, cx, cy, R, 4, alpha(ui.gold, 0.8)); g.setLineDash([]); }
   const pts = [[-0.55, -0.4, 1], [0.45, -0.55, 0], [0.6, 0.3, 1], [-0.3, 0.55, 1], [0.1, 0.15, 0], [-1.6, -0.9, 0], [1.5, 0.9, 1], [-1.4, 1.1, 0], [1.3, -1.2, 0]];
