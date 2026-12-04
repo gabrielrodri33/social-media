@@ -159,3 +159,6 @@
 - [ ] Gabriel ou fonte oficial: texto vigente da norma do CFO sobre publicidade (card de 07/12).
 - [ ] Escopo real do diagnóstico gratuito (card de 11/12).
 - [ ] Licença ElevenLabs (plano gratuito sem uso comercial): até resolver, reels da semana sem narração (texto na tela + música do app).
+- 2026-12-04 (versão 3 do plano, a pedido do Gabriel): mantém as pautas da versão 1 e **acrescenta landing page**. Sábado 05/12: reel
+  "jornada do paciente" (busca → anúncio → landing page → WhatsApp → agendamento), ideia do Gabriel, contada do ponto de vista do paciente
+  para não repetir o reel de 28/11. O que não coube em 14 posts está em "Pauta guardada" no calendar.md. **Só planejamento: nada produzido.**
