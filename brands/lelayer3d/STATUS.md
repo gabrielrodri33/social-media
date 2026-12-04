@@ -71,3 +71,10 @@
 - Drive: cópia de 720p, capa JPG e LEGENDA em `Posts/2026-12-04-arquitetura-2-reel` (`10zAN5gESTy3y2tE0FLRJ20aJ0q_BBu4j`).
 - Não passou pelos revisores (pedido direto e rápido). A copy não cita material, prazo nem preço.
 - Pendente: confirmar se o cliente autoriza mostrar o projeto (mesma dúvida do 03/12).
+- 2026-12-04 (tarde): Gabriel subiu 2 PDFs em Fotos recebidas: apresentação acadêmica dos dois projetos de cubos (Arquitetura,
+  disciplina Arte e Comunicação Visual). **Cubo Marajoara** = 1º projeto (posts de 01–03/12; inspirado nos grafismos da cerâmica marajoara,
+  recortes ortogonais, 25 módulos 5×5×5 cm, filamento vermelho; as alunas pintaram o interior depois). **Módulos tridimensionais** = 2º (post de 04/12;
+  curvas, diagonais, arcos, vazado e composição em Y). Regras: **nunca mostrar as páginas dos PDFs** (têm nomes e matrículas); imagens do PDF do
+  Marajoara são renders, não usar como foto; usar "imprimimos", não "criamos". **As alunas sabem dos posts** (Gabriel, 2026-12-04).
+  Decisão do Gabriel: repetir o mesmo projeto em vários posts não é problema; prioridade é preencher o feed.
+  Ideias guardadas no calendar.md: carrossel "Dois cubos, duas ideias" (aguarda foto dos dois juntos) e reel narrado (voz da marca ainda não escolhida).

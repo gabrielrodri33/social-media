@@ -46,3 +46,9 @@ Dezembro é a janela de **presente de Natal**: como é sob encomenda, o post mai
 | 2026-11-30 | carrossel catálogo de Natal (10 slides, fotos reais, preços) | [conjunto-natal-carrossel](posts/2026-11-30-conjunto-natal-carrossel/post.md) | draft (no Drive) |
 | 2026-12-03 | reel + story | Encomenda / Processo | [arquitetura-reel](posts/2026-12-03-arquitetura-reel/post.md): projeto de arquitetura (cubos vermelhos) do processo ao resultado; story "Produção de hoje" | draft (Drive) |
 | 2026-12-04 | reel | Encomenda / Processo | [arquitetura-2-reel](posts/2026-12-04-arquitetura-2-reel/post.md): 2º projeto de arquitetura (cubos vermelhos com recorte curvo, grade 5×5); só reel, sem story | draft (Drive) |
+
+## Ideias guardadas (sem data)
+| Ideia | Formato | Depende de | Status |
+|---|---|---|---|
+| "Dois cubos, duas ideias": Marajoara (1º cubo) × Módulos tridimensionais (2º, grade 5×5). 7 slides: capa "5 cm. 25 peças. Duas ideias diferentes." · Cubo 1 Marajoara (grafismos da cerâmica marajoara) · "o desenho vira volume" · Cubo 2 (curvas, diagonais, arcos, vazados) · "Sozinho é uma peça. Juntos, um padrão." · "Mesma base, resultados opostos" (5×5×5 cm, filamento vermelho, 25 peças) · CTA projeto da faculdade/escritório pela DM | carrossel | foto dos dois cubos juntos (Gabriel vai providenciar) | idea |
+| Reel narrado sobre os cubos (roteiros propostos em 2026-12-04, escolher um) | reel com voz | voz da lelayer3d no voice.json (ainda TODO) | idea |
