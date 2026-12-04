@@ -8,7 +8,7 @@ hora: "18:00"
 pillar: metodo
 composition: Nexora-Reel
 frame: 40
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1UAOI4UtdLRWldTlrU_8hEkJpjA4pHw-P
 published_url:
 ---
 

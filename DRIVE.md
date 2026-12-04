@@ -53,6 +53,20 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | nexora/2026-11-30-google-maps-reel | `1Hq_HuXjEibEWdirL9DSJ_pzA4Ec2F3Pq` (capa e legenda; MP4 pelo Gabriel) |
 | nexora/2026-12-01-impulsionar-vs-google | `17-EF2POyMhoP1v9HQ7j6NZ1PwP2e3mYe` |
 | nexora/2026-12-01-garantia-pacientes | `1fYIj4CjH3yHj13pdg2UvXiM4CZGGOEAq` (capa e legenda; MP4 pelo Gabriel) |
+| nexora/2026-12-05-link-da-bio | `1N36JquwJTt8iRxIoO24MluPYtFvWQjH8` (RASCUNHO-, semana 2) |
+| nexora/2026-12-05-jornada-paciente-reel | `1qLkTn9zmvUBpPXkgQSufPedHznj8ak1L` (RASCUNHO-, semana 2) |
+| nexora/2026-12-06-pagina-confianca | `1NOEqWgVK3B4JbU_X18wDNCYTO-aqIKeI` (RASCUNHO-, semana 2) |
+| nexora/2026-12-06-paciente-sumiu-reel | `1cZQlVGIPMTLqz1Ccd_D7bHJtoRUDr41s` (RASCUNHO-, semana 2) |
+| nexora/2026-12-07-horario-anuncio | `1f0TO5gLgWbB9LJqrlFFm80kxPs8Kbg5i` (RASCUNHO-, semana 2) |
+| nexora/2026-12-07-dentistes-reel | `1_7SI77czkUQV-SHWDmgyTo6V2gzblf1t` (RASCUNHO-, semana 2) |
+| nexora/2026-12-08-foto-real | `1aMVZT00-BQsvnEnJrBB-IJLQlX0emCq_` (RASCUNHO-, semana 2) |
+| nexora/2026-12-08-mensagem-pronta-reel | `1iIkHlmwoOh3LNovtxSbNm7EWJARpaM0O` (RASCUNHO-, semana 2) |
+| nexora/2026-12-09-primeiro-mes | `11Rvr8i640RN-Jz58_pEftbIZ7WQzGmqP` (RASCUNHO-, semana 2) |
+| nexora/2026-12-09-bastidor-landing-reel | `1UAOI4UtdLRWldTlrU_8hEkJpjA4pHw-P` (RASCUNHO-, semana 2) |
+| nexora/2026-12-10-mitos-instagram | `1U4RYNghty1v9GHXnm9en8WE1ACiNHXH0` (RASCUNHO-, semana 2) |
+| nexora/2026-12-10-medir-anuncio-reel | `15Rg49ovUwmymD_UeKaqUZ_U4_3gVoTVK` (RASCUNHO-, semana 2) |
+| nexora/2026-12-11-diagnostico | `1KYi2gVXSFDVCkyEYvHFHcxo67YqyYX5U` (RASCUNHO-, semana 2) |
+| nexora/2026-12-11-numeros-2027-reel | `1oU1mZKBYj7KPFozqTiRaUZkSTPeYY-7q` (RASCUNHO-, semana 2) |
 | lelayer3d/2026-11-30-conjunto-natal-carrossel | `18t12FsNwEflV9_TNjM8pj6Dy_amECTru` |
 | lelayer3d/2026-12-01-amigo-secreto | `1J4OtDVhaJrS08gksvPyKSl943AD2zEHM` |
 | lelayer3d/2026-12-02-separado-ou-conjunto | `13e6MKyxZoT6qEUgGIju6UwK3VQYoxkhp` |

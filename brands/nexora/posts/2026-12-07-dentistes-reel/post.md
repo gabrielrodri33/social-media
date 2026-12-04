@@ -8,7 +8,7 @@ hora: "18:00"
 pillar: educacao
 composition: Nexora-Reel
 frame: 40
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1_7SI77czkUQV-SHWDmgyTo6V2gzblf1t
 published_url:
 ---
 
@@ -43,6 +43,8 @@ Sem narração (tempo de leitura). **Música: adicionar no app** (biblioteca lib
 
 ## Revisões
 2026-12-04 · revisor-copy · APROVADO · 0
+2026-12-04 · revisor-visual · REPROVADO · 1
+2026-12-04 · sessão principal · correção aplicada: título da cena 2 em 84 px (campo `size` novo no Nexora-Reel); "osseointegrados" agora dentro da área segura.
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

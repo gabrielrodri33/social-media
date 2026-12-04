@@ -8,7 +8,7 @@ hora: "18:00"
 pillar: educacao
 composition: Nexora-Reel
 frame: 40
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1iIkHlmwoOh3LNovtxSbNm7EWJARpaM0O
 published_url:
 ---
 

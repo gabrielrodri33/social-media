@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: posicionamento
 composition: Nexora-Slide
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1aMVZT00-BQsvnEnJrBB-IJLQlX0emCq_
 published_url:
 ---
 
@@ -42,6 +42,7 @@ Estático, sem narração.
 2026-12-04 · revisor-copy · APROVADO · 0
 2026-12-04 · revisor-visual · REPROVADO · 1
 2026-12-04 · sessão principal · correção aplicada no template (StatementCard/Slide): textos pequenos de 26/28 para 34 px; feed re-renderizado.
+2026-12-04 · revisor-visual · APROVADO · 0 (story)
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

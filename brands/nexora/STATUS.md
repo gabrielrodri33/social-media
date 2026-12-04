@@ -185,3 +185,6 @@
     - Norma do CFO sobre avaliações identificadas e sobre CRO na página.
   - Reels sem narração saem sem música: adicionar no app. A jornada leva o rótulo "AI info".
   - Novo script `scripts/pacote-drive.py <pasta> [--final]`: monta `render/drive/` no padrão do Drive. A cópia do reel sai em 720p quando passa de 3 MB.
+  - Revisor-visual: textos de 26 e 28 px nos templates StatementCard e Slide subiram para 34 px. Vale para todos os posts futuros com esses templates.
+  - Nexora-Reel ganhou o campo opcional `size` por cena: força o tamanho do título quando uma palavra longa invade a faixa dos botões.
+  - **Lote inteiro no Drive com o prefixo RASCUNHO-, status draft, aguardando aprovação do Gabriel.** As 14 pastas estão em DRIVE.md e no calendar.md.

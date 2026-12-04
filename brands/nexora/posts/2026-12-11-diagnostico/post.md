@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: conversao
 composition: Nexora-StatementCard
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1KYi2gVXSFDVCkyEYvHFHcxo67YqyYX5U
 published_url:
 ---
 
@@ -37,6 +37,7 @@ Estático, sem narração.
 ## Revisões
 2026-12-04 · revisor-copy · REPROVADO · 1
 2026-12-04 · sessão principal · correção aplicada: escopo limitado ao já publicado (Google, Instagram, concorrência); sem "você recebe…" nem "sem compromisso".
+2026-12-04 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

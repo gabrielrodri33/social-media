@@ -10,6 +10,7 @@ export type ReelScene = {
   highlight?: string; // palavras em ciano
   eyebrow?: string; // pílula acima do texto
   sub?: string; // apoio menor abaixo
+  size?: number; // força o tamanho do título (palavra longa que passa da área segura do reel)
   button?: string; // se presente, cena de CTA com botão WhatsApp
   photo?: string; // foto de fundo (caminho em studio/public, ex.: assets/nexora/unsplash/x.jpg)
   focus?: string; // object-position da foto (ex.: '50% 30%')
@@ -46,7 +47,7 @@ const Scene: React.FC<{s: ReelScene; dur: number; last: boolean}> = ({s, dur, la
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const out = last ? 1 : interpolate(f, [dur - 8, dur], [1, 0], clamp);
-  const size = s.text.length > 70 ? 84 : s.text.length > 40 ? 98 : 116;
+  const size = s.size ?? (s.text.length > 70 ? 84 : s.text.length > 40 ? 98 : 116);
   const words = s.text.split(/\s+/).length;
   const btn = spring({frame: f - words * 3 - 8, fps, config: {damping: 12}});
   const pulse = 1 + Math.sin(f / 5) * 0.02 * Math.min(1, Math.max(0, f - 30) / 30);

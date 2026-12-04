@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: posicionamento
 composition: Nexora-StatementCard
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/11Rvr8i640RN-Jz58_pEftbIZ7WQzGmqP
 published_url:
 ---
 

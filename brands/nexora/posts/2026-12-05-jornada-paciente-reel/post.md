@@ -7,7 +7,7 @@ tipo: reel
 hora: "18:00"
 pillar: metodo
 composition: growkaz-stickman (projeto nexora-jornada)
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1qLkTn9zmvUBpPXkgQSufPedHznj8ak1L
 published_url:
 ---
 
