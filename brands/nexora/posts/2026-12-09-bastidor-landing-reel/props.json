@@ -1,0 +1,40 @@
+{
+  "scenes": [
+    {
+      "text": "Como a gente monta a landing page de uma clínica.",
+      "highlight": "landing page",
+      "eyebrow": "BASTIDOR",
+      "photo": "assets/nexora/unsplash/caderno-anotacoes.jpg"
+    },
+    {
+      "text": "1. Conversa com a clínica.",
+      "highlight": "Conversa",
+      "sub": "Qual tratamento, para quem, em qual bairro."
+    },
+    {
+      "text": "2. Texto na língua do paciente.",
+      "highlight": "língua do paciente.",
+      "sub": "O que ele quer saber antes de chamar."
+    },
+    {
+      "text": "3. Fotos reais da clínica.",
+      "highlight": "Fotos reais",
+      "sub": "Recepção, consultório e equipe, com autorização."
+    },
+    {
+      "text": "4. Um botão: WhatsApp da recepção.",
+      "highlight": "Um botão:",
+      "sub": "Com mensagem pronta."
+    },
+    {
+      "text": "5. Teste no celular antes de ir ao ar.",
+      "highlight": "Teste no celular"
+    },
+    {
+      "text": "Quer uma página assim para a sua clínica?",
+      "highlight": "assim",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

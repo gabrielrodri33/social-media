@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "text": "Fez limpeza há um ano e nunca mais voltou.",
+      "highlight": "nunca mais voltou.",
+      "eyebrow": "PACIENTE QUE SOME",
+      "photo": "assets/nexora/unsplash/cadeira-vazia.jpg"
+    },
+    {
+      "text": "Ele não foi embora bravo. Só esqueceu.",
+      "highlight": "Só esqueceu."
+    },
+    {
+      "text": "Marketing não é só paciente novo.",
+      "highlight": "só paciente novo.",
+      "photo": "assets/nexora/unsplash/calendario-mesa.jpg"
+    },
+    {
+      "text": "Um lembrete de retorno no WhatsApp ajuda ele a voltar.",
+      "highlight": "lembrete de retorno",
+      "sub": "Gentil, sem pressão, no prazo que o dentista indicar."
+    },
+    {
+      "text": "Quem já conhece a clínica não precisa ser convencido de novo.",
+      "highlight": "não precisa ser convencido"
+    },
+    {
+      "text": "Quer organizar os retornos da sua clínica?",
+      "highlight": "organizar os retornos",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

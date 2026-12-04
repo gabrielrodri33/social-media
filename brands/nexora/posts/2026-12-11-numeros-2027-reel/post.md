@@ -1,0 +1,49 @@
+---
+brand: nexora
+date: 2026-12-11
+status: draft
+format: reel
+tipo: reel
+hora: "18:00"
+pillar: metodo
+composition: Nexora-Reel
+frame: 40
+drive_folder:
+published_url:
+---
+
+## Objetivo
+Reel de fim de ano (método): os 3 números para planejar o próximo ano.
+
+## Copy da arte
+1. Antes de planejar 2027, olhe 3 números.
+2. 1. De onde vieram seus pacientes. (Indicação, Google, Instagram, convênio.)
+3. 2. Quanto custou cada conversa. (Verba dividida pelos contatos que chegaram.)
+4. 3. Quantas viraram consulta. (Pergunte para a recepção.)
+5. Sem esses números, 2027 começa no chute.
+6. Quer ajuda para levantar os seus? (Peça o diagnóstico gratuito.) [botão: Chame no WhatsApp]
+
+## Legenda
+Antes de planejar 2027, olhe 3 números. 📅
+
+1. De onde vieram seus pacientes: indicação, Google, Instagram, convênio.
+2. Quanto custou cada conversa: verba dividida pelos contatos que chegaram.
+3. Quantas viraram consulta: pergunte para a recepção.
+
+Sem esses números, o planejamento começa no chute.
+
+Quer ajuda para levantar os seus? Peça o diagnóstico gratuito: chame a gente no WhatsApp, link na bio.
+
+## Hashtags
+#marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica
+
+## Roteiro / narração
+Sem narração (tempo de leitura). **Música: adicionar no app** (biblioteca liberada do Instagram), volume baixo.
+
+## Notas de aprovação
+- 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
+
+## Revisões
+
+## Resultado (preencher ~7 dias após publicar)
+alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

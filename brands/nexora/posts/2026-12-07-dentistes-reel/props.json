@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "Sua página fala \"dentistês\"?",
+      "highlight": "\"dentistês\"?",
+      "eyebrow": "LANDING PAGE"
+    },
+    {
+      "text": "\"Reabilitação oral com implantes osseointegrados.\"",
+      "highlight": "osseointegrados.\"",
+      "sub": "O paciente lê, não entende e fecha a página."
+    },
+    {
+      "text": "Ele não buscou o nome técnico.",
+      "highlight": "nome técnico."
+    },
+    {
+      "text": "Buscou \"implante dentário perto de mim\".",
+      "highlight": "\"implante dentário perto de mim\".",
+      "photo": "assets/nexora/unsplash/celular-bokeh.jpg"
+    },
+    {
+      "text": "A página precisa falar a língua de quem buscou.",
+      "highlight": "a língua de quem buscou."
+    },
+    {
+      "text": "Quer revisar o texto da sua página?",
+      "highlight": "revisar",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

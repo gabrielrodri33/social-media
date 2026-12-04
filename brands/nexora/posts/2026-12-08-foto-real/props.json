@@ -1,0 +1,78 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "IMAGEM DA CLÍNICA",
+      "title": "Foto de banco ou foto real da clínica?",
+      "highlight": "foto real"
+    },
+    {
+      "kind": "point",
+      "number": "01",
+      "title": "Foto de banco parece bonita. E genérica.",
+      "highlight": "genérica.",
+      "itemStyle": "x",
+      "items": [
+        {
+          "text": "Consultório que não é o seu"
+        },
+        {
+          "text": "A mesma imagem em várias clínicas"
+        },
+        {
+          "text": "O paciente chega e estranha"
+        }
+      ]
+    },
+    {
+      "kind": "point",
+      "number": "02",
+      "title": "Foto real mostra quem vai atender.",
+      "highlight": "quem vai atender.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Recepção, consultório e fachada"
+        },
+        {
+          "text": "Equipe, com autorização de imagem"
+        },
+        {
+          "text": "Luz natural e celular bom já resolvem"
+        }
+      ],
+      "note": "Paciente na foto, só com autorização por escrito."
+    },
+    {
+      "kind": "point",
+      "eyebrow": "ONDE USAR",
+      "title": "Nos 3 lugares que o paciente olha.",
+      "highlight": "3 lugares",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "search",
+          "text": "Perfil no Google",
+          "sub": "Fotos da fachada e da recepção."
+        },
+        {
+          "icon": "phone",
+          "text": "Instagram",
+          "sub": "Equipe e bastidor."
+        },
+        {
+          "icon": "chat",
+          "text": "Landing page",
+          "sub": "Consultório e quem atende."
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "title": "Quer ajuda para montar seu banco de fotos?",
+      "highlight": "banco de fotos?",
+      "body": "A gente orienta o que fotografar e onde usar.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

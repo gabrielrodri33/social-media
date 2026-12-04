@@ -1,0 +1,72 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "INSTAGRAM DA CLÍNICA",
+      "title": "3 mitos que fazem você travar.",
+      "highlight": "3 mitos"
+    },
+    {
+      "kind": "point",
+      "number": "01",
+      "title": "\"Preciso postar todo dia.\"",
+      "highlight": "todo dia.\"",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Constância vale mais que volume"
+        },
+        {
+          "text": "Melhor 3 posts bons por semana do que 7 apressados"
+        },
+        {
+          "text": "Calendário simples resolve"
+        }
+      ]
+    },
+    {
+      "kind": "point",
+      "number": "02",
+      "title": "\"Preciso fazer dancinha.\"",
+      "highlight": "dancinha.\"",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Dá para ser profissional e próximo"
+        },
+        {
+          "text": "Explicar bem já prende atenção"
+        },
+        {
+          "text": "Bastidor real conecta mais que coreografia"
+        }
+      ]
+    },
+    {
+      "kind": "point",
+      "number": "03",
+      "title": "\"Post de data comemorativa resolve.\"",
+      "highlight": "resolve.\"",
+      "itemStyle": "x",
+      "items": [
+        {
+          "text": "Não tira dúvida de ninguém"
+        },
+        {
+          "text": "Não mostra a sua clínica"
+        },
+        {
+          "text": "Some no meio de mil posts iguais"
+        }
+      ],
+      "note": "Use datas, mas não viva delas."
+    },
+    {
+      "kind": "cta",
+      "title": "Quer um calendário que faça sentido para a sua clínica?",
+      "highlight": "faça sentido",
+      "body": "A gente monta junto com você.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

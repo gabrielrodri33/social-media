@@ -1,0 +1,47 @@
+---
+brand: nexora
+date: 2026-12-10
+status: draft
+format: reel
+tipo: reel
+hora: "18:00"
+pillar: metodo
+composition: Nexora-Reel
+frame: 40
+drive_folder:
+published_url:
+---
+
+## Objetivo
+Reel de método: como se mede o que veio do anúncio (cliques no botão, mensagem pronta, conversa com a recepção).
+
+## Copy da arte
+1. Dá para saber quantos pacientes vieram do anúncio?
+2. Dá para chegar bem perto.
+3. Cada toque no botão do WhatsApp é contado.
+4. A mensagem pronta mostra que a conversa veio do anúncio.
+5. Quantas viraram consulta, a recepção sabe. Por isso a gente pergunta.
+6. Quer saber de onde vêm os seus pacientes? (Link na bio.) [botão: Chame no WhatsApp]
+
+## Legenda
+Dá para saber quantos pacientes vieram do anúncio? Dá para chegar bem perto. 📊
+
+Cada toque no botão do WhatsApp da página é contado. A mensagem pronta mostra que a conversa veio do anúncio. E quantas viraram consulta, quem sabe é a recepção: por isso a gente pergunta, todo mês.
+
+Sem caixa-preta: tudo vai para o relatório.
+
+Quer saber de onde vêm os seus pacientes? Chame a gente no WhatsApp: link na bio.
+
+## Hashtags
+#marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica
+
+## Roteiro / narração
+Sem narração (tempo de leitura). **Música: adicionar no app** (biblioteca liberada do Instagram), volume baixo.
+
+## Notas de aprovação
+- 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
+
+## Revisões
+
+## Resultado (preencher ~7 dias após publicar)
+alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

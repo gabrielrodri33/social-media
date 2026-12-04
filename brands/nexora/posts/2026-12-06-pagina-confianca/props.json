@@ -1,0 +1,86 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "LANDING PAGE",
+      "title": "O que faz o paciente confiar numa página que ele nunca viu?",
+      "highlight": "confiar"
+    },
+    {
+      "kind": "point",
+      "number": "01",
+      "title": "Foto real da clínica e da equipe.",
+      "highlight": "Foto real",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "A recepção e o consultório de verdade"
+        },
+        {
+          "text": "Quem vai atender, com autorização de imagem"
+        },
+        {
+          "text": "Nada de foto de banco no lugar da sua clínica"
+        }
+      ],
+      "note": "O paciente quer ver onde vai sentar."
+    },
+    {
+      "kind": "point",
+      "number": "02",
+      "title": "Endereço que se encontra.",
+      "highlight": "se encontra.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Rua e bairro escritos na página"
+        },
+        {
+          "text": "Mapa que abre no celular"
+        },
+        {
+          "text": "Horário de atendimento"
+        }
+      ]
+    },
+    {
+      "kind": "point",
+      "number": "03",
+      "title": "O que outros pacientes dizem.",
+      "highlight": "outros pacientes",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Avaliações do seu perfil no Google"
+        },
+        {
+          "text": "Com o nome que o paciente usou lá"
+        },
+        {
+          "text": "Nunca depoimento inventado"
+        }
+      ]
+    },
+    {
+      "kind": "point",
+      "eyebrow": "E NO FIM",
+      "title": "Um caminho só.",
+      "highlight": "Um caminho só.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "Botão do WhatsApp",
+          "sub": "Direto para a recepção, com mensagem pronta."
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "title": "Sua página passa confiança?",
+      "highlight": "confiança?",
+      "body": "A gente olha com você no diagnóstico gratuito.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

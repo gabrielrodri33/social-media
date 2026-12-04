@@ -1,0 +1,42 @@
+---
+brand: nexora
+date: 2026-12-09
+status: draft
+format: feed
+tipo: imagem
+hora: "12:00"
+pillar: posicionamento
+composition: Nexora-StatementCard
+frame: 0
+drive_folder:
+published_url:
+---
+
+## Objetivo
+Criativo de posicionamento: alinhar expectativa do primeiro mês, sem número nem promessa.
+
+## Copy da arte
+SEM PROMESSA MILAGROSA / **Google Ads não é da noite para o dia.** / No primeiro mês a campanha aprende: testamos termos, região e horário, e cortamos o que não traz conversa.
+
+## Legenda
+Google Ads não é da noite para o dia. ⏳
+
+No primeiro mês, a campanha aprende: testamos termos de busca, região e horário, olhamos o que traz conversa no WhatsApp e cortamos o que não traz.
+
+Desconfie de quem promete agenda cheia na primeira semana. O que dá para prometer é método e transparência: você vê tudo no relatório.
+
+Quer entender como seria o primeiro mês na sua clínica? Chame a gente no WhatsApp: link na bio.
+
+## Hashtags
+#marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica
+
+## Roteiro / narração
+Estático, sem narração.
+
+## Notas de aprovação
+- 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
+
+## Revisões
+
+## Resultado (preencher ~7 dias após publicar)
+alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

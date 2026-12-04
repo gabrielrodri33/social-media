@@ -1,0 +1,257 @@
+{
+ "title": "Jornada do paciente",
+ "duration": 36.511,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 2.7,
+   "line": "Terça à noite, o dente incomodando.",
+   "scene": "casa à noite, paciente no sofá com dor",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.7,
+   "end": 5.85,
+   "line": "Ela pega o celular e busca: dentista perto de mim.",
+   "scene": "celular: busca dentista perto de mim",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "blip",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 5.85,
+   "end": 9.45,
+   "line": "Aqui entra o Google Ads: ele mostra o anúncio da sua clínica",
+   "scene": "celular: anúncio sobe para o topo, 1 · GOOGLE ADS",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 9.45,
+   "end": 13.55,
+   "line": "entre os primeiros resultados, para quem está perto e procurando agora.",
+   "scene": "bp mapa: raio perto + procurando agora",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 2.5,
+     "name": "shimmer",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 13.55,
+   "end": 16.0,
+   "line": "Ela toca no anúncio e cai na landing page:",
+   "scene": "celular: toque no anúncio, 2 · LANDING PAGE",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    },
+    {
+     "at": 1.2,
+     "name": "whoosh",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 16.0,
+   "end": 20.45,
+   "line": "uma página feita para tirar as dúvidas dela e levar direto ao WhatsApp.",
+   "scene": "celular: landing com dúvidas e botão WhatsApp",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.4,
+     "name": "pop",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 20.45,
+   "end": 24.6,
+   "line": "No WhatsApp, a recepção da clínica tira as dúvidas e marca a avaliação.",
+   "scene": "recepção: conversa e AVALIAÇÃO MARCADA, 3 · WHATSAPP",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": -1
+   },
+   "sfx": [
+    {
+     "at": 3.0,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -27
+   }
+  },
+  {
+   "id": "s08",
+   "start": 24.6,
+   "end": 28.3,
+   "line": "O anúncio traz. A página convence. O WhatsApp agenda.",
+   "scene": "bp corrente traz/convence/agenda",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -17
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 28.3,
+   "end": 31.35,
+   "line": "Cada parte tem uma função, e nenhuma pode falhar.",
+   "scene": "bp corrente, elo pisca, NENHUMA PODE FALHAR",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.0,
+     "name": "blip",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 31.35,
+   "end": 33.25,
+   "line": "Quer montar esse caminho na sua clínica?",
+   "scene": "consultório: dentista pensa, caminho aparece",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -27
+   }
+  },
+  {
+   "id": "s11",
+   "start": 33.25,
+   "end": 36.511,
+   "line": "Chame a Nexora no WhatsApp.",
+   "scene": "encerramento dentista acena, pílula, topo livre p/ logo",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -27
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 5.85,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 5.85,
+   "end": 36.511,
+   "mood": "hopeful",
+   "intensity": 0.5
+  }
+ ]
+}

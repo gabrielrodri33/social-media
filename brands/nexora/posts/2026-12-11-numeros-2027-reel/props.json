@@ -1,0 +1,35 @@
+{
+  "scenes": [
+    {
+      "text": "Antes de planejar 2027, olhe 3 números.",
+      "highlight": "3 números.",
+      "eyebrow": "FIM DE ANO",
+      "photo": "assets/nexora/unsplash/calendario-mesa.jpg"
+    },
+    {
+      "text": "1. De onde vieram seus pacientes.",
+      "highlight": "De onde vieram",
+      "sub": "Indicação, Google, Instagram, convênio."
+    },
+    {
+      "text": "2. Quanto custou cada conversa.",
+      "highlight": "cada conversa.",
+      "sub": "Verba dividida pelos contatos que chegaram."
+    },
+    {
+      "text": "3. Quantas viraram consulta.",
+      "highlight": "viraram consulta.",
+      "sub": "Pergunte para a recepção."
+    },
+    {
+      "text": "Sem esses números, 2027 começa no chute.",
+      "highlight": "no chute."
+    },
+    {
+      "text": "Quer ajuda para levantar os seus?",
+      "highlight": "levantar os seus?",
+      "sub": "Peça o diagnóstico gratuito.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

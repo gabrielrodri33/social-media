@@ -1,0 +1,42 @@
+---
+brand: nexora
+date: 2026-12-05
+status: draft
+format: feed
+tipo: imagem
+hora: "12:00"
+pillar: educacao
+composition: Nexora-StatementCard
+frame: 0
+drive_folder:
+published_url:
+---
+
+## Objetivo
+Criativo prático: o link da bio da clínica deve levar direto para a conversa, não para um menu de opções.
+
+## Copy da arte
+LINK DA BIO / **Linktree com 8 botões? O paciente só quer um: agendar.** / Coloque o link direto para o WhatsApp da recepção, ou para a página com o botão. Cada botão a mais é mais uma escolha antes de chamar.
+
+## Legenda
+Linktree com 8 botões? O paciente só quer um: agendar. 📲
+
+Site, Instagram, Facebook, convênios, blog, endereço, avaliações, WhatsApp… Quem chegou até o link da bio já quer falar com a clínica.
+
+O jeito mais simples: link direto para o WhatsApp da recepção, com uma mensagem pronta. Ou para uma página com um botão só.
+
+Confira agora para onde vai o link da bio da sua clínica. Quer ajuda para revisar? Chame a gente no WhatsApp: link na bio.
+
+## Hashtags
+#marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica
+
+## Roteiro / narração
+Estático, sem narração.
+
+## Notas de aprovação
+- 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
+
+## Revisões
+
+## Resultado (preencher ~7 dias após publicar)
+alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

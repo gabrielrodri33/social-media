@@ -1,0 +1,32 @@
+{
+  "scenes": [
+    {
+      "text": "Dá para saber quantos pacientes vieram do anúncio?",
+      "highlight": "vieram do anúncio?",
+      "eyebrow": "RELATÓRIO"
+    },
+    {
+      "text": "Dá para chegar bem perto.",
+      "highlight": "bem perto."
+    },
+    {
+      "text": "Cada toque no botão do WhatsApp é contado.",
+      "highlight": "contado.",
+      "photo": "assets/nexora/unsplash/celular-bokeh.jpg"
+    },
+    {
+      "text": "A mensagem pronta mostra que a conversa veio do anúncio.",
+      "highlight": "veio do anúncio."
+    },
+    {
+      "text": "Quantas viraram consulta, a recepção sabe. Por isso a gente pergunta.",
+      "highlight": "a recepção sabe."
+    },
+    {
+      "text": "Quer saber de onde vêm os seus pacientes?",
+      "highlight": "de onde vêm",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "O paciente tocou no botão do WhatsApp.",
+      "highlight": "botão do WhatsApp.",
+      "eyebrow": "LANDING PAGE",
+      "photo": "assets/nexora/unsplash/celular-preto.jpg"
+    },
+    {
+      "text": "E agora precisa pensar no que escrever.",
+      "highlight": "pensar no que escrever."
+    },
+    {
+      "text": "Com a mensagem pronta, ela já chega escrita.",
+      "highlight": "já chega escrita.",
+      "sub": "\"Oi! Vi o anúncio e quero agendar uma avaliação.\""
+    },
+    {
+      "text": "Ele só toca em enviar.",
+      "highlight": "enviar."
+    },
+    {
+      "text": "E a recepção já sabe de onde ele veio.",
+      "highlight": "de onde ele veio."
+    },
+    {
+      "text": "O botão da sua página já faz isso?",
+      "highlight": "já faz isso?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

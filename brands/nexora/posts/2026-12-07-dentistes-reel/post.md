@@ -1,0 +1,47 @@
+---
+brand: nexora
+date: 2026-12-07
+status: draft
+format: reel
+tipo: reel
+hora: "18:00"
+pillar: educacao
+composition: Nexora-Reel
+frame: 40
+drive_folder:
+published_url:
+---
+
+## Objetivo
+Reel sobre landing page: texto na linguagem do paciente, não no jargão técnico.
+
+## Copy da arte
+1. Sua página fala "dentistês"?
+2. "Reabilitação oral com implantes osseointegrados." (O paciente lê, não entende e fecha a página.)
+3. Ele não buscou o nome técnico.
+4. Buscou "implante dentário perto de mim".
+5. A página precisa falar a língua de quem buscou.
+6. Quer revisar o texto da sua página? (Link na bio.) [botão: Chame no WhatsApp]
+
+## Legenda
+Sua página fala "dentistês"? 🦷
+
+"Reabilitação oral com implantes osseointegrados." Está correto, mas o paciente não buscou isso. Ele buscou "implante dentário perto de mim".
+
+Quando a página fala a língua de quem buscou, ele entende em segundos o que a clínica faz por ele, e o botão do WhatsApp faz sentido.
+
+Quer revisar o texto da sua página? Chame a gente no WhatsApp: link na bio.
+
+## Hashtags
+#marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica
+
+## Roteiro / narração
+Sem narração (tempo de leitura). **Música: adicionar no app** (biblioteca liberada do Instagram), volume baixo.
+
+## Notas de aprovação
+- 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
+
+## Revisões
+
+## Resultado (preencher ~7 dias após publicar)
+alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:
