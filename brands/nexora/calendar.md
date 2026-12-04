@@ -1,6 +1,6 @@
 # Nexora: calendário editorial
 
-Status: idea · draft · approved · published · Frequência: 1 feed/dia (alterna reel e estático) + 1 story/dia.
+Status: idea · draft · approved · published · Frequência (desde 2026-12-05): 1 reel + 1 criativo/carrossel + 1 story por dia; semana de sábado a sexta.
 
 ## Pilares (propostos em 2026-11-26, aguardando aprovação)
 1. **Dor do dono de clínica**: agenda com buracos, dependência de convênio, anúncio sem retorno (`pains` do site).
@@ -31,6 +31,43 @@ Status: idea · draft · approved · published · Frequência: 1 feed/dia (alter
 | Sex | Bastidor: tela de um relatório mensal (dados fictícios rotulados como exemplo, ou desfocado) |
 | Sáb | Repost do card + link do WhatsApp |
 | Dom | Enquete: "Já planejou janeiro?" Sim / Ainda não |
+
+## Semana 2: Sáb 05/12 a Sex 11/12/2026 (status: idea, aguardando aprovação do plano)
+
+**Formato novo (Gabriel, 2026-12-04):** por dia, 1 reel + 1 criativo/carrossel + 1 story. A semana vai de sábado a sexta.
+Horário (`America/Sao_Paulo`): estático **12:00**, reel **18:00**. Uma pasta por post de feed (repo e Drive, mesmo nome).
+O story do dia vai na pasta do estático (`01-story.png` + bloco `STORY DO DIA` no LEGENDA.txt).
+As linhas de 05/12 e 06/12 da Semana 1 foram substituídas por esta semana.
+
+| Data | Hora | Formato | Pilar | Tema / gancho | CTA | Pasta | Depende de |
+|---|---|---|---|---|---|---|---|
+| Sáb 05/12 | 12:00 | Criativo | Educação | "Google Ads é caro?" Caro é pagar clique de quem nunca viraria paciente (já produzido, draft no Drive). | Salve | `2026-12-05-google-ads-caro` | aprovação do Gabriel |
+| Sáb 05/12 | 18:00 | Reel | Dor | "Respondeu 3 horas depois? Ela já marcou em outra clínica." Quem pede orçamento no WhatsApp fala com mais de uma clínica: resposta rápida + mensagem pronta. Sem estatística. | Diagnóstico gratuito (WhatsApp) | `2026-12-05-whatsapp-demora-reel` | — |
+| Dom 06/12 | 12:00 | Carrossel | Método | "4 perguntas que o relatório de marketing da sua clínica precisa responder": quanto investiu, quantas conversas chegaram, de onde vieram, quanto custou cada uma. | Salve | `2026-12-06-relatorio-4-perguntas` | — |
+| Dom 06/12 | 18:00 | Reel | Educação | "A bio do Instagram da clínica em 3 linhas": especialidade + bairro, o diferencial, link direto para o WhatsApp. | Siga | `2026-12-06-bio-instagram-reel` | — (substitui `agenda-janeiro`, já marcado `published`) |
+| Seg 07/12 | 12:00 | Card | Posicionamento | "Antes e depois no Instagram da clínica: pode?" O que o CFO restringe e por que a Nexora não usa. | Envie para seu sócio | `2026-12-07-antes-depois-cfo` | **texto vigente da norma do CFO sobre publicidade** (fonte oficial). Sem fonte, não sai. |
+| Seg 07/12 | 18:00 | Reel | Método | "De onde vieram seus últimos 10 pacientes?" É a primeira pergunta do diagnóstico. Se a resposta é "não sei", o problema começa aí. | Diagnóstico gratuito | `2026-12-07-ultimos-10-pacientes-reel` | — |
+| Ter 08/12 | 12:00 | Carrossel | Educação | "Como pedir avaliação no Google (com mensagem pronta)": momento certo, link direto, texto para copiar. Sem brinde em troca (política do Google). | Salve | `2026-12-08-pedir-avaliacao` | — |
+| Ter 08/12 | 18:00 | Reel | Educação | "Seu paciente gostou. Por que não avaliou?" Ninguém pediu, ou pediram do jeito errado. | Siga | `2026-12-08-pedir-avaliacao-reel` | — |
+| Qua 09/12 | 12:00 | Carrossel | Educação | "5 posts que a clínica pode fazer sem antes e depois": equipe, bastidor da esterilização, dúvida frequente, estrutura, explicação de procedimento. | Salve | `2026-12-09-posts-sem-antes-depois` | fotos de banco sem rosto (Unsplash) |
+| Qua 09/12 | 18:00 | Reel | Posicionamento | "O que a Nexora não faz": não garante paciente, não usa antes e depois, não deixa conta no nosso nome, não prende com fidelidade. | Siga | `2026-12-09-o-que-nao-fazemos-reel` | **Gabriel: o contrato tem fidelidade ou multa?** Se tiver, o item sai. |
+| Qui 10/12 | 12:00 | Card | Educação | "'Dentista perto de mim' ou 'implante dentário em Moema'?" Quanto mais específica a busca, mais perto de marcar. | Salve | `2026-12-10-busca-especifica` | — |
+| Qui 10/12 | 18:00 | Reel | Dor | "Seu anúncio aparece para quem procura 'dentista grátis'?" Palavras negativas: o dinheiro que vaza sem ninguém ver. | Diagnóstico gratuito | `2026-12-10-palavras-negativas-reel` | — |
+| Sex 11/12 | 12:00 | Card | Conversão | "Diagnóstico gratuito: o que você recebe" (3 itens). | Chame no WhatsApp | `2026-12-11-diagnostico-o-que-recebe` | **escopo real do diagnóstico** (`content/site.ts` do lp-nexora ou Gabriel) |
+| Sex 11/12 | 18:00 | Reel | Conversão | "Antes de contratar qualquer agência, faça 3 perguntas": as contas ficam no nome de quem? O que entra no relatório? Vocês garantem resultado? (Se sim, desconfie.) | Diagnóstico gratuito | `2026-12-11-perguntas-agencia-reel` | — |
+
+Pilares no feed: Educação 6, Dor 2, Método 2, Posicionamento 2, Conversão 2.
+
+### Stories (1 por dia, na pasta do estático)
+| Data | Story (figurinha + texto) | Depende de |
+|---|---|---|
+| Sáb 05/12 | Quiz já pronto em `google-ads-caro` | — |
+| Dom 06/12 | Caixa de perguntas: "Que dúvida sobre o marketing da sua clínica você quer ver aqui?" (as respostas viram pauta) | — |
+| Seg 07/12 | Enquete: "Você sabe de onde vieram seus últimos 10 pacientes?" Sei / Mais ou menos / Não faço ideia | — |
+| Ter 08/12 | Quiz: "Pode dar brinde em troca de avaliação no Google?" Pode / Não pode (resposta: não pode) | link da política do Google na ficha |
+| Qua 09/12 | Bastidor: a tela de produção de um post + figurinha de reação | — |
+| Qui 10/12 | Enquete: "Você já olhou os termos de pesquisa do seu Google Ads?" Já olhei / O que é isso? | — |
+| Sex 11/12 | Figurinha de link para o WhatsApp: "Diagnóstico gratuito, sem compromisso" | — |
 
 ## Publicados / produzidos
 | Data | Formato | Pilar | Post | Status |

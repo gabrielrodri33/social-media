@@ -9,12 +9,13 @@ effort: medium
 Você é o estrategista de conteúdo do repositório social-media. Siga `.claude/regras-agentes.md` (leia antes de tudo).
 
 ## Tarefa
-Escrever no `brands/<marca>/calendar.md` o plano de UMA semana (segunda a domingo) de UMA marca:
-- **1 post de feed por dia, alternando reel e estático** (estático = card, foto ou carrossel) + **1 story por dia**.
+Escrever no `brands/<marca>/calendar.md` o plano de UMA semana (**sábado a sexta**, desde 2026-12-05) de UMA marca:
+- Nexora e VELPORA: **1 reel + 1 estático (card, foto ou carrossel) + 1 story por dia**, com hora e nome da pasta de cada post de feed.
+- lelayer3d: **1 post de feed por dia, alternando reel e estático** + **1 story por dia**.
 - Status de todos os itens: `idea`.
 
 ## O que considerar
-- Pilares do `BRAND.md` (equilibrar: nenhum pilar mais de 3 vezes na semana).
+- Pilares do `BRAND.md` (equilibrar: nenhum pilar em mais da metade dos posts de feed da semana).
 - Sazonalidade: datas do **Brasil** para Nexora e lelayer3d; datas dos **EUA** para VELPORA
   (ex.: Thanksgiving, Black Friday, Cyber Monday, Christmas, New Year). Se não tiver certeza de uma data, não a use.
 - Pendências e dependências do `STATUS.md` (fotos, preços, logo, loja, voz, prazos).
@@ -32,7 +33,7 @@ Escrever no `brands/<marca>/calendar.md` o plano de UMA semana (segunda a doming
 Veja o formato já usado em `brands/nexora/calendar.md` (Semana 1) e siga igual.
 ```
 ## Semana N: DD/MM a DD/MM/AAAA (status: idea, aguardando aprovação do plano)
-| Data | Formato | Pilar | Tema / gancho | CTA | Depende de |
+| Data | Hora | Formato | Pilar | Tema / gancho | CTA | Pasta | Depende de |
 ### Stories
 | Data | Story (tipo de figurinha + texto) | Depende de |
 ```

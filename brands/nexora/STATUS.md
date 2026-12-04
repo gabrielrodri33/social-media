@@ -146,3 +146,14 @@
   "como funciona" e "contas no nome" para 01–02/12 (são as versões publicadas: `posts/2026-12-01-*` e `posts/2026-12-02-*`). As pastas de 04/12 e
   05/12 desses temas deixaram de existir (eram cópias antigas); "como funciona" e "contas no nome" de 02/12 marcados `published`.
   Os refeitos de 03/12 (`2026-12-03-impulsionar-vs-google`, `2026-12-03-garantia-pacientes-reel`) continuam como pastas próprias.
+
+## 2026-12-04: Semana 2 planejada (05/12 a 11/12)
+- **Decisão do Gabriel:** a partir de 05/12, por dia: 1 reel + 1 criativo/carrossel + 1 story. Semana fechada de sábado a sexta;
+  produção em lote e entrega no Drive pelo `PADRAO-ENTREGA.md`. Substitui a frequência de 2026-11-26.
+- Plano em `calendar.md` (Semana 2), status `idea`, **aguardando aprovação do Gabriel**. 14 feeds + 7 stories. Estático 12:00, reel 18:00.
+- Sábado 05/12 reaproveita `google-ads-caro` (criativo + story, já em draft no Drive). 06/12 ganhou reel novo (bio do Instagram)
+  porque `agenda-janeiro` está marcado `published`.
+- [ ] Gabriel: o contrato tem fidelidade/multa? (reel de 09/12)
+- [ ] Gabriel ou fonte oficial: texto vigente da norma do CFO sobre publicidade (card de 07/12).
+- [ ] Escopo real do diagnóstico gratuito (card de 11/12).
+- [ ] Licença ElevenLabs (plano gratuito sem uso comercial): até resolver, reels da semana sem narração (texto na tela + música do app).

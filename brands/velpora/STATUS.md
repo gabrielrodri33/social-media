@@ -46,3 +46,13 @@ _Atualize ao fim de cada sessão. Decisões sempre com data._
 - 2026-12-02: carrossel "Three lines. One promise." (adiantado de 03/12) + story enquete. Templates novos `Velpora-Slide` e `Velpora-Story`
   (studio/src/brands/velpora/Slide.tsx). 4 fotos Unsplash lifestyle em `assets/unsplash/` (CREDITS.json).
   O reel "What's in a name?" segue travado: falta o significado do nome VELPORA (Gabriel).
+
+## 2026-12-04: Semana 2 planejada (05/12 a 11/12)
+- **Decisão do Gabriel:** a partir de 05/12, por dia: 1 reel + 1 criativo/carrossel + 1 story. Semana fechada de sábado a sexta;
+  produção em lote e entrega no Drive pelo `PADRAO-ENTREGA.md`.
+- Plano em `calendar.md` (Semana 2: educação + lifestyle), status `idea`, **aguardando aprovação do Gabriel**. 14 feeds + 7 stories.
+  Hora no LEGENDA.txt em America/Sao_Paulo: estático 14:00 (12 PM ET), reel 21:00 (7 PM ET).
+- Reels sem voz e sem vídeo próprio: fotos Unsplash sem rosto + texto animado; música pelo app. Falta template de reel da VELPORA.
+- [ ] Gabriel: significado do nome VELPORA até 09/12 (reel de 11/12; senão entra "This or that").
+- [ ] Gabriel: ok para teaser "Something's coming" sem data (card de 11/12)?
+- [ ] Fonte ASPCA para o checklist de decoração de fim de ano (08/12).
