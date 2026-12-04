@@ -62,3 +62,12 @@
   composição de frente ("O resultado"). Reel agora 25 s. `resultado-peca-unica-cima.jpg` guardada, não usada (repete a peça única).
 - Reel e story re-renderizados em 1440×2560 (28 MB e 18 MB): entregues ao Gabriel direto pelo app (passam do limite de ~3 MB do upload ao Drive).
   No Drive ficaram as cópias de 720p. Entrega de arquivo grande: aguardando decisão (Claude Code local + Drive para computador, ou receptor Apps Script).
+
+## 2026-12-04
+- Pasta `posts/2026-12-04-arquitetura-2-reel/`, só reel, a pedido do Gabriel. É o 2º projeto de arquitetura: cubos vermelhos com recorte curvo, 12 por mesa, montados numa grade 5×5 em que os recortes formam um padrão contínuo.
+- Mídias em `assets/2026-12-04-arquitetura-2/`, com os vídeos em `videos/` (fora do git). Os vídeos vieram pelo WhatsApp em 576×1024, ampliados ~2,5× para 1440p, o que deixa a imagem mais mole.
+- Fotos deixadas de fora: `impressora-outro-modelo.jpg` (outra impressora, peça diferente) e `impressora-meia-altura-37pct.jpg` (repete outra foto e mostra o painel com %).
+- Render em 1440×2560, 21 s, sem áudio: a música entra no app. Entregue ao Gabriel pelo chat (32 MB).
+- Drive: cópia de 720p, capa JPG e LEGENDA em `Posts/2026-12-04-arquitetura-2-reel` (`10zAN5gESTy3y2tE0FLRJ20aJ0q_BBu4j`).
+- Não passou pelos revisores (pedido direto e rápido). A copy não cita material, prazo nem preço.
+- Pendente: confirmar se o cliente autoriza mostrar o projeto (mesma dúvida do 03/12).

@@ -32,6 +32,7 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | velpora/2026-12-03-three-lines-carousel | `1m1Lvp-zgjD0eheqpl5EqYSqPa1tC6SZi` |
 | nexora/2026-12-03-so-indicacao-reel | `10s6y9_z8A25rEG34CRJb4rCZJP7vNItV` (MP4 recomprimido, 720p, 2,3 MB) |
 | lelayer3d/2026-12-03-arquitetura-reel (reel + story "Produção de hoje") | `1QJk8R9f2i3c6eyG-4raQM-GWPdYaDF0-` (MP4s recomprimidos ~2 MB) |
+| lelayer3d/2026-12-04-arquitetura-2-reel (só reel) | `10zAN5gESTy3y2tE0FLRJ20aJ0q_BBu4j` (cópia de 720p, 2,8 MB, capa em JPG; o 1440p foi entregue no chat) |
 | nexora/2026-11-27-black-friday | `1YaOZwn3gTxk7txFYdwt_7t2dLVy7_R2l` (MP4 recomprimido a 1,5 MB para caber no envio) |
 | nexora/2026-11-27-black-friday-spot | `1rEKgXj9-KusKNAyhnCHZPjbbbf55iCf9` (MP4 recomprimido) |
 | nexora/2026-11-27-black-friday-cinematico | `1wJOfnSvYROcovGXmZQH4uSiMmS7iMeMx` (MP4 recomprimido) |

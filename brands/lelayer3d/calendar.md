@@ -45,3 +45,4 @@ Dezembro é a janela de **presente de Natal**: como é sob encomenda, o post mai
 | 2026-11-29 | reel montagem (vídeos reais do Natal, sem voz, música no app) | [natal-montagem](posts/2026-11-29-natal-montagem/post.md) | draft |
 | 2026-11-30 | carrossel catálogo de Natal (10 slides, fotos reais, preços) | [conjunto-natal-carrossel](posts/2026-11-30-conjunto-natal-carrossel/post.md) | draft (no Drive) |
 | 2026-12-03 | reel + story | Encomenda / Processo | [arquitetura-reel](posts/2026-12-03-arquitetura-reel/post.md): projeto de arquitetura (cubos vermelhos) do processo ao resultado; story "Produção de hoje" | draft (Drive) |
+| 2026-12-04 | reel | Encomenda / Processo | [arquitetura-2-reel](posts/2026-12-04-arquitetura-2-reel/post.md): 2º projeto de arquitetura (cubos vermelhos com recorte curvo, grade 5×5); só reel, sem story | draft (Drive) |

@@ -1,0 +1,56 @@
+{
+  "clips": [
+    {
+      "src": "assets/lelayer3d/2026-12-04-arquitetura-2/videos/v1552.mp4",
+      "from": 0.5,
+      "dur": 2.8,
+      "title": "Mais um projeto de arquitetura"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-04-arquitetura-2/videos/v1550.mp4",
+      "from": 5.0,
+      "dur": 2.2,
+      "rate": 2,
+      "label": "Camada por camada"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-04-arquitetura-2/videos/v1555.mp4",
+      "from": 2.0,
+      "dur": 2.0
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-04-arquitetura-2/videos/v1546.mp4",
+      "from": 0.3,
+      "dur": 3.0,
+      "label": "Mesa completa"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-04-arquitetura-2/videos/v1546.mp4",
+      "from": 6.0,
+      "dur": 1.8,
+      "label": "Cada cubo, um recorte"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-04-arquitetura-2/grade-montando.jpg",
+      "from": 0,
+      "dur": 2.4,
+      "label": "Hora de montar",
+      "focus": "40% 45%"
+    },
+    {
+      "src": "assets/lelayer3d/2026-12-04-arquitetura-2/grade-5x5-1.jpg",
+      "from": 0,
+      "dur": 3.6,
+      "label": "O resultado",
+      "sub": "25 peças, um padrão só",
+      "focus": "50% 60%"
+    }
+  ],
+  "endTitle": "Seu projeto, impresso peça por peça",
+  "endLines": [
+    "Sob medida para arquitetura e design",
+    "Conte sua ideia pela DM"
+  ],
+  "cta": "Orçamento pela DM",
+  "handle": "@le.layer3d"
+}
