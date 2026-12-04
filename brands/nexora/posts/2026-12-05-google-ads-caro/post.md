@@ -1,13 +1,14 @@
 ---
 brand: nexora
 date: 2026-12-05
-status: draft
+status: published
 format: feed
 pillar: educacao
 composition: Nexora-SwapCard
 frame: 0
 drive_folder: 12mz-_85805AhfOZFJDsLiZdBpk_NmB9n
 published_url:
+published_date: 2026-12-04
 ---
 
 ## Objetivo

@@ -166,3 +166,4 @@
 - 2026-12-04: formato do reel de 05/12 = **bonecos animados GrowKaz** (Gabriel).
 - 2026-12-04: **Gabriel reprovou a v3** (temas já feitos; "landing page por tratamento" sem sentido; não quer HTML, plano vai no chat). Semana 2 refeita (v4):
   só o reel da jornada ficou; resto é tema novo no perfil. Antes de planejar, conferir a lista de temas já publicados no calendar.md.
+- 2026-12-04: "Google Ads é caro?" publicado hoje (Gabriel). Sábado 05/12 ganhou criativo novo: "Linktree com 8 botões?" + story enquete.

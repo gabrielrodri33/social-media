@@ -40,7 +40,7 @@ Mantido só o reel da jornada do paciente. Todos os outros temas são novos no p
 
 | Data | Hora | Formato | Pilar | Tema / gancho | Pasta | Depende de |
 |---|---|---|---|---|---|---|
-| Sáb 05/12 | 12:00 | Criativo | Educação | "Google Ads é caro?" (já produzido, rascunho no Drive) | `2026-12-05-google-ads-caro` | aprovação |
+| Sáb 05/12 | 12:00 | Criativo | Educação | "Linktree com 8 botões? O paciente só quer um: agendar." O link da bio vai direto para o WhatsApp (ou para a página com o botão). ("Google Ads é caro?" já foi publicado em 04/12.) | `2026-12-05-link-da-bio` | — |
 | Sáb 05/12 | 18:00 | Reel narrado, bonecos | Método | **Jornada do paciente:** busca → Google Ads → landing page → WhatsApp → agendamento, a voz explicando a função de cada parte. Roteiro abaixo. | `2026-12-05-jornada-paciente-reel` | licença/saldo ElevenLabs |
 | Dom 06/12 | 12:00 | Carrossel | Educação (LP) | "O que faz o paciente confiar numa página que ele nunca viu": foto real da clínica e da equipe, endereço com mapa, avaliações do Google, nome e CRO do responsável técnico. | `2026-12-06-pagina-confianca` | confirmar na norma do CFO a exigência de nome + CRO do responsável técnico |
 | Dom 06/12 | 18:00 | Reel | Dor | "Fez limpeza há um ano e nunca mais voltou." Marketing não é só paciente novo: lembrete de retorno pelo WhatsApp. | `2026-12-06-paciente-sumiu-reel` | — |
@@ -68,7 +68,7 @@ Landing page: 6 posts (05, 06, 07, 08, 09, 10/12).
 ### Stories (na pasta do estático)
 | Data | Story |
 |---|---|
-| Sáb 05/12 | Quiz já pronto em `google-ads-caro` |
+| Sáb 05/12 | Enquete: "Quantos botões tem o link da bio da sua clínica?" 1 / 2 a 4 / 5 ou mais |
 | Dom 06/12 | Enquete: "Sua clínica tem foto real da equipe no Google?" Tem / Não tem |
 | Seg 07/12 | Enquete: "Você sabe em que horário seu anúncio roda?" Sei / Não faço ideia |
 | Ter 08/12 | Caixa de perguntas: "Qual a primeira mensagem que mais chega no WhatsApp da clínica?" |
@@ -99,7 +99,7 @@ Landing page: 6 posts (05, 06, 07, 08, 09, 10/12).
 | 2026-12-03 | reel animado narrado "só de indicação" (bonecos, voz Eric) | dor | [so-indicacao-reel](posts/2026-12-03-so-indicacao-reel/post.md) | published em 2026-12-03 — [instagram](https://www.instagram.com/reel/DggL0M-i08p/) |
 | 2026-12-03 | reel com fotos, narrado (movido de 02/12) | posicionamento | [garantia-pacientes-reel](posts/2026-12-03-garantia-pacientes-reel/post.md) | draft (aguardando ok visual) |
 | 2026-12-04 | reel animado narrado + story enquete | educação | [avaliacao-1-estrela-reel](posts/2026-12-04-avaliacao-1-estrela-reel/post.md): o que fazer com avaliação de 1 estrela no Google | draft (Drive) |
-| 2026-12-05 | criativo + story quiz | educação | [google-ads-caro](posts/2026-12-05-google-ads-caro/post.md): "Google Ads é caro?", template Nexora-SwapCard | draft (Drive) |
+| 2026-12-05 | criativo + story quiz | educação | [google-ads-caro](posts/2026-12-05-google-ads-caro/post.md): "Google Ads é caro?", template Nexora-SwapCard | published em 2026-12-04 (Gabriel; link a registrar) |
 | 2026-12-06 | reel + story | educação | [agenda-janeiro](posts/2026-12-06-agenda-janeiro/post.md) | published (Gabriel, informado em 2026-12-04; data e link a registrar) |
 
 ## Publicados no Instagram — verificado em 2026-12-04
