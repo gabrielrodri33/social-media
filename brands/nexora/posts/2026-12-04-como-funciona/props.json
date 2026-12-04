@@ -3,32 +3,45 @@
     {
       "text": "Como a Nexora trabalha, em 4 passos.",
       "highlight": "4 passos.",
-      "eyebrow": "SEM CAIXA-PRETA"
+      "eyebrow": "SEM CAIXA-PRETA",
+      "photo": "assets/nexora/unsplash/consultorio.jpg",
+      "focus": "50% 50%"
     },
     {
       "text": "1. Diagnóstico.",
       "highlight": "Diagnóstico.",
-      "sub": "Seu Google, seu Instagram e a concorrência no bairro."
+      "sub": "Seu Google, seu Instagram e a concorrência no bairro.",
+      "photo": "assets/nexora/unsplash/espelho.jpg",
+      "focus": "50% 45%"
     },
     {
       "text": "2. Planejamento.",
       "highlight": "Planejamento.",
-      "sub": "Tratamentos prioritários, região e verba sugerida."
+      "sub": "Tratamentos prioritários, região e verba sugerida.",
+      "photo": "assets/nexora/unsplash/consultorio-monitor.jpg",
+      "focus": "45% 50%"
     },
     {
       "text": "3. Campanhas no ar.",
       "highlight": "no ar.",
-      "sub": "Tudo ligado ao WhatsApp da sua recepção."
+      "sub": "Tudo ligado ao WhatsApp da sua recepção.",
+      "photo": "assets/nexora/unsplash/celular-preto.jpg",
+      "focus": "45% 45%"
     },
     {
       "text": "4. Relatório todo mês.",
       "highlight": "todo mês.",
-      "sub": "Quanto investiu, quantos contatos vieram e o que vamos ajustar."
+      "sub": "Quanto investiu, quantos contatos vieram e o que vamos ajustar.",
+      "photo": "assets/nexora/unsplash/consultorio-roxo.jpg",
+      "focus": "45% 50%"
     },
     {
       "text": "Comece pelo diagnóstico gratuito.",
       "highlight": "diagnóstico gratuito.",
-      "button": "Link na bio"
+      "button": "Chame no WhatsApp",
+      "photo": "assets/nexora/unsplash/recepcao-moderna.jpg",
+      "focus": "50% 50%",
+      "sub": "Link na bio."
     }
   ]
 }
