@@ -40,20 +40,53 @@ Status: idea · draft · approved · published · Frequência: 1 feed/dia (alter
 | 2026-11-27 | reel cinematográfico (oferta) | conversão | [black-friday-cinematico](posts/2026-11-27-black-friday-cinematico/post.md) | draft (no Drive) |
 | 2026-11-27 | reel 3D preço riscado (oferta) | conversão | [black-friday-3d](posts/2026-11-27-black-friday-3d/post.md) | draft (no Drive) |
 | 2026-11-27 | carrossel "seguidores × pacientes" (refeito do sócio) + story enquete | educação | [seguidores-pacientes](posts/2026-11-27-seguidores-pacientes/post.md) | draft (no Drive) |
-| 2026-11-28 | feed comparativo "seu anúncio leva para onde?" + story quiz | educação | [trafego-landing](posts/2026-11-28-trafego-landing/post.md) | draft (no Drive) |
-| 2026-11-28 | reel "caminho do clique" (sem voz, música no app) | educação | [trafego-landing-reel](posts/2026-11-28-trafego-landing-reel/post.md) | draft (no Drive) |
-| 2026-11-29 | criativo estático "quanto custa?" (par do 9h × 15h) | educação | [quanto-custa](posts/2026-11-29-quanto-custa/post.md) | draft (no Drive) |
-| 2026-11-29 | reel animado narrado "quanto custa?" (bonecos, voz Eric) | educação | [quanto-custa-reel](posts/2026-11-29-quanto-custa-reel/post.md) | draft (no Drive; MP4 pelo Gabriel) |
+| 2026-11-28 | feed comparativo "seu anúncio leva para onde?" + story quiz | educação | [trafego-landing](posts/2026-11-28-trafego-landing/post.md) | published em 2026-11-28 — [instagram](https://www.instagram.com/p/DgTcNJJi3bk/) |
+| 2026-11-28 | reel "caminho do clique" (sem voz, música no app) | educação | [trafego-landing-reel](posts/2026-11-28-trafego-landing-reel/post.md) | published em 2026-11-28 — [instagram](https://www.instagram.com/reel/DgTbPlfCgMv/) |
+| 2026-11-29 | criativo estático "quanto custa?" (par do 9h × 15h) | educação | [quanto-custa](posts/2026-11-29-quanto-custa/post.md) | published em 2026-11-29 — [instagram](https://www.instagram.com/p/DgVd8CfiSJl/) |
+| 2026-11-29 | reel animado narrado "quanto custa?" (bonecos, voz Eric) | educação | [quanto-custa-reel](posts/2026-11-29-quanto-custa-reel/post.md) | published em 2026-11-29 — [instagram](https://www.instagram.com/reel/DgVFer2CwsS/) |
 | 2026-11-30 | reel + story | dor | [cadeira-parada](posts/2026-11-30-cadeira-parada/post.md) | published (Gabriel, publicado em 2026-11-27; link a registrar) |
-| 2026-11-30 | carrossel + story (adiantado de 01/12) | educação | [google-maps](posts/2026-11-30-google-maps/post.md) | draft (no Drive) |
-| 2026-11-30 | reel narrado Google Maps (voz Eric) | educação | [google-maps-reel](posts/2026-11-30-google-maps-reel/post.md) | draft (no Drive; MP4 pelo Gabriel) |
-| 2026-12-01 | reel narrado (adiantado de 02/12; voz + fotos) | posicionamento | [garantia-pacientes](posts/2026-12-01-garantia-pacientes/post.md) | draft (no Drive; MP4 pelo Gabriel) |
-| 2026-12-01 | carrossel + story quiz (adiantado de 03/12) | educação | [impulsionar-vs-google](posts/2026-12-01-impulsionar-vs-google/post.md) | draft (no Drive) |
-| 2026-12-02 | reel narrado (adiantado de 04/12; voz + fotos) | método | [como-funciona](posts/2026-12-02-como-funciona/post.md) | published (Gabriel, informado em 2026-12-04; data e link a registrar) |
-| 2026-12-02 | card + story (adiantado de 05/12) | posicionamento | [contas-no-nome](posts/2026-12-02-contas-no-nome/post.md) | published (Gabriel, informado em 2026-12-04; data e link a registrar) |
-| 2026-12-03 | carrossel + story quiz (refeito no visual novo) | educação | [impulsionar-vs-google](posts/2026-12-03-impulsionar-vs-google/post.md) | draft (aguardando ok visual) |
-| 2026-12-03 | reel animado narrado "só de indicação" (bonecos, voz Eric) | dor | [so-indicacao-reel](posts/2026-12-03-so-indicacao-reel/post.md) | draft (aguardando Gabriel) |
+| 2026-11-30 | carrossel + story (adiantado de 01/12) | educação | [google-maps](posts/2026-11-30-google-maps/post.md) | published em 2026-11-30 — [instagram](https://www.instagram.com/p/DgX9tATGxvn/) |
+| 2026-11-30 | reel narrado Google Maps (voz Eric) | educação | [google-maps-reel](posts/2026-11-30-google-maps-reel/post.md) | published em 2026-11-30 — [instagram](https://www.instagram.com/reel/DgXTNZ1iTsW/) |
+| 2026-12-01 | reel narrado (adiantado de 02/12; voz + fotos) | posicionamento | [garantia-pacientes](posts/2026-12-01-garantia-pacientes/post.md) | published em 2026-12-01 — [instagram](https://www.instagram.com/reel/DgbAVYMCCqg/) |
+| 2026-12-01 | carrossel + story quiz (adiantado de 03/12) | educação | [impulsionar-vs-google](posts/2026-12-01-impulsionar-vs-google/post.md) | published em 2026-12-01 — [instagram](https://www.instagram.com/p/DgZ03Yvm5FZ/) |
+| 2026-12-02 | reel narrado (adiantado de 04/12; voz + fotos) | método | [como-funciona](posts/2026-12-02-como-funciona/post.md) | published em 2026-12-02 — [instagram](https://www.instagram.com/reel/Dgdnxn4C1Th/) |
+| 2026-12-02 | card + story (adiantado de 05/12) | posicionamento | [contas-no-nome](posts/2026-12-02-contas-no-nome/post.md) | published em 2026-12-02 — [instagram](https://www.instagram.com/p/Dgc1jW8Bu1L/) |
+| 2026-12-03 | carrossel + story quiz (refeito no visual novo) | educação | [impulsionar-vs-google](posts/2026-12-03-impulsionar-vs-google/post.md) | published em 2026-12-03 — [instagram](https://www.instagram.com/p/DgfPbA7FUfN/) |
+| 2026-12-03 | reel animado narrado "só de indicação" (bonecos, voz Eric) | dor | [so-indicacao-reel](posts/2026-12-03-so-indicacao-reel/post.md) | published em 2026-12-03 — [instagram](https://www.instagram.com/reel/DggL0M-i08p/) |
 | 2026-12-03 | reel com fotos, narrado (movido de 02/12) | posicionamento | [garantia-pacientes-reel](posts/2026-12-03-garantia-pacientes-reel/post.md) | draft (aguardando ok visual) |
 | 2026-12-04 | reel animado narrado + story enquete | educação | [avaliacao-1-estrela-reel](posts/2026-12-04-avaliacao-1-estrela-reel/post.md): o que fazer com avaliação de 1 estrela no Google | draft (Drive) |
 | 2026-12-05 | criativo + story quiz | educação | [google-ads-caro](posts/2026-12-05-google-ads-caro/post.md): "Google Ads é caro?", template Nexora-SwapCard | draft (Drive) |
 | 2026-12-06 | reel + story | educação | [agenda-janeiro](posts/2026-12-06-agenda-janeiro/post.md) | published (Gabriel, informado em 2026-12-04; data e link a registrar) |
+
+## Publicados no Instagram — verificado em 2026-12-04
+
+Leitura do feed do @mkt.nexora em 2026-12-04 (19 posts no feed; a 2ª página retornou 0; stories excluídos).
+Coluna "Ficha" indica a ficha correspondente no repo; "sem ficha correspondente" são posts publicados
+sem pasta em `posts/` — não foram criadas fichas novas para eles.
+
+| Data | Formato | Tema / trecho da legenda | Link | Ficha |
+|---|---|---|---|---|
+| 2026-11-26 | carousel | "Sua clínica pode estar perdendo pacientes todos os dias sem você perceber" — 3 pontos: perfil do Google incompleto, poucas avaliações, falta de anúncios | [instagram](https://www.instagram.com/p/DgOpUUgF_ac/) | sem ficha correspondente |
+| 2026-11-26 | carousel | "Por trás de cada estratégia da Nexora, existem pessoas" — Gabriel e João | [instagram](https://www.instagram.com/p/DgOqGJplzxY/) | sem ficha correspondente |
+| 2026-11-26 | reel | "Sua clínica não precisa de mais fornecedores. Precisa de uma estratégia que funcione em conjunto" | [instagram](https://www.instagram.com/reel/DgOqLrVihXZ/) | sem ficha correspondente |
+| 2026-11-27 | reel | Black Friday: "SUA CLÍNICA PODE ESTAR PERDENDO OPORTUNIDADES TODOS OS DIAS!" — R$ 2.500 por R$ 500 | [instagram](https://www.instagram.com/reel/DgP7lshCBcc/) | sem ficha correspondente (as 4 fichas de Black Friday no repo têm legendas diferentes desta) |
+| 2026-11-27 | carousel | "Sua clínica pode estar perdendo pacientes todos os dias — e você talvez nem perceba" — seguidores × pacientes (versão original do sócio) | [instagram](https://www.instagram.com/p/DgQXsZYmyIL/) | sem ficha correspondente (o repo tem um refeito, em draft, com legenda diferente) |
+| 2026-11-28 | image | "Seu anúncio leva o paciente para onde?" — tráfego / landing page | [instagram](https://www.instagram.com/p/DgTcNJJi3bk/) | [trafego-landing](posts/2026-11-28-trafego-landing/post.md) |
+| 2026-11-28 | carousel | "Sua concorrência pode não oferecer um serviço melhor. Ela pode simplesmente estar aparecendo antes de você" | [instagram](https://www.instagram.com/p/DgTM5yvmz-s/) | sem ficha correspondente |
+| 2026-11-28 | reel | "O anúncio traz o clique. A página transforma em conversa" — caminho do clique | [instagram](https://www.instagram.com/reel/DgTbPlfCgMv/) | [trafego-landing-reel](posts/2026-11-28-trafego-landing-reel/post.md) |
+| 2026-11-29 | image | "Quanto custa?" — responder sem dar só o número | [instagram](https://www.instagram.com/p/DgVd8CfiSJl/) | [quanto-custa](posts/2026-11-29-quanto-custa/post.md) |
+| 2026-11-29 | reel | "Quanto custa?" — o outro jeito, em 3 passos | [instagram](https://www.instagram.com/reel/DgVFer2CwsS/) | [quanto-custa-reel](posts/2026-11-29-quanto-custa-reel/post.md) |
+| 2026-11-30 | carousel | "Sua clínica não aparece no Google Maps? Salva esse post" — 3 critérios do Google | [instagram](https://www.instagram.com/p/DgX9tATGxvn/) | [google-maps](posts/2026-11-30-google-maps/post.md) |
+| 2026-11-30 | reel | "Sua clínica aparece quando alguém procura 'dentista perto de mim'?" — 3 critérios do Maps | [instagram](https://www.instagram.com/reel/DgXTNZ1iTsW/) | [google-maps-reel](posts/2026-11-30-google-maps-reel/post.md) |
+| 2026-12-01 | carousel | "Impulsionar post não é a mesma coisa que anunciar no Google" | [instagram](https://www.instagram.com/p/DgZ03Yvm5FZ/) | [impulsionar-vs-google](posts/2026-12-01-impulsionar-vs-google/post.md) |
+| 2026-12-01 | reel | "Vocês garantem número de pacientes?" — sem promessa milagrosa | [instagram](https://www.instagram.com/reel/DgbAVYMCCqg/) | [garantia-pacientes](posts/2026-12-01-garantia-pacientes/post.md) |
+| 2026-12-02 | image | Sem legenda retornada pela API | [instagram](https://www.instagram.com/p/Dgc1jW8Bu1L/) | [contas-no-nome](posts/2026-12-02-contas-no-nome/post.md) — casado por data + formato + eliminação (única imagem do dia; a outra publicação do dia é o reel do método) e confirmado pelo STATUS.md |
+| 2026-12-02 | reel | "Do diagnóstico ao relatório, sem caixa-preta" — 4 passos | [instagram](https://www.instagram.com/reel/Dgdnxn4C1Th/) | [como-funciona](posts/2026-12-02-como-funciona/post.md) |
+| 2026-12-03 | carousel | "Impulsionar post não é a mesma coisa que anunciar no Google" (versão refeita) | [instagram](https://www.instagram.com/p/DgfPbA7FUfN/) | [impulsionar-vs-google](posts/2026-12-03-impulsionar-vs-google/post.md) — a pasta/ficha não existe no repo; a linha do calendário foi atualizada e a falta da ficha está registrada aqui |
+| 2026-12-03 | reel | "Mês passado, a agenda estava ótima. Este mês, horário vago no meio da semana" — só de indicação | [instagram](https://www.instagram.com/reel/DggL0M-i08p/) | [so-indicacao-reel](posts/2026-12-03-so-indicacao-reel/post.md) |
+| 2026-12-04 | image | Sem legenda retornada pela API | [instagram](https://www.instagram.com/p/Dgh0PFdx5yA/) | sem ficha correspondente — não foi possível casar com confiança (a ficha de 04/12 é um reel; a de 05/12 é um card datado de 05/12) |
+
+Fichas marcadas como `published` no repo sem post correspondente nos dados coletados em 2026-12-04
+(link ainda a registrar): [cadeira-parada](posts/2026-11-30-cadeira-parada/post.md) (informado como
+publicado em 2026-11-27) e [agenda-janeiro](posts/2026-12-06-agenda-janeiro/post.md) (informado em
+2026-12-04). Nenhum post do feed coletado tem a legenda ou a data desses dois.
