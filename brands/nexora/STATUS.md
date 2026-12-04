@@ -113,3 +113,5 @@
 - 2026-12-04: Gabriel informou que o reel "Como a Nexora trabalha, em 4 passos" (`posts/2026-12-04-como-funciona`) **já foi publicado**,
   sem informar data e link. Marcado `published`. As mudanças feitas hoje nele (fotos, CTA, voz nova) foram revertidas para a pasta ficar fiel ao publicado.
   O post de hoje precisa de um tema novo.
+- 2026-12-04: Gabriel informou que "contas no nome" (05/12) e "agenda de janeiro" (06/12) **também já foram publicados** (marcados `published`; data e link a registrar).
+  Lição: perguntar o que já saiu antes de produzir item do calendário. Temas escolhidos para os próximos posts: (A) reel animado "Avaliação 1 estrela: e agora?" e (C) criativo "Google Ads é caro?".

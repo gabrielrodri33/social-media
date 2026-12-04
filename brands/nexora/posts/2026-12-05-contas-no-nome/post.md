@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-05
-status: draft
+status: published
 format: feed
 pillar: posicionamento
 composition: Nexora-StatementCard

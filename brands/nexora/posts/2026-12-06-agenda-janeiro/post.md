@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-06
-status: draft
+status: published
 format: reel
 pillar: educacao
 composition: Nexora-Reel
