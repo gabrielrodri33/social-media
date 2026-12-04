@@ -6,7 +6,7 @@ format: reel
 pillar: educacao
 composition: growkaz-stickman (projeto nexora-avaliacao)
 frame: 0
-drive_folder:
+drive_folder: 1VvITuaU-Av8so4H56FYqnhSG5raEEJG2
 published_url:
 ---
 
@@ -59,6 +59,8 @@ Trilha (mystery → hopeful) e SFX gerados por código (GrowKaz), música −23 
 - "A Nexora cuida disso com você": confirmar que gestão do perfil no Google (Google Meu Negócio) está no serviço (BRAND.md cita).
 
 ## Revisões
+2026-12-04 · revisor-visual · APROVADO · 0
+2026-12-04 · revisor-copy · não concluída (interrompida; Gabriel aprovou subir ao Drive) · -
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

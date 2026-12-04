@@ -115,3 +115,10 @@
   O post de hoje precisa de um tema novo.
 - 2026-12-04: Gabriel informou que "contas no nome" (05/12) e "agenda de janeiro" (06/12) **também já foram publicados** (marcados `published`; data e link a registrar).
   Lição: perguntar o que já saiu antes de produzir item do calendário. Temas escolhidos para os próximos posts: (A) reel animado "Avaliação 1 estrela: e agora?" e (C) criativo "Google Ads é caro?".
+- 2026-12-04: **reel animado "Avaliação 1 estrela: e agora?"** (`posts/2026-12-04-avaliacao-1-estrela-reel/`, projeto GrowKaz
+  `nexora-avaliacao`, 37,9 s, 1440×2560, voz Eric 1,15×, −14,5 LUFS, logo aos 34,7 s) + story enquete. **Criativo "Google Ads é caro?"**
+  (`posts/2026-12-05-google-ads-caro/`, template novo `Nexora-SwapCard`: pares ✕→✓) + story quiz. revisor-visual APROVADO nos dois;
+  revisor-copy interrompido pelo Gabriel, que aprovou ("ficou top") e mandou subir. Drive: `1VvITuaU-Av8so4H56FYqnhSG5raEEJG2` (reel 720p,
+  capa, story, LEGENDA) e `12mz-_85805AhfOZFJDsLiZdBpk_NmB9n`. 1440p do reel entregue no chat. Status segue `draft`.
+  Pendências: voz sem licença comercial (ElevenLabs free); marcar "AI info"; confirmar que gestão do Google Meu Negócio está no serviço.
+  Unsplash não autentica no ambiente desta sessão (401): fotos novas dependem do ambiente social-media.

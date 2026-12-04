@@ -44,6 +44,8 @@ Status: idea · draft · approved · published · Frequência: 1 feed/dia (alter
 | 2026-12-04 | reel + story | método | [como-funciona](posts/2026-12-04-como-funciona/post.md) | published (Gabriel, informado em 2026-12-04; data e link a registrar) |
 | 2026-12-05 | card + story | posicionamento | [contas-no-nome](posts/2026-12-05-contas-no-nome/post.md) | published (Gabriel, informado em 2026-12-04; data e link a registrar) |
 | 2026-12-06 | reel + story | educação | [agenda-janeiro](posts/2026-12-06-agenda-janeiro/post.md) | published (Gabriel, informado em 2026-12-04; data e link a registrar) |
+| 2026-12-04 | reel animado narrado + story enquete | educação | [avaliacao-1-estrela-reel](posts/2026-12-04-avaliacao-1-estrela-reel/post.md): o que fazer com avaliação de 1 estrela no Google | draft (Drive) |
+| 2026-12-05 | criativo + story quiz | educação | [google-ads-caro](posts/2026-12-05-google-ads-caro/post.md): "Google Ads é caro?", template Nexora-SwapCard | draft (Drive) |
 | 2026-11-27 | reel (oferta) | conversão | [black-friday](posts/2026-11-27-black-friday/post.md) | draft (aguardando Gabriel) |
 | 2026-11-27 | reel narrado (oferta) | conversão | [black-friday-spot](posts/2026-11-27-black-friday-spot/post.md) | draft (no Drive) |
 | 2026-11-27 | reel cinematográfico (oferta) | conversão | [black-friday-cinematico](posts/2026-11-27-black-friday-cinematico/post.md) | draft (no Drive) |

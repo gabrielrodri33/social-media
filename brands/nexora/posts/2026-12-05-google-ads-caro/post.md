@@ -6,7 +6,7 @@ format: feed
 pillar: educacao
 composition: Nexora-SwapCard
 frame: 0
-drive_folder:
+drive_folder: 12mz-_85805AhfOZFJDsLiZdBpk_NmB9n
 published_url:
 ---
 
@@ -41,6 +41,8 @@ Você define a verba. A gente ajuda a não desperdiçar. Quer revisar a sua camp
 - "Você define a verba": coerente com o método (planejamento com verba sugerida, decisão da clínica).
 
 ## Revisões
+2026-12-04 · revisor-visual · APROVADO · 0
+2026-12-04 · revisor-copy · não concluída (interrompida; Gabriel aprovou subir ao Drive) · -
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:
