@@ -1,13 +1,15 @@
 ---
 brand: nexora
 date: 2026-11-28
-status: draft
+status: published
 format: feed
 pillar: educacao
 composition: Nexora-CompareCard
 frame: 0
 drive_folder: 1O4P-FgINHDtpwSdM5-qGiX_QQIgZyrAw
-published_url:
+published_url: https://www.instagram.com/p/DgTcNJJi3bk/
+published_date: 2026-11-28
+
 ---
 
 ## Objetivo
