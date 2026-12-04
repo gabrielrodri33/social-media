@@ -37,6 +37,19 @@ Público nos EUA: horários de publicação em **US Eastern (ET)**. Toda copy ab
 ## Publicados / produzidos
 | Data | Formato | Pilar | Post | Status |
 |---|---|---|---|---|
-| 2026-12-01 | feed | Brand Awareness | [brand-intro-quote](posts/2026-12-01-brand-intro-quote/post.md) | draft |
-| 2026-12-03 | carousel + story | Brand Awareness | [three-lines-carousel](posts/2026-12-03-three-lines-carousel/post.md) | draft |
-| 2026-12-02 | feed único "Three lines. One promise." + story enquete (carrossel guardado) | Brand Awareness | [three-lines](posts/2026-12-02-three-lines/post.md) | draft (no Drive) |
+| 2026-12-01 | feed | Brand Awareness | [brand-intro-quote](posts/2026-12-01-brand-intro-quote/post.md) | published em 2026-12-01 — [instagram](https://www.instagram.com/p/DgZzvFAAYJQ/) |
+| 2026-12-03 | carousel + story | Brand Awareness | [three-lines-carousel](posts/2026-12-03-three-lines-carousel/post.md) | published em 2026-12-04 — [instagram](https://www.instagram.com/p/Dgh0x4hFoE0/) |
+| 2026-12-02 | feed único "Three lines. One promise." + story enquete (carrossel guardado) | Brand Awareness | [three-lines](posts/2026-12-02-three-lines/post.md) | published em 2026-12-02 — [instagram](https://www.instagram.com/p/DgdomOEhYDf/) |
+
+## Publicados no Instagram — verificado em 2026-12-04
+
+Leitura do feed do @velpora.usa em 2026-12-04 (4 posts no feed; stories excluídos).
+Coluna "Ficha" indica a ficha correspondente no repo; "sem ficha correspondente" são posts publicados
+sem pasta em `posts/` — não foram criadas fichas novas para eles.
+
+| Data | Formato | Tema / trecho da legenda | Link | Ficha |
+|---|---|---|---|---|
+| 2026-11-30 | image | "Welcome to Velpora — where elevated design meets everyday pet care" | [instagram](https://www.instagram.com/p/DgXgEIKg4oA/) | sem ficha correspondente (as fichas do repo começam em 01/12) |
+| 2026-12-01 | image | "Hi, we're VELPORA" — "Because every pet deserves a little extra care" | [instagram](https://www.instagram.com/p/DgZzvFAAYJQ/) | [brand-intro-quote](posts/2026-12-01-brand-intro-quote/post.md) |
+| 2026-12-02 | image | "Three lines. One promise." — CARE / COMFORT / EVERYDAY | [instagram](https://www.instagram.com/p/DgdomOEhYDf/) | [three-lines](posts/2026-12-02-three-lines/post.md) |
+| 2026-12-04 | carousel | "Three lines, one promise." — CARE, COMFORT, EVERYDAY | [instagram](https://www.instagram.com/p/Dgh0x4hFoE0/) | [three-lines-carousel](posts/2026-12-03-three-lines-carousel/post.md) — planejado para 03/12, publicado em 04/12 |
