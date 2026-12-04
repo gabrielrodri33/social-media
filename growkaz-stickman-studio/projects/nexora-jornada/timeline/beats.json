@@ -3,88 +3,88 @@
   "i": 0,
   "start": 0.0,
   "speechStart": 0.0,
-  "speechEnd": 2.262,
+  "speechEnd": 2.11,
   "text": "Terça à noite, o dente incomodando.",
-  "end": 2.636
+  "end": 2.243
  },
  {
   "i": 1,
-  "start": 2.636,
-  "speechStart": 2.786,
-  "speechEnd": 5.543,
+  "start": 2.243,
+  "speechStart": 2.393,
+  "speechEnd": 5.017,
   "text": "Ela pega o celular e busca: dentista perto de mim.",
-  "end": 5.776
+  "end": 5.11
  },
  {
   "i": 2,
-  "start": 5.776,
-  "speechStart": 5.926,
-  "speechEnd": 7.38,
+  "start": 5.11,
+  "speechStart": 5.26,
+  "speechEnd": 6.491,
   "text": "Aqui entra o Google Ads:",
-  "end": 7.513
+  "end": 6.523
  },
  {
   "i": 3,
-  "start": 7.513,
-  "speechStart": 7.663,
-  "speechEnd": 13.195,
-  "text": "ele mostra o anúncio da sua clínica entre os primeiros resultados, para quem está perto e procurando agora.",
-  "end": 13.489
+  "start": 6.523,
+  "speechStart": 6.673,
+  "speechEnd": 12.246,
+  "text": "ele pode mostrar o anúncio da sua clínica entre os primeiros resultados, para quem está perto e procurando agora.",
+  "end": 12.429
  },
  {
   "i": 4,
-  "start": 13.489,
-  "speechStart": 13.639,
-  "speechEnd": 15.84,
+  "start": 12.429,
+  "speechStart": 12.579,
+  "speechEnd": 14.75,
   "text": "Ela toca no anúncio e cai na landing page:",
-  "end": 15.933
+  "end": 14.882
  },
  {
   "i": 5,
-  "start": 15.933,
-  "speechStart": 16.083,
-  "speechEnd": 20.252,
+  "start": 14.882,
+  "speechStart": 15.032,
+  "speechEnd": 19.02,
   "text": "uma página feita para tirar as dúvidas dela e levar direto ao WhatsApp.",
-  "end": 20.385
+  "end": 19.253
  },
  {
   "i": 6,
-  "start": 20.385,
-  "speechStart": 20.535,
-  "speechEnd": 26.814,
+  "start": 19.253,
+  "speechStart": 19.403,
+  "speechEnd": 25.29,
   "text": "No WhatsApp, a recepção da clínica tira as dúvidas e marca a avaliação. O anúncio traz. A página convence.",
-  "end": 26.876
+  "end": 25.352
  },
  {
   "i": 7,
-  "start": 26.876,
-  "speechStart": 27.026,
-  "speechEnd": 28.177,
+  "start": 25.352,
+  "speechStart": 25.502,
+  "speechEnd": 26.501,
   "text": "O WhatsApp agenda.",
-  "end": 28.239
+  "end": 26.482
  },
  {
   "i": 8,
-  "start": 28.239,
-  "speechStart": 28.389,
-  "speechEnd": 31.225,
+  "start": 26.482,
+  "speechStart": 26.632,
+  "speechEnd": 29.247,
   "text": "Cada parte tem uma função, e nenhuma pode falhar.",
-  "end": 31.287
+  "end": 29.43
  },
  {
   "i": 9,
-  "start": 31.287,
-  "speechStart": 31.437,
-  "speechEnd": 33.093,
+  "start": 29.43,
+  "speechStart": 29.58,
+  "speechEnd": 31.326,
   "text": "Quer montar esse caminho na sua clínica?",
-  "end": 33.186
+  "end": 31.388
  },
  {
   "i": 10,
-  "start": 33.186,
-  "speechStart": 33.336,
-  "speechEnd": 35.011,
+  "start": 31.388,
+  "speechStart": 31.538,
+  "speechEnd": 33.113,
   "text": "Chame a Nexora no WhatsApp.",
-  "end": 36.511
+  "end": 34.613
  }
 ]
