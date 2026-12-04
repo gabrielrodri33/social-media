@@ -162,3 +162,4 @@
 - 2026-12-04 (versão 3 do plano, a pedido do Gabriel): mantém as pautas da versão 1 e **acrescenta landing page**. Sábado 05/12: reel
   "jornada do paciente" (busca → anúncio → landing page → WhatsApp → agendamento), ideia do Gabriel, contada do ponto de vista do paciente
   para não repetir o reel de 28/11. O que não coube em 14 posts está em "Pauta guardada" no calendar.md. **Só planejamento: nada produzido.**
+- 2026-12-04: reel de 05/12 passa a ser **narrado**, explicando a função de cada etapa da jornada (Gabriel). Roteiro proposto no calendar.md; formato A (bonecos) ou B (telas) a decidir.

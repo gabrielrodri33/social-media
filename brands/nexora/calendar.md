@@ -44,7 +44,7 @@ Não cabe tudo em 14 posts: o que sobrou está em "Pauta guardada", abaixo, para
 | Data | Hora | Formato | Pilar | Tema / gancho | CTA | Pasta | Depende de |
 |---|---|---|---|---|---|---|---|
 | Sáb 05/12 | 12:00 | Criativo | Educação | "Google Ads é caro?" Caro é pagar clique de quem nunca viraria paciente (já produzido, draft no Drive). | Salve | `2026-12-05-google-ads-caro` | aprovação do Gabriel |
-| Sáb 05/12 | 18:00 | Reel | Método | **Landing page. A jornada do paciente em 4 passos (ideia do Gabriel):** busca "dentista perto de mim" → o anúncio da clínica aparece entre os primeiros → landing page dedicada → WhatsApp: tira dúvidas e agenda. Do ponto de vista do paciente, para não repetir o reel de 28/11 (visto do lado da clínica). | Chame no WhatsApp | `2026-12-05-jornada-paciente-reel` | — |
+| Sáb 05/12 | 18:00 | Reel narrado | Método | **Landing page. A jornada do paciente, narrada (ideia do Gabriel):** a voz explica cada etapa e quem é responsável por ela: paciente busca → Google Ads mostra a clínica entre os primeiros para quem está perto → landing page dedicada leva ao botão → WhatsApp: a recepção tira dúvidas e agenda. O reel de 28/11 foi sem voz e parava na 1ª mensagem; este explica e vai até o agendamento. Roteiro abaixo. | Chame no WhatsApp | `2026-12-05-jornada-paciente-reel` | voz ElevenLabs (plano gratuito, sem licença comercial; saldo de caracteres a conferir); formato a decidir (abaixo) |
 | Dom 06/12 | 12:00 | Carrossel | Educação | **Landing page.** "Site ou landing page: qual a diferença?" O site apresenta a clínica inteira; a landing page tem um tratamento, um público e um botão. Para anúncio, a segunda. | Salve | `2026-12-06-site-ou-landing` | — |
 | Dom 06/12 | 18:00 | Reel | Dor | "Respondeu 3 horas depois? Ela já marcou em outra clínica." O 4º passo da jornada: quem chama no WhatsApp fala com mais de uma clínica. Template `Nexora-ChatReel`. Sem estatística. | Diagnóstico gratuito | `2026-12-06-whatsapp-demora-reel` | — |
 | Seg 07/12 | 12:00 | Card | Posicionamento | "Antes e depois no Instagram da clínica: pode?" O que o CFO restringe e por que a Nexora não usa. | Envie para seu sócio | `2026-12-07-antes-depois-cfo` | **texto vigente da norma do CFO** (fonte oficial). Sem ela até 06/12, entra "4 perguntas que o relatório precisa responder". |
@@ -61,6 +61,19 @@ Não cabe tudo em 14 posts: o que sobrou está em "Pauta guardada", abaixo, para
 Pilares no feed: Educação 6, Método 2, Dor 2, Posicionamento 2, Conversão 2. Landing page: 4 posts dedicados (05, 06, 08, 10/12) + citada em 11/12.
 Sem taxa de conversão, tempo de carregamento ou estatística de abandono: nada de número sem fonte. Não repetir o gancho de 28/11
 ("O anúncio traz o clique. A página transforma em conversa").
+
+### Roteiro proposto: reel narrado de 05/12 (jornada do paciente)
+Uma linha por cena (vira `voice.txt`). Cerca de 40 s, ~600 caracteres.
+1. Terça à noite, o dente incomodando. Ela pega o celular e busca: dentista perto de mim.
+2. Aqui entra o Google Ads: ele mostra o anúncio da sua clínica entre os primeiros resultados, para quem está perto e procurando agora.
+3. Ela toca no anúncio e cai na landing page: uma página feita só para aquele tratamento, com o que ela precisa saber e um botão direto para o WhatsApp.
+4. No WhatsApp, a recepção da clínica tira as dúvidas e marca a avaliação.
+5. O anúncio traz. A página convence. O WhatsApp agenda. Cada parte tem uma função, e nenhuma pode falhar.
+6. Quer montar esse caminho na sua clínica? Chame a Nexora no WhatsApp.
+
+Formato (decidir): **A) bonecos animados GrowKaz** (mesmo estilo de "só de indicação" e da cadeira vazia; visual bem diferente do reel de 28/11; recomendado)
+ou **B) telas de celular do `Nexora-FunnelReel` com voz** (mais rápido, mas fica parecido com 28/11).
+Fora da arte e da voz: "alta conversão", "topo garantido", qualquer número.
 
 ### Pauta guardada (não coube; candidata à semana 3)
 - Reel "Abra o link do seu anúncio no celular, no 4G" (landing page).
