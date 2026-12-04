@@ -163,3 +163,4 @@
   "jornada do paciente" (busca → anúncio → landing page → WhatsApp → agendamento), ideia do Gabriel, contada do ponto de vista do paciente
   para não repetir o reel de 28/11. O que não coube em 14 posts está em "Pauta guardada" no calendar.md. **Só planejamento: nada produzido.**
 - 2026-12-04: reel de 05/12 passa a ser **narrado**, explicando a função de cada etapa da jornada (Gabriel). Roteiro proposto no calendar.md; formato A (bonecos) ou B (telas) a decidir.
+- 2026-12-04: formato do reel de 05/12 = **bonecos animados GrowKaz** (Gabriel). Calendário visual da semana 2 em `planos/2026-12-05-semana-2.html`.
