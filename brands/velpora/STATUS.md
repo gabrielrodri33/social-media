@@ -42,3 +42,7 @@ _Atualize ao fim de cada sessão. Decisões sempre com data._
 - Lembrete: o plano da semana 1 ainda não foi aprovado formalmente pelo Gabriel; ele pediu o post do dia direto.
 - Drive: pasta `2026-12-03-three-lines-carousel` (`1m1Lvp-zgjD0eheqpl5EqYSqPa1tC6SZi`), 5 slides + story em **1440p** (1440×1800 / 1440×2560) + LEGENDA, prefixo `RASCUNHO-`.
 - [ ] Anotar aqui o resultado da enquete do story (ajuda a escolher a primeira linha de produto).
+- 2026-12-01: post brand-intro-quote re-renderizado em 1080×1350 (padrão atual, margem de grid) e substituído no Drive (o antigo 1080×1440 foi para a lixeira).
+- 2026-12-02: carrossel "Three lines. One promise." (adiantado de 03/12) + story enquete. Templates novos `Velpora-Slide` e `Velpora-Story`
+  (studio/src/brands/velpora/Slide.tsx). 4 fotos Unsplash lifestyle em `assets/unsplash/` (CREDITS.json).
+  O reel "What's in a name?" segue travado: falta o significado do nome VELPORA (Gabriel).

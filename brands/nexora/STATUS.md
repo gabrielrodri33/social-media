@@ -136,3 +136,13 @@
   capa, story, LEGENDA) e `12mz-_85805AhfOZFJDsLiZdBpk_NmB9n`. 1440p do reel entregue no chat. Status segue `draft`.
   Pendências: voz sem licença comercial (ElevenLabs free); marcar "AI info"; confirmar que gestão do Google Meu Negócio está no serviço.
   Unsplash não autentica no ambiente desta sessão (401): fotos novas dependem do ambiente social-media.
+- 2026-12-01: posts do dia = carrossel "impulsionar × Google" (adiantado de 03/12) + story quiz + reel "garantia de pacientes"
+  (adiantado de 02/12, agora com voz Eric, fotos novas e trilha). Pastas renomeadas para 2026-12-01-*. 02 e 03/12 ficaram livres.
+  Drive: pastas novas 2026-12-01-*; as antigas 2026-12-02/03 foram para a lixeira.
+- 2026-12-02: posts do dia = reel "como a Nexora trabalha" (adiantado de 04/12, voz + fotos) + card "contas no nome da clínica" (adiantado de 05/12) + story do card.
+  Sobra da semana planejada: só "agenda de janeiro" (06/12). Precisa de plano novo a partir de 03/12.
+  Fotos Unsplash rejeitadas hoje (não usar): laptop com gráfico "20% growth" (sugere resultado), jornal com rosto, monitor de bolsa, interface de SaaS com rostos.
+- 2026-12-04: **branches unificadas na main.** A branch `fix/loving-ramanujan` (01–02/12) tinha adiantado "garantia", "impulsionar",
+  "como funciona" e "contas no nome" para 01–02/12 (são as versões publicadas: `posts/2026-12-01-*` e `posts/2026-12-02-*`). As pastas de 04/12 e
+  05/12 desses temas deixaram de existir (eram cópias antigas); "como funciona" e "contas no nome" de 02/12 marcados `published`.
+  Os refeitos de 03/12 (`2026-12-03-impulsionar-vs-google`, `2026-12-03-garantia-pacientes-reel`) continuam como pastas próprias.

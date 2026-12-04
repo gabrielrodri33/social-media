@@ -1,7 +1,7 @@
 ---
 brand: lelayer3d
 date: 2026-11-29
-status: draft
+status: published
 format: reel
 pillar: produto
 composition: Lelayer-Montage

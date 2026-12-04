@@ -1,0 +1,49 @@
+{
+  "kind": "bundle",
+  "index": 1,
+  "total": 1,
+  "eyebrow": "SEPARADO OU CONJUNTO?",
+  "title": "Leve o conjunto completo e pague menos.",
+  "tiles": [
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/fotos/rena-01.jpg",
+      "fx": 0.469,
+      "fy": 0.483,
+      "zoom": 2.4,
+      "label": "Rena"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/fotos/noel-01.jpg",
+      "fx": 0.465,
+      "fy": 0.523,
+      "zoom": 2.0,
+      "label": "Papai Noel"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/fotos/conjunto-noel-arvore-urso-boneco-bandeja-marrom-01.jpg",
+      "fx": 0.74,
+      "fy": 0.49,
+      "zoom": 3.3,
+      "label": "Boneco de neve"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/fotos/arvore-01.jpg",
+      "fx": 0.495,
+      "fy": 0.525,
+      "zoom": 1.7,
+      "label": "Árvore"
+    },
+    {
+      "src": "assets/lelayer3d/2026-11-26-natal/fotos/bandejas-rosa-marrom-01.jpg",
+      "fx": 0.6,
+      "fy": 0.6,
+      "zoom": 1.6,
+      "label": "Bandeja"
+    }
+  ],
+  "was": "R$ 84,96",
+  "wasDetail": "4 figuras × R$ 14,99 + bandeja R$ 25,00",
+  "price": "R$ 69,99",
+  "save": "R$ 14,97 a menos",
+  "cta": "Encomende pela DM 📩"
+}

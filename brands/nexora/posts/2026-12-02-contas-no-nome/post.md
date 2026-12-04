@@ -1,12 +1,12 @@
 ---
 brand: nexora
-date: 2026-12-05
+date: 2026-12-02
 status: published
 format: feed
 pillar: posicionamento
 composition: Nexora-StatementCard
 frame: 0
-drive_folder: 1W2FHPcNbVW9rlDqhfbgVkP6jDW85LPYa
+drive_folder: 1FuWvlVtXJRkq1t2pIZOv93K0eI4fk22-
 published_url:
 ---
 
@@ -34,6 +34,7 @@ Quer conversar? Link na bio.
 (post estático)
 
 ## Notas de aprovação
+- 2026-12-04: Gabriel informou que já foi publicado (data e link a registrar).
 - 2026-11-26: produzido. Aguardando aprovação do Gabriel.
 
 ## Revisões

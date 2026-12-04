@@ -52,3 +52,7 @@ Dezembro é a janela de **presente de Natal**: como é sob encomenda, o post mai
 |---|---|---|---|
 | "Dois cubos, duas ideias": Marajoara (1º cubo) × Módulos tridimensionais (2º, grade 5×5). 7 slides: capa "5 cm. 25 peças. Duas ideias diferentes." · Cubo 1 Marajoara (grafismos da cerâmica marajoara) · "o desenho vira volume" · Cubo 2 (curvas, diagonais, arcos, vazados) · "Sozinho é uma peça. Juntos, um padrão." · "Mesma base, resultados opostos" (5×5×5 cm, filamento vermelho, 25 peças) · CTA projeto da faculdade/escritório pela DM | carrossel | foto dos dois cubos juntos (Gabriel vai providenciar) | idea |
 | Reel narrado sobre os cubos (roteiros propostos em 2026-12-04, escolher um) | reel com voz | voz da lelayer3d no voice.json (ainda TODO) | idea |
+| 2026-11-29 | reel montagem (vídeos reais do Natal, sem voz, música no app) | [natal-montagem](posts/2026-11-29-natal-montagem/post.md) | published (Gabriel, até 2026-12-01; link a registrar) |
+| 2026-11-30 | carrossel catálogo de Natal (10 slides, fotos reais, preços) | [conjunto-natal-carrossel](posts/2026-11-30-conjunto-natal-carrossel/post.md) | published (Gabriel, até 2026-12-01; link a registrar) |
+| 2026-12-01 | carrossel "amigo secreto até R$ 15" (3 slides) | [amigo-secreto](posts/2026-12-01-amigo-secreto/post.md) | draft (no Drive) |
+| 2026-12-02 | card "separado ou conjunto?" (R$ 84,96 × R$ 69,99) | [separado-ou-conjunto](posts/2026-12-02-separado-ou-conjunto/post.md) | draft (no Drive) |

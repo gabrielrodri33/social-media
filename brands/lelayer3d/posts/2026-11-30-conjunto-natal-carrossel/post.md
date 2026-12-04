@@ -1,7 +1,7 @@
 ---
 brand: lelayer3d
 date: 2026-11-30
-status: draft
+status: published
 format: carousel
 pillar: produto
 composition: Lelayer-PhotoSlide

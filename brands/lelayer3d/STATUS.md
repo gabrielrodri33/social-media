@@ -78,3 +78,7 @@
   Marajoara são renders, não usar como foto; usar "imprimimos", não "criamos". **As alunas sabem dos posts** (Gabriel, 2026-12-04).
   Decisão do Gabriel: repetir o mesmo projeto em vários posts não é problema; prioridade é preencher o feed.
   Ideias guardadas no calendar.md: carrossel "Dois cubos, duas ideias" (aguarda foto dos dois juntos) e reel narrado (voz da marca ainda não escolhida).
+## 2026-12-01
+- PUBLICADOS (informado pelo Gabriel): carrossel de Natal, reel de montagem e um criativo institucional "Suas ideias em forma real" (fixado; feito fora daqui).
+- Produzidos: carrossel "amigo secreto" (01/12) e card "separado ou conjunto?" (02/12). PhotoSlide ganhou kinds `grid` e `bundle`.
+  Pedir ao cunhado: prazo de encomenda do Natal, WhatsApp, fotos de outras peças (não natalinas), foto do boneco de neve e do biscoito.

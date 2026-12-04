@@ -12,6 +12,7 @@ import {PhotoCard} from './brands/nexora/PhotoCard';
 import {Promo, PROMO_FRAMES} from './brands/nexora/Promo';
 import {Spot, calculateSpotMetadata} from './brands/nexora/Spot';
 import {Seal3D} from './brands/nexora/Seal3D';
+import {VelporaSlide, VelporaStory} from './brands/velpora/Slide';
 import {Montage, calculateMontageMetadata} from './brands/lelayer3d/Montage';
 import {PhotoSlide} from './brands/lelayer3d/PhotoSlide';
 import {ChatCard} from './brands/nexora/ChatCard';
@@ -29,6 +30,10 @@ import {Strike3D, calculateStrikeMetadata} from './brands/nexora/Strike3D';
 export const Root: React.FC = () => (
   <>
     <Folder name="Velpora">
+      <Composition id="Velpora-Slide" component={VelporaSlide} durationInFrames={1} fps={FPS} {...FORMATS.feed}
+        defaultProps={{kind: 'line' as const, index: 1, total: 1, title: 'Title'}} />
+      <Composition id="Velpora-Story" component={VelporaStory} durationInFrames={1} fps={FPS} {...FORMATS.story}
+        defaultProps={{title: 'Title'}} />
       <Composition
         id="Velpora-QuoteCard"
         component={QuoteCard}

@@ -1,0 +1,38 @@
+{
+  "velpora-dog-bed.jpg": {
+    "id": "gOj023vV8CQ",
+    "photographer": "Andrew Neel",
+    "photographer_url": "https://unsplash.com/@andrewtneel?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/brown-dog-laying-on-white-bed-gOj023vV8CQ?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "brown dog laying on white bed",
+    "downloaded": "2026-12-02"
+  },
+  "velpora-walk.jpg": {
+    "id": "fl-_xSZaI1I",
+    "photographer": "Ethan Walsweer",
+    "photographer_url": "https://unsplash.com/@ethanwalsweer?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/a-man-walking-a-dog-on-a-leash-fl-_xSZaI1I?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "a man walking a dog on a leash",
+    "downloaded": "2026-12-02"
+  },
+  "velpora-cat-bed.jpg": {
+    "id": "pdALzg0yN-8",
+    "photographer": "PhilCreates",
+    "photographer_url": "https://unsplash.com/@philcreates?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/cat-sleeping-on-bed-pdALzg0yN-8?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "cat sleeping on bed",
+    "downloaded": "2026-12-02"
+  },
+  "velpora-dog-towel.jpg": {
+    "id": "fbAkjlYUShk",
+    "photographer": "Taylor Reichel",
+    "photographer_url": "https://unsplash.com/@takesbytaylor?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/white-dog-peeking-from-under-a-dark-towel-looking-forward-fbAkjlYUShk?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "White dog peeking from under a dark towel, looking forward",
+    "downloaded": "2026-12-02"
+  }
+}

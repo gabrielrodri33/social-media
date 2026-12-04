@@ -23,11 +23,14 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | Post | ID |
 |---|---|
 | velpora/2026-12-01-brand-intro-quote | `1NHQulve8zXZQwkZbsD_U9FEyH3qJ79sa` |
+| velpora/2026-12-02-three-lines | `1IwLJ-l2ykW2ugchLmAD7i0gjOjgBLNdX` |
 | nexora/2026-11-30-cadeira-parada | `1tOO9qeh5VWey3Ew-eqxYMjvzAPALHqyn` |
 | nexora/2026-12-02-garantia-pacientes | `1qzOBJS3luTGgJUNe70PkrLe5tzOO0T_0` |
 | nexora/2026-12-03-impulsionar-vs-google | `1FslGO5GYZPeycU0gRUA6HNa32fKIv4gx` |
 | nexora/2026-12-04-como-funciona | `1x18qErPM36dIiclm2t6ALnzrec0klTrY` |
 | nexora/2026-12-05-contas-no-nome | `1W2FHPcNbVW9rlDqhfbgVkP6jDW85LPYa` |
+| nexora/2026-12-02-como-funciona | `1aB6fgfDpvQoPESv5eoVrig0dZ0_8V_qh` (capa e legenda; MP4 pelo Gabriel) |
+| nexora/2026-12-02-contas-no-nome | `1FuWvlVtXJRkq1t2pIZOv93K0eI4fk22-` |
 | nexora/2026-12-06-agenda-janeiro | `1eteYz7IU_n_hibds4aCbf5ZoMuu1VlLb` |
 | velpora/2026-12-03-three-lines-carousel | `1m1Lvp-zgjD0eheqpl5EqYSqPa1tC6SZi` |
 | nexora/2026-12-03-so-indicacao-reel | `10s6y9_z8A25rEG34CRJb4rCZJP7vNItV` (MP4 recomprimido, 720p, 2,3 MB) |
@@ -47,4 +50,8 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | nexora/2026-11-29-quanto-custa | `1osjeI3c4LLVt0QL8CMmaWs4Cg9Ifz6TK` |
 | nexora/2026-11-30-google-maps | `1mDBc0Qvt53me48HA9Hm0b7SyHBtoFuGA` |
 | nexora/2026-11-30-google-maps-reel | `1Hq_HuXjEibEWdirL9DSJ_pzA4Ec2F3Pq` (capa e legenda; MP4 pelo Gabriel) |
+| nexora/2026-12-01-impulsionar-vs-google | `17-EF2POyMhoP1v9HQ7j6NZ1PwP2e3mYe` |
+| nexora/2026-12-01-garantia-pacientes | `1fYIj4CjH3yHj13pdg2UvXiM4CZGGOEAq` (capa e legenda; MP4 pelo Gabriel) |
 | lelayer3d/2026-11-30-conjunto-natal-carrossel | `18t12FsNwEflV9_TNjM8pj6Dy_amECTru` |
+| lelayer3d/2026-12-01-amigo-secreto | `1J4OtDVhaJrS08gksvPyKSl943AD2zEHM` |
+| lelayer3d/2026-12-02-separado-ou-conjunto | `13e6MKyxZoT6qEUgGIju6UwK3VQYoxkhp` |

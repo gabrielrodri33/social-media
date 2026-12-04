@@ -124,5 +124,77 @@
     "license": "Unsplash License (https://unsplash.com/license)",
     "description": "a dental room with a chair and a monitor",
     "downloaded": "2026-11-30"
+  },
+  "contrato-assinatura.jpg": {
+    "id": "QI6NLgN5XnM",
+    "photographer": "Jakub Żerdzicki",
+    "photographer_url": "https://unsplash.com/@jakubzerdzicki?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/man-signing-a-document-with-a-pen-QI6NLgN5XnM?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "Man signing a document with a pen",
+    "downloaded": "2026-12-01"
+  },
+  "calendario-mesa.jpg": {
+    "id": "r1CDF8HXgJY",
+    "photographer": "Road Ahead",
+    "photographer_url": "https://unsplash.com/@roadahead_2223?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/a-close-up-of-a-calendar-on-a-table-r1CDF8HXgJY?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "a close up of a calendar on a table",
+    "downloaded": "2026-12-01"
+  },
+  "luva-instrumentos.jpg": {
+    "id": "98eodnv1abo",
+    "photographer": "Katarzyna Zygnerska",
+    "photographer_url": "https://unsplash.com/@katasha?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/gloved-hand-holding-dental-examination-tools-98eodnv1abo?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "Gloved hand holding dental examination tools",
+    "downloaded": "2026-12-01"
+  },
+  "laptop-mesa.jpg": {
+    "id": "J3AV8F-B42M",
+    "photographer": "Slidebean",
+    "photographer_url": "https://unsplash.com/@slidebean?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/person-using-macbook-pro-on-brown-wooden-table-J3AV8F-B42M?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "person using macbook pro on brown wooden table",
+    "downloaded": "2026-12-02"
+  },
+  "caderno-anotacoes.jpg": {
+    "id": "1rm4_SojyNM",
+    "photographer": "Jakub Żerdzicki",
+    "photographer_url": "https://unsplash.com/@jakubzerdzicki?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/hand-writing-notes-in-a-notebook-at-a-desk-1rm4_SojyNM?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "Hand writing notes in a notebook at a desk",
+    "downloaded": "2026-12-02"
+  },
+  "papel-relatorio.jpg": {
+    "id": "vovcrcsffwI",
+    "photographer": "Sinitta Leunen",
+    "photographer_url": "https://unsplash.com/@sinileunen?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/person-holding-white-printer-paper-vovcrcsffwI?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "person holding white printer paper",
+    "downloaded": "2026-12-02"
+  },
+  "anotacao-monitor.jpg": {
+    "id": "U4-I4oH4xlg",
+    "photographer": "Jakub Żerdzicki",
+    "photographer_url": "https://unsplash.com/@jakubzerdzicki?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-next-to-a-computer-monitor-U4-I4oH4xlg?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "a person writing on a piece of paper next to a computer monitor",
+    "downloaded": "2026-12-02"
+  },
+  "digitando-laptop.jpg": {
+    "id": "Ymb6h8gUk3o",
+    "photographer": "Kit (formerly ConvertKit)",
+    "photographer_url": "https://unsplash.com/@kit?utm_source=social_media_studio&utm_medium=referral",
+    "photo_url": "https://unsplash.com/photos/a-person-typing-on-a-laptop-on-a-desk-Ymb6h8gUk3o?utm_source=social_media_studio&utm_medium=referral",
+    "license": "Unsplash License (https://unsplash.com/license)",
+    "description": "a person typing on a laptop on a desk",
+    "downloaded": "2026-12-02"
   }
 }
