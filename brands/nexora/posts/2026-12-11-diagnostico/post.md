@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-11
-status: draft
+status: approved
 format: feed
 tipo: imagem
 hora: "12:00"
@@ -32,9 +32,11 @@ Quer o diagnóstico da sua clínica? Chame a gente no WhatsApp: link na bio.
 Estático, sem narração.
 
 ## Notas de aprovação
+- 2026-12-05: aprovado pelo Gabriel em lote; final no Drive sem RASCUNHO- (padrão PADRAO-ENTREGA.md).
 - 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
 
 ## Revisões
+- 2026-12-05 · Gabriel · APROVADO (lote semana 2, final no Drive sem RASCUNHO-) · 0
 2026-12-04 · revisor-copy · REPROVADO · 1
 2026-12-04 · sessão principal · correção aplicada: escopo limitado ao já publicado (Google, Instagram, concorrência); sem "você recebe…" nem "sem compromisso".
 2026-12-04 · revisor-visual · APROVADO · 0

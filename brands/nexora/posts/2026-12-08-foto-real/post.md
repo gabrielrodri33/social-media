@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-08
-status: draft
+status: approved
 format: carousel
 tipo: carrossel
 hora: "12:00"
@@ -36,9 +36,11 @@ Quer ajuda para montar o banco de fotos da sua clínica? Chame a gente no WhatsA
 Estático, sem narração.
 
 ## Notas de aprovação
+- 2026-12-05: aprovado pelo Gabriel em lote; final no Drive sem RASCUNHO- (padrão PADRAO-ENTREGA.md).
 - 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
 
 ## Revisões
+- 2026-12-05 · Gabriel · APROVADO (lote semana 2, final no Drive sem RASCUNHO-) · 0
 2026-12-04 · revisor-copy · APROVADO · 0
 2026-12-04 · revisor-visual · REPROVADO · 1
 2026-12-04 · sessão principal · correção aplicada no template (StatementCard/Slide): textos pequenos de 26/28 para 34 px; feed re-renderizado.

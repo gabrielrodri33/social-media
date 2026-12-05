@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-06
-status: draft
+status: approved
 format: reel
 tipo: reel
 hora: "18:00"
@@ -36,12 +36,14 @@ Sua clínica fala com quem já é paciente? Chame a gente no WhatsApp: link na b
 #marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica
 
 ## Roteiro / narração
-Sem narração (tempo de leitura). **Música: adicionar no app** (biblioteca liberada do Instagram), volume baixo.
+Narração ElevenLabs (plano grátis, sem licença comercial; aceito pelo Gabriel em 2026-12-05): `voice.txt` uma linha por cena, `voice.mp3` normalizado a -14 LUFS, cenas no tempo da fala. **Marcar "AI info" ao publicar.** Música: adicionar no app, volume bem baixo para não brigar com a voz.
 
 ## Notas de aprovação
+- 2026-12-05: aprovado pelo Gabriel em lote; final no Drive sem RASCUNHO- (padrão PADRAO-ENTREGA.md).
 - 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
 
 ## Revisões
+- 2026-12-05 · Gabriel · APROVADO (lote semana 2, final no Drive sem RASCUNHO-) · 0
 2026-12-04 · revisor-copy · APROVADO · 0
 2026-12-04 · revisor-visual · APROVADO · 0
 

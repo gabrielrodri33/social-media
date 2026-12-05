@@ -188,3 +188,11 @@
   - Revisor-visual: textos de 26 e 28 px nos templates StatementCard e Slide subiram para 34 px. Vale para todos os posts futuros com esses templates.
   - Nexora-Reel ganhou o campo opcional `size` por cena: força o tamanho do título quando uma palavra longa invade a faixa dos botões.
   - **Lote inteiro no Drive com o prefixo RASCUNHO-, status draft, aguardando aprovação do Gabriel.** As 14 pastas estão em DRIVE.md e no calendar.md.
+
+## 2026-12-05: Semana 2 aprovada e entregue final
+- Gabriel aprovou o lote inteiro ("gostei de todos") e pediu voz em todos os reels sem voz.
+- Cota ElevenLabs grátis: ~942 caracteres restantes (zera em 2026-12-24); os 6 reels pediam ~2.100. Gabriel escolheu usar o saldo grátis agora:
+  **voz só em Dom 06 (paciente-sumiu) e Seg 07 (dentistês)**, re-renderizados no tempo da fala, -14 LUFS.
+- Ter 08 a Sex 11: reels seguem sem voz; `voice.txt` pronto em cada pasta. Para narrar: plano pago (Starter, licença comercial) ou esperar 24/12, rodar `node scripts/tts.mjs nexora brands/nexora/posts/<dia>`, renderizar, `scripts/pacote-drive.py <post> --final` e trocar 01.mp4/capa.jpg no Drive.
+- Nenhuma voz do lote tem licença comercial (plano grátis), jornada incluída. Risco aceito pelo Gabriel. Marcar "AI info" nos reels com voz.
+- 14 pastas no Drive com versão **final** (sem RASCUNHO-), rascunhos na lixeira. Status `approved` nos post.md e no calendar.md. O Mestre agenda sozinho.

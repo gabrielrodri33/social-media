@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-08
-status: draft
+status: approved
 format: reel
 tipo: reel
 hora: "18:00"
@@ -36,12 +36,14 @@ O botão da sua página já faz isso? Chame a gente no WhatsApp: link na bio.
 #marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica
 
 ## Roteiro / narração
-Sem narração (tempo de leitura). **Música: adicionar no app** (biblioteca liberada do Instagram), volume baixo.
+Sem narração (tempo de leitura) na versão entregue. `voice.txt` pronto: falta saldo/licença ElevenLabs (cota grátis zerada até 24/12). **Música: adicionar no app** (biblioteca liberada do Instagram), volume baixo.
 
 ## Notas de aprovação
+- 2026-12-05: aprovado pelo Gabriel em lote; final no Drive sem RASCUNHO- (padrão PADRAO-ENTREGA.md).
 - 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
 
 ## Revisões
+- 2026-12-05 · Gabriel · APROVADO (lote semana 2, final no Drive sem RASCUNHO-) · 0
 2026-12-04 · revisor-copy · APROVADO · 0
 2026-12-04 · revisor-visual · APROVADO · 0
 

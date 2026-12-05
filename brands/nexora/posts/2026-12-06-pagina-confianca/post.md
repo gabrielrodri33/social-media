@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-06
-status: draft
+status: approved
 format: carousel
 tipo: carrossel
 hora: "12:00"
@@ -37,9 +37,11 @@ Salve para revisar a sua página. Quer uma segunda opinião? Chame a gente no Wh
 Estático, sem narração.
 
 ## Notas de aprovação
+- 2026-12-05: aprovado pelo Gabriel em lote; final no Drive sem RASCUNHO- (padrão PADRAO-ENTREGA.md).
 - 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
 
 ## Revisões
+- 2026-12-05 · Gabriel · APROVADO (lote semana 2, final no Drive sem RASCUNHO-) · 0
 2026-12-04 · revisor-copy · REPROVADO · 1
 2026-12-04 · sessão principal · correção aplicada: ponto 03 sem nomes de pacientes ("Link para ler, sem copiar nomes").
 2026-12-04 · revisor-visual · APROVADO · 0

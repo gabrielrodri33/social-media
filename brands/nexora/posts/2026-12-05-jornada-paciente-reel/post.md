@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-05
-status: draft
+status: approved
 format: reel
 tipo: reel
 hora: "18:00"
@@ -36,9 +36,11 @@ Narração em `voice.txt` (ElevenLabs, voz Nexora, 6 falas, ~35 s). Trilha e SFX
 Voz gerada por IA: marcar o rótulo **"AI info"** ao publicar.
 
 ## Notas de aprovação
+- 2026-12-05: aprovado pelo Gabriel em lote; final no Drive sem RASCUNHO- (padrão PADRAO-ENTREGA.md).
 - 2026-12-04: produzido no lote da semana 2 (plano v4 aprovado pelo Gabriel no chat).
 
 ## Revisões
+- 2026-12-05 · Gabriel · APROVADO (lote semana 2, final no Drive sem RASCUNHO-) · 0
 2026-12-04 · revisor-copy · REPROVADO · 3
 2026-12-04 · sessão principal · correções aplicadas: fala 2 "ele pode mostrar…", tela "PODE APARECER NO TOPO", voz regerada, post.md criado. Licença da voz (ElevenLabs free) fica para decisão do Gabriel.
 
