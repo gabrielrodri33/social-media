@@ -54,7 +54,9 @@ sem pasta em `posts/` — não foram criadas fichas novas para eles.
 | 2026-12-02 | image | "Three lines. One promise." — CARE / COMFORT / EVERYDAY | [instagram](https://www.instagram.com/p/DgdomOEhYDf/) | [three-lines](posts/2026-12-02-three-lines/post.md) |
 | 2026-12-04 | carousel | "Three lines, one promise." — CARE, COMFORT, EVERYDAY | [instagram](https://www.instagram.com/p/Dgh0x4hFoE0/) | [three-lines-carousel](posts/2026-12-03-three-lines-carousel/post.md) — planejado para 03/12, publicado em 04/12 |
 
-## Plan Dec 7, 2026 to Jan 15, 2027 (status: idea, awaiting Gabriel approval)
+## Plan Dec 7, 2026 to Jan 15, 2027 (status: PAUSED on 2026-12-06, awaiting product definition)
+
+> **Pausado por decisão do Gabriel em 2026-12-06:** ignorar a VELPORA por hora até ele definir com o sócio os produtos que serão vendidos. Não produzir este plano até nova orientação; revisar temas, produtos e CTAs depois dessa definição.
 
 Plan created on 2026-12-06 so December and the first half of January are ready before the year-end rush and travel. Cadence: **1 feed post/day + 1 story/day**, public copy in **en-US**, publication time in **US Eastern (ET)**. The Dec 5 winter paw carousel and Dec 6 philosophy reel from the first-week plan were not published; winter paw care returns on Dec 7 as a reel and philosophy returns on Dec 17 as a card.
 
