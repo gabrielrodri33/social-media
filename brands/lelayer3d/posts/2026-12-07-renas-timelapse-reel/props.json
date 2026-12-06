@@ -1,0 +1,12 @@
+{
+  "clips": [
+    {"src": "assets/lelayer3d/2026-12-05-renas-timelapse/videos/timelapse.mp4", "from": 0, "dur": 5, "rate": 3.6, "title": "5 renas na mesma impressão"},
+    {"src": "assets/lelayer3d/2026-12-05-renas-timelapse/videos/timelapse.mp4", "from": 18, "dur": 5, "rate": 3.6, "label": "Camada por camada"},
+    {"src": "assets/lelayer3d/2026-12-05-renas-timelapse/videos/timelapse.mp4", "from": 36, "dur": 5, "rate": 3.6},
+    {"src": "assets/lelayer3d/2026-12-05-renas-timelapse/videos/timelapse.mp4", "from": 54, "dur": 5, "rate": 3.6, "label": "5 renas de uma vez"}
+  ],
+  "endTitle": "Renas impressas em 3D",
+  "endLines": ["Sozinhas ou no conjunto de Natal", "Encomende pela DM"],
+  "cta": "Encomende pela DM",
+  "handle": "@le.layer3d"
+}
