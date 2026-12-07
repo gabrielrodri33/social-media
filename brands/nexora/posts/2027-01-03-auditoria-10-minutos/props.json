@@ -1,0 +1,77 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "AUDITORIA RÁPIDA",
+      "title": "Agenda de janeiro vazia? Faça esta auditoria de 10 minutos.",
+      "highlight": "auditoria de 10 minutos."
+    },
+    {
+      "kind": "point",
+      "title": "Google.",
+      "highlight": "Google.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Busque o tratamento + o seu bairro"
+        },
+        {
+          "text": "A clínica aparece? Horário e telefone certos?"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Bio e link.",
+      "highlight": "Bio e link.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "A bio diz o que a clínica faz e onde fica"
+        },
+        {
+          "text": "O link abre direto o WhatsApp"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "WhatsApp.",
+      "highlight": "WhatsApp.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Mande uma mensagem como paciente"
+        },
+        {
+          "text": "Quanto tempo levou a resposta?"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "Follow-up.",
+      "highlight": "Follow-up.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Quem pediu informação na semana passada"
+        },
+        {
+          "text": "Recebeu alguma mensagem depois?"
+        }
+      ],
+      "number": "04"
+    },
+    {
+      "kind": "cta",
+      "title": "Encontrou algum vazamento?",
+      "highlight": "vazamento?",
+      "body": "A gente olha com você no diagnóstico gratuito.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

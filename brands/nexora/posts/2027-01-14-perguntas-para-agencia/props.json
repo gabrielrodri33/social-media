@@ -1,0 +1,77 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "ANTES DE CONTRATAR",
+      "title": "5 perguntas para fazer à sua agência.",
+      "highlight": "5 perguntas"
+    },
+    {
+      "kind": "point",
+      "title": "A conta de anúncios está no nome da clínica?",
+      "highlight": "no nome da clínica?",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Se não estiver, o histórico não é seu"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "O relatório mostra conversas e avaliações?",
+      "highlight": "conversas e avaliações?",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Curtida não paga a cadeira"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Quanto é anúncio e quanto é honorário?",
+      "highlight": "anúncio",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "A verba de mídia separada do serviço"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "Para qual página o anúncio leva?",
+      "highlight": "página",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Uma página que fala do tratamento anunciado"
+        }
+      ],
+      "number": "04"
+    },
+    {
+      "kind": "point",
+      "title": "Quem responde às conversas?",
+      "highlight": "responde",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "E quem faz o follow-up depois"
+        }
+      ],
+      "number": "05"
+    },
+    {
+      "kind": "cta",
+      "title": "Sua agência responde às 5 sem enrolar?",
+      "highlight": "sem enrolar?",
+      "body": "Se quiser comparar, a gente conversa.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

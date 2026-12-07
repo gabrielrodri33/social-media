@@ -1,0 +1,22 @@
+{
+  "eyebrow": "RELATÓRIO",
+  "title": "O que a gente mede para decidir o próximo passo.",
+  "highlight": "o próximo passo.",
+  "lead": "Sem promessa milagrosa. Com número que ajuda a decidir.",
+  "leadHighlight": "ajuda a decidir.",
+  "rows": [
+    {
+      "bad": "Curtidas e alcance",
+      "good": "Cliques no anúncio e na página"
+    },
+    {
+      "bad": "Seguidores novos",
+      "good": "Conversas no WhatsApp"
+    },
+    {
+      "bad": "Print bonito do painel",
+      "good": "Avaliações agendadas e comparecimento"
+    }
+  ],
+  "footer": "Fale com a Nexora · link na bio"
+}

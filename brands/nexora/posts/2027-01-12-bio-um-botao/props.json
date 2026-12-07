@@ -1,0 +1,22 @@
+{
+  "eyebrow": "LINK DA BIO",
+  "title": "Teste de 10 segundos no seu link da bio.",
+  "highlight": "10 segundos",
+  "lead": "Abra como se fosse paciente.",
+  "leadHighlight": "como se fosse paciente.",
+  "rows": [
+    {
+      "bad": "8 botões para escolher",
+      "good": "Um botão: agendar"
+    },
+    {
+      "bad": "Link quebrado ou lento",
+      "good": "Abre o WhatsApp na hora"
+    },
+    {
+      "bad": "Conversa em branco",
+      "good": "Mensagem pronta: \"Quero agendar\""
+    }
+  ],
+  "footer": "Siga @mkt.nexora"
+}

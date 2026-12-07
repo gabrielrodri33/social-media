@@ -1,0 +1,61 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "RECESSO",
+      "title": "Recesso sem perder paciente por falta de aviso.",
+      "highlight": "por falta de aviso."
+    },
+    {
+      "kind": "point",
+      "title": "Google.",
+      "highlight": "Google.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Horário especial dos dias de recesso"
+        },
+        {
+          "text": "Data de volta conferida"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Instagram.",
+      "highlight": "Instagram.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Datas do recesso na bio ou em destaque"
+        },
+        {
+          "text": "Story avisando antes de fechar"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "WhatsApp.",
+      "highlight": "WhatsApp.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Oi! Estamos em recesso e voltamos no dia [data]. Em caso de urgência: [orientação da clínica].”",
+          "sub": "Mensagem automática com a data real de volta."
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "cta",
+      "title": "Sua clínica já avisou o recesso?",
+      "highlight": "já avisou",
+      "body": "Salve e confira os três hoje.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

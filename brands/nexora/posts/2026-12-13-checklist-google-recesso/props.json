@@ -1,0 +1,71 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "GOOGLE · FIM DE ANO",
+      "title": "Checklist do seu perfil no Google antes do recesso.",
+      "highlight": "antes do recesso."
+    },
+    {
+      "kind": "point",
+      "title": "Horários especiais.",
+      "highlight": "especiais.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Cadastre os dias de recesso"
+        },
+        {
+          "text": "Inclua as vésperas de Natal e Ano-Novo"
+        },
+        {
+          "text": "Confira de novo depois de salvar"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Contato que funciona.",
+      "highlight": "funciona.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Telefone que alguém atende"
+        },
+        {
+          "text": "Link do WhatsApp testado"
+        },
+        {
+          "text": "Endereço e bairro corretos"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Perfil atualizado.",
+      "highlight": "atualizado.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Fotos recentes da fachada e da recepção"
+        },
+        {
+          "text": "Serviços com nomes simples"
+        },
+        {
+          "text": "Avaliações recentes respondidas"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "cta",
+      "title": "Seu horário de fim de ano já está no Google?",
+      "highlight": "no Google?",
+      "body": "Salve este checklist e confira hoje.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

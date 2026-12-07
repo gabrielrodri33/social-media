@@ -1,0 +1,63 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "GOOGLE MAPS",
+      "title": "Por que o concorrente aparece antes no Google Maps?",
+      "highlight": "aparece antes"
+    },
+    {
+      "kind": "point",
+      "title": "Relevância.",
+      "highlight": "Relevância.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "O perfil diz o que a clínica faz"
+        },
+        {
+          "text": "Categoria e serviços certos"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Distância.",
+      "highlight": "Distância.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Perto de quem está buscando"
+        },
+        {
+          "text": "Endereço correto no perfil"
+        }
+      ],
+      "note": "Essa você não muda.",
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Destaque.",
+      "highlight": "Destaque.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Avaliações (e responder a elas)"
+        },
+        {
+          "text": "O quanto a clínica é conhecida na internet"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "cta",
+      "title": "Já buscou a sua clínica no Google hoje?",
+      "highlight": "no Google hoje?",
+      "body": "Salve e faça o teste.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

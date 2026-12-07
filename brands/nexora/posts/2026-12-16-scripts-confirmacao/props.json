@@ -1,0 +1,59 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "CONFIRMAÇÃO",
+      "title": "3 mensagens de confirmação para a recepção copiar.",
+      "highlight": "copiar."
+    },
+    {
+      "kind": "point",
+      "title": "Um dia antes.",
+      "highlight": "Um dia antes.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Oi, Ana! Lembrando da sua consulta amanhã às 14h. Podemos confirmar?”",
+          "sub": "Nome, dia, hora e uma pergunta de sim ou não."
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Na manhã da consulta.",
+      "highlight": "manhã",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Bom dia, Ana! Te esperamos hoje às 14h. Se tiver algum imprevisto, me avisa por aqui?”",
+          "sub": "Facilite remarcar em vez de faltar."
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Quando não responde.",
+      "highlight": "não responde.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Ana, não recebi sua confirmação. Prefere manter às 14h ou remarcar?”",
+          "sub": "Duas opções. Se não responder, ligue."
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "cta",
+      "title": "Falta é sala, equipe e equipamento parados.",
+      "highlight": "parados.",
+      "body": "Salve e mande para a sua recepção.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

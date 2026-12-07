@@ -1,0 +1,78 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "COMO TRABALHAMOS",
+      "title": "Primeiros 30 dias com a Nexora.",
+      "highlight": "30 dias"
+    },
+    {
+      "kind": "point",
+      "title": "Diagnóstico.",
+      "highlight": "Diagnóstico.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Onde a clínica aparece"
+        },
+        {
+          "text": "Em que ponto o paciente desiste"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Estrutura.",
+      "highlight": "Estrutura.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Contas no nome da clínica"
+        },
+        {
+          "text": "Página com botão de WhatsApp"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Campanha.",
+      "highlight": "Campanha.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Anúncio para um tratamento"
+        },
+        {
+          "text": "Ajustes nas primeiras semanas"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "Atendimento e relatório.",
+      "highlight": "relatório.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Mensagens prontas combinadas com a recepção"
+        },
+        {
+          "text": "Números para decidir o mês seguinte"
+        }
+      ],
+      "note": "Sem promessa milagrosa.",
+      "number": "04"
+    },
+    {
+      "kind": "cta",
+      "title": "Fevereiro já está planejado?",
+      "highlight": "planejado?",
+      "body": "Comece pelo diagnóstico gratuito.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

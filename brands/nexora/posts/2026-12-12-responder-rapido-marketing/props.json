@@ -1,0 +1,71 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "ATENDIMENTO",
+      "title": "Responder rápido também é marketing.",
+      "highlight": "também é marketing."
+    },
+    {
+      "kind": "point",
+      "title": "Responda ao primeiro contato logo.",
+      "highlight": "logo.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Quem chamou ainda está com o celular na mão"
+        },
+        {
+          "text": "Tenha uma resposta inicial pronta"
+        },
+        {
+          "text": "Fora do horário: automática com o horário de volta"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Chame pelo nome e pergunte o que ele procura.",
+      "highlight": "pelo nome",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Cumprimente pelo nome"
+        },
+        {
+          "text": "Uma pergunta por vez"
+        },
+        {
+          "text": "Nada de lista enorme de opções"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Termine com um próximo passo.",
+      "highlight": "próximo passo.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Ofereça dois horários para avaliação"
+        },
+        {
+          "text": "Envie o endereço com o mapa"
+        },
+        {
+          "text": "Anote de onde o paciente veio"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "cta",
+      "title": "Quanto tempo sua recepção leva para responder?",
+      "highlight": "responder?",
+      "body": "A gente olha o caminho do paciente até o WhatsApp no diagnóstico gratuito.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

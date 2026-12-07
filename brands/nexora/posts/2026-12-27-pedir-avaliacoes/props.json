@@ -1,0 +1,67 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "AVALIAÇÕES NO GOOGLE",
+      "title": "Como pedir avaliação sem constranger o paciente.",
+      "highlight": "sem constranger"
+    },
+    {
+      "kind": "point",
+      "title": "Na hora certa.",
+      "highlight": "hora certa.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Logo depois do atendimento"
+        },
+        {
+          "text": "Para todos os pacientes, sem escolher"
+        },
+        {
+          "text": "De forma leve, sem insistir"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Com o link direto.",
+      "highlight": "link direto.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Obrigado por vir hoje! Se puder contar como foi a sua experiência, ajuda outras pessoas a conhecer a clínica: [link]”",
+          "sub": "Link que abre direto na avaliação."
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "O que não fazer.",
+      "highlight": "não fazer.",
+      "itemStyle": "x",
+      "items": [
+        {
+          "text": "Oferecer desconto ou brinde em troca"
+        },
+        {
+          "text": "Pedir só a quem vai dar 5 estrelas"
+        },
+        {
+          "text": "Escrever a avaliação pelo paciente"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "cta",
+      "title": "Você pede avaliação depois do atendimento?",
+      "highlight": "depois do atendimento?",
+      "body": "Salve e mande para a sua recepção.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

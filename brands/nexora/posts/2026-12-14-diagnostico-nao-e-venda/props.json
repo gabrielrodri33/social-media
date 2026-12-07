@@ -1,0 +1,71 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "DIAGNÓSTICO GRATUITO",
+      "title": "Diagnóstico não é reunião de venda.",
+      "highlight": "não é reunião de venda."
+    },
+    {
+      "kind": "point",
+      "title": "O que a gente olha.",
+      "highlight": "olha.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Como sua clínica aparece no Google"
+        },
+        {
+          "text": "O seu Instagram"
+        },
+        {
+          "text": "O caminho do paciente até o WhatsApp"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Como é a conversa.",
+      "highlight": "conversa.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Em linguagem simples, sem jargão"
+        },
+        {
+          "text": "Mostramos o que encontramos"
+        },
+        {
+          "text": "Você pergunta o que quiser"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Você decide depois.",
+      "highlight": "decide depois.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Com o que viu na conversa"
+        },
+        {
+          "text": "No seu tempo"
+        },
+        {
+          "text": "Sem pressão para fechar na hora"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "cta",
+      "title": "Quer ver onde o seu paciente trava?",
+      "highlight": "trava?",
+      "body": "Peça o diagnóstico gratuito.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

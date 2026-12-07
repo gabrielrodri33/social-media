@@ -1,0 +1,64 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "FOLLOW-UP",
+      "title": "Respondeu e sumiu? Calendário de follow-up.",
+      "highlight": "Calendário de follow-up."
+    },
+    {
+      "kind": "point",
+      "title": "4 toques, 4 mensagens diferentes.",
+      "highlight": "4 mensagens diferentes.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "Mesmo dia",
+          "sub": "Tirar a dúvida que ficou."
+        },
+        {
+          "icon": "phone",
+          "text": "Dia seguinte",
+          "sub": "Oferecer dois horários."
+        },
+        {
+          "icon": "chat",
+          "text": "3 dias depois",
+          "sub": "Responder uma dúvida comum."
+        },
+        {
+          "icon": "chat",
+          "text": "7 dias depois",
+          "sub": "Encerrar com a porta aberta."
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "O que evitar.",
+      "highlight": "evitar.",
+      "itemStyle": "x",
+      "items": [
+        {
+          "text": "A mesma mensagem 4 vezes"
+        },
+        {
+          "text": "Cobrar resposta"
+        },
+        {
+          "text": "Desistir depois do primeiro silêncio"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "cta",
+      "title": "Quantos follow-ups a sua equipe faz?",
+      "highlight": "follow-ups",
+      "body": "Salve e combine com a recepção.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

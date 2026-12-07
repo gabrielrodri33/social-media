@@ -1,0 +1,22 @@
+{
+  "eyebrow": "LANDING PAGE",
+  "title": "Página confusa ou página clara?",
+  "highlight": "página clara?",
+  "lead": "O paciente pode decidir em poucos segundos se continua.",
+  "leadHighlight": "poucos segundos",
+  "rows": [
+    {
+      "bad": "8 botões e 5 menus",
+      "good": "Um botão: agendar no WhatsApp"
+    },
+    {
+      "bad": "Texto técnico",
+      "good": "A língua de quem buscou"
+    },
+    {
+      "bad": "WhatsApp escondido no rodapé",
+      "good": "WhatsApp à vista desde o topo"
+    }
+  ],
+  "footer": "Fale com a Nexora · link na bio"
+}

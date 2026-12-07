@@ -1,0 +1,62 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "FUNIL SEM JARGÃO",
+      "title": "Em que ponto a sua clínica perde paciente?",
+      "highlight": "perde paciente?"
+    },
+    {
+      "kind": "point",
+      "title": "O caminho do paciente.",
+      "highlight": "caminho",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Busca: procura no Google"
+        },
+        {
+          "text": "Clique: abre o perfil ou a página"
+        },
+        {
+          "text": "Conversa: chama no WhatsApp"
+        },
+        {
+          "text": "Avaliação: agenda um horário"
+        },
+        {
+          "text": "Comparecimento: vem à clínica"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Onde costuma travar.",
+      "highlight": "travar.",
+      "itemStyle": "x",
+      "items": [
+        {
+          "text": "Não aparece na busca"
+        },
+        {
+          "text": "Página sem botão de WhatsApp"
+        },
+        {
+          "text": "Demora para responder"
+        },
+        {
+          "text": "Consulta sem confirmação"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "cta",
+      "title": "Em que etapa você perde mais gente?",
+      "highlight": "mais gente?",
+      "body": "O diagnóstico gratuito ajuda a enxergar.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

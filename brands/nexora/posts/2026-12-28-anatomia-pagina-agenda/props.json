@@ -1,0 +1,80 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "LANDING PAGE",
+      "title": "Anatomia de uma página que facilita o agendamento.",
+      "highlight": "facilita o agendamento."
+    },
+    {
+      "kind": "point",
+      "title": "No topo: o que e onde.",
+      "highlight": "o que e onde.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "O tratamento e o bairro"
+        },
+        {
+          "text": "Uma frase, sem jargão"
+        }
+      ],
+      "note": "Sem promessa de resultado.",
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Confiança.",
+      "highlight": "Confiança.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Fotos reais da clínica"
+        },
+        {
+          "text": "Link para as avaliações do Google"
+        },
+        {
+          "text": "Quem atende, com autorização de imagem"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Endereço e horário.",
+      "highlight": "Endereço",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Mapa que abre no celular"
+        },
+        {
+          "text": "Dias e horários de atendimento"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "Um botão de WhatsApp.",
+      "highlight": "Um botão",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "Agendar avaliação",
+          "sub": "Abre a conversa com a mensagem pronta."
+        }
+      ],
+      "number": "04"
+    },
+    {
+      "kind": "cta",
+      "title": "A sua página leva o paciente até o WhatsApp?",
+      "highlight": "até o WhatsApp?",
+      "body": "A gente olha com você no diagnóstico gratuito.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

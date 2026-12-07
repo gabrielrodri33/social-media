@@ -1,0 +1,78 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "PERFIL NO GOOGLE",
+      "title": "As fotos que muitos pacientes olham antes de chamar.",
+      "highlight": "antes de chamar."
+    },
+    {
+      "kind": "point",
+      "title": "Fachada.",
+      "highlight": "Fachada.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Para ele reconhecer a porta"
+        },
+        {
+          "text": "De dia, com o número visível"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Recepção.",
+      "highlight": "Recepção.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Onde ele vai esperar"
+        },
+        {
+          "text": "Arrumada e bem iluminada"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Consultório.",
+      "highlight": "Consultório.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Equipamento limpo e organizado"
+        },
+        {
+          "text": "Luz natural, se der"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "Equipe.",
+      "highlight": "Equipe.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Quem atende e quem recebe"
+        },
+        {
+          "text": "Com autorização de imagem"
+        }
+      ],
+      "note": "Sem foto de paciente.",
+      "number": "04"
+    },
+    {
+      "kind": "cta",
+      "title": "Faltam fotos no seu perfil?",
+      "highlight": "fotos",
+      "body": "Salve e tire as que faltam esta semana.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

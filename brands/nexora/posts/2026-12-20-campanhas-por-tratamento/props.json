@@ -1,0 +1,85 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "GOOGLE ADS",
+      "title": "Não anuncie a clínica inteira. Um tratamento por campanha.",
+      "highlight": "Um tratamento por campanha."
+    },
+    {
+      "kind": "point",
+      "title": "Implante.",
+      "highlight": "Implante.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Busca: implante dentário + bairro"
+        },
+        {
+          "text": "Página: como é a avaliação"
+        },
+        {
+          "text": "Mensagem: \"Quero avaliar implante\""
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Lente de contato dental.",
+      "highlight": "Lente",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Busca: lente de contato dental + bairro"
+        },
+        {
+          "text": "Página: o que é e como funciona"
+        },
+        {
+          "text": "Mensagem: \"Quero saber sobre lentes\""
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Ortodontia.",
+      "highlight": "Ortodontia.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Busca: aparelho ortodôntico + bairro"
+        },
+        {
+          "text": "Página: tipos de aparelho da clínica"
+        },
+        {
+          "text": "Mensagem: \"Quero avaliar aparelho\""
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "Por que separar?",
+      "highlight": "separar?",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "target",
+          "text": "Uma decisão por vez",
+          "sub": "Quem buscou implante geralmente não quer ler sobre clareamento."
+        }
+      ],
+      "eyebrow": "O MOTIVO"
+    },
+    {
+      "kind": "cta",
+      "title": "Sua campanha fala de tudo ou de um tratamento?",
+      "highlight": "um tratamento?",
+      "body": "Quer revisar a sua? Fale com a gente.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

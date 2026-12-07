@@ -1,0 +1,80 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "INSTAGRAM",
+      "title": "O que postar em janeiro no Instagram da clínica.",
+      "highlight": "em janeiro"
+    },
+    {
+      "kind": "point",
+      "title": "Dúvidas reais.",
+      "highlight": "Dúvidas reais.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "A pergunta que a recepção mais ouve"
+        },
+        {
+          "text": "Respondida pelo dentista, em poucos segundos"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Bastidor e equipe.",
+      "highlight": "equipe.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Preparo da sala e esterilização"
+        },
+        {
+          "text": "Quem atende e quem recebe, com autorização de imagem"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Caminho para a avaliação.",
+      "highlight": "avaliação.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Como agendar"
+        },
+        {
+          "text": "Como é a primeira consulta"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "O que fica de fora.",
+      "highlight": "fica de fora.",
+      "itemStyle": "x",
+      "items": [
+        {
+          "text": "Fotos de tratamento de paciente"
+        },
+        {
+          "text": "Promessa de resultado"
+        },
+        {
+          "text": "Preço em destaque"
+        }
+      ],
+      "number": "04"
+    },
+    {
+      "kind": "cta",
+      "title": "Seu Instagram mostra a equipe ou só procedimentos?",
+      "highlight": "a equipe",
+      "body": "A gente ajuda a montar o calendário.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

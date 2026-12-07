@@ -1,0 +1,77 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "RELATÓRIO",
+      "title": "4 perguntas para fazer quando chegar o relatório.",
+      "highlight": "4 perguntas"
+    },
+    {
+      "kind": "point",
+      "title": "Quantas conversas o anúncio trouxe?",
+      "highlight": "conversas",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Conversa, não só clique"
+        },
+        {
+          "text": "Separado por campanha"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Quantas viraram avaliação agendada?",
+      "highlight": "avaliação agendada?",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "É aqui que o atendimento aparece"
+        },
+        {
+          "text": "Compare com o mês anterior"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Quantos pacientes compareceram?",
+      "highlight": "compareceram?",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "A recepção registra"
+        },
+        {
+          "text": "Falta também é dado"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "Onde travou?",
+      "highlight": "Onde travou?",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Muito clique e pouca conversa: página"
+        },
+        {
+          "text": "Muita conversa e pouca avaliação: atendimento"
+        }
+      ],
+      "number": "04"
+    },
+    {
+      "kind": "cta",
+      "title": "Seu relatório responde a essas 4 perguntas?",
+      "highlight": "4 perguntas?",
+      "body": "Se não responde, a gente conversa.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

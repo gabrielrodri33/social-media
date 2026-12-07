@@ -1,0 +1,71 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "ATENDIMENTO",
+      "title": "“Quanto custa?” 3 respostas que não encerram a conversa.",
+      "highlight": "não encerram a conversa."
+    },
+    {
+      "kind": "point",
+      "title": "Acolha e explique.",
+      "highlight": "Acolha",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Que bom que você chamou! O valor depende da avaliação, porque cada caso é diferente.”"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Mostre o caminho.",
+      "highlight": "o caminho.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Na avaliação, o dentista examina, explica as opções e passa o orçamento certinho.”"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Ofereça o próximo passo.",
+      "highlight": "próximo passo.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Tenho quinta às 14h ou sexta às 10h. Qual fica melhor para você?”"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "O que evitar.",
+      "highlight": "evitar.",
+      "itemStyle": "x",
+      "items": [
+        {
+          "text": "Mandar só o número"
+        },
+        {
+          "text": "Deixar no visualizado"
+        }
+      ],
+      "number": "04"
+    },
+    {
+      "kind": "cta",
+      "title": "Sua recepção responde o preço assim?",
+      "highlight": "assim?",
+      "body": "Salve e mande para quem atende o WhatsApp.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

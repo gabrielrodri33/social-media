@@ -1,0 +1,82 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "FOLLOW-UP",
+      "title": "Pediu informação e sumiu? 5 mensagens para retomar a conversa.",
+      "highlight": "retomar a conversa."
+    },
+    {
+      "kind": "point",
+      "title": "No mesmo dia.",
+      "highlight": "mesmo dia.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Oi, Carla! Ficou alguma dúvida sobre a avaliação? Posso te ajudar a escolher um horário.”"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "No dia seguinte.",
+      "highlight": "dia seguinte.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Carla, separei dois horários para a avaliação: quinta às 10h ou sexta às 16h. Algum funciona?”"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Com uma dúvida comum.",
+      "highlight": "dúvida comum.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Muita gente pergunta como é a avaliação: é uma consulta para o dentista entender o seu caso. Quer saber mais?”"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "Alguns dias depois.",
+      "highlight": "Alguns dias depois.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Oi, Carla! Ainda faz sentido marcar a avaliação? Se preferir outro dia, me fala.”"
+        }
+      ],
+      "number": "04"
+    },
+    {
+      "kind": "point",
+      "title": "Para encerrar com a porta aberta.",
+      "highlight": "porta aberta.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Carla, vou parar de te chamar por aqui. Quando quiser marcar, é só mandar mensagem!”"
+        }
+      ],
+      "number": "05"
+    },
+    {
+      "kind": "cta",
+      "title": "Qual dessas a sua recepção já usa?",
+      "highlight": "já usa?",
+      "body": "Salve e compartilhe com quem atende o WhatsApp.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

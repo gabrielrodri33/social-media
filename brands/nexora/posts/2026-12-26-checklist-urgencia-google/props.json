@@ -1,0 +1,77 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "GOOGLE · FERIADO",
+      "title": "No feriado, muita gente com dor procura no Google.",
+      "highlight": "procura no Google."
+    },
+    {
+      "kind": "point",
+      "title": "Perfil completo.",
+      "highlight": "completo.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Categoria e serviços certos"
+        },
+        {
+          "text": "Se atende urgência, deixe claro"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Horário certo.",
+      "highlight": "certo.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Dias de feriado cadastrados"
+        },
+        {
+          "text": "Sem \"aberto\" quando está fechado"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Telefone que funciona.",
+      "highlight": "funciona.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Um toque e já liga"
+        },
+        {
+          "text": "Alguém atende ou a mensagem orienta"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "Avaliações recentes.",
+      "highlight": "recentes.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Respondidas com educação"
+        },
+        {
+          "text": "Sem dados de saúde do paciente na resposta"
+        }
+      ],
+      "number": "04"
+    },
+    {
+      "kind": "cta",
+      "title": "Seu perfil está pronto para buscas de urgência?",
+      "highlight": "urgência?",
+      "body": "Salve e confira antes do Ano-Novo.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "PLANEJAMENTO",
+      "title": "Janeiro não começa em janeiro.",
+      "highlight": "em janeiro."
+    },
+    {
+      "kind": "point",
+      "title": "Diagnóstico.",
+      "highlight": "Diagnóstico.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Como a clínica aparece hoje"
+        },
+        {
+          "text": "Em que ponto o paciente desiste"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Página e atendimento.",
+      "highlight": "atendimento.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Página com botão de WhatsApp"
+        },
+        {
+          "text": "Mensagens prontas para a recepção"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Campanha e relatório.",
+      "highlight": "relatório.",
+      "itemStyle": "check",
+      "items": [
+        {
+          "text": "Anúncio para um tratamento"
+        },
+        {
+          "text": "Relatório para decidir o próximo passo"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "cta",
+      "title": "Quer começar 2027 com a estrutura em andamento?",
+      "highlight": "em andamento?",
+      "body": "Comece pelo diagnóstico gratuito.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

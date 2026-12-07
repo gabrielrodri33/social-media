@@ -1,0 +1,69 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "RECEPÇÃO",
+      "title": "Mensagens prontas para a recepção não improvisar.",
+      "highlight": "não improvisar."
+    },
+    {
+      "kind": "point",
+      "title": "Preço.",
+      "highlight": "Preço.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“O valor depende da avaliação, porque cada caso é diferente. Posso ver um horário para você?”"
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Horário.",
+      "highlight": "Horário.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Atendemos de [dias], das [hora] às [hora]. Qual período fica melhor para você?”"
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "point",
+      "title": "Endereço.",
+      "highlight": "Endereço.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Estamos na [rua], no [bairro]. Aqui está o mapa: [link]”"
+        }
+      ],
+      "number": "03"
+    },
+    {
+      "kind": "point",
+      "title": "Confirmação.",
+      "highlight": "Confirmação.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "chat",
+          "text": "“Oi, [nome]! Sua consulta está marcada para [dia] às [hora]. Podemos confirmar?”"
+        }
+      ],
+      "number": "04"
+    },
+    {
+      "kind": "cta",
+      "title": "A sua recepção usa mensagens prontas?",
+      "highlight": "mensagens prontas?",
+      "body": "Salve e compartilhe com a equipe.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

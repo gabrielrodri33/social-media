@@ -1,0 +1,55 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "DIAGNÓSTICO GRATUITO",
+      "title": "O que a gente olha no diagnóstico gratuito.",
+      "highlight": "diagnóstico gratuito."
+    },
+    {
+      "kind": "point",
+      "title": "Onde o paciente encontra.",
+      "highlight": "encontra.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "search",
+          "text": "Google",
+          "sub": "Como a clínica aparece na busca e no Maps."
+        },
+        {
+          "icon": "target",
+          "text": "Instagram",
+          "sub": "Perfil, bio e link."
+        }
+      ],
+      "number": "01"
+    },
+    {
+      "kind": "point",
+      "title": "Onde o paciente chama.",
+      "highlight": "chama.",
+      "itemStyle": "card",
+      "items": [
+        {
+          "icon": "shield",
+          "text": "Página",
+          "sub": "Se ela leva até o WhatsApp."
+        },
+        {
+          "icon": "chat",
+          "text": "WhatsApp",
+          "sub": "Como o primeiro contato é recebido."
+        }
+      ],
+      "number": "02"
+    },
+    {
+      "kind": "cta",
+      "title": "Quer que a gente olhe a sua clínica?",
+      "highlight": "a sua clínica?",
+      "body": "Peça o diagnóstico gratuito.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}
