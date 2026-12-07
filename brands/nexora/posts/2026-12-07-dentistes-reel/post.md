@@ -36,7 +36,7 @@ Quer revisar o texto da sua página? Chame a gente no WhatsApp: link na bio.
 #marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica
 
 ## Roteiro / narração
-Narração ElevenLabs (plano grátis, sem licença comercial; aceito pelo Gabriel em 2026-12-05): `voice.txt` uma linha por cena, `voice.mp3` normalizado a -14 LUFS, cenas no tempo da fala. **Marcar "AI info" ao publicar.** Música: adicionar no app, volume bem baixo para não brigar com a voz.
+Narração ElevenLabs **plano Starter (licença comercial)**, voz Eric, gerada em 2026-12-07; cenas no tempo da fala; MP4 final normalizado a −14 LUFS. **Marcar "AI info" ao publicar.** Música: adicionar no app, volume bem baixo para não brigar com a voz.
 
 ## Notas de aprovação
 - 2026-12-05: aprovado pelo Gabriel em lote; final no Drive sem RASCUNHO- (padrão PADRAO-ENTREGA.md).

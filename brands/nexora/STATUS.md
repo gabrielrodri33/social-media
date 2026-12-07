@@ -216,3 +216,10 @@
 - **2026-12-07: aprovado em lote pelo Gabriel ("Todos aprovados"), sem resposta às pendências 1–8 acima: risco aceito por ele.** Status `approved` nos 35 `post.md`.
 - Entrega final: os arquivos finais (`pacote-drive.py --final`) são byte a byte iguais aos rascunhos (hash conferido), então os 208 arquivos do Drive foram **renomeados** (sem `RASCUNHO-`) em vez de reenviados. Busca no Drive por "RASCUNHO" no lote: zero. Pastas prontas para o agendamento.
 - Ainda vale revisar antes de cada data: pendências 1–7 continuam sem confirmação (se algum serviço citado não existir, apagar/trocar o post antes de publicar).
+
+## 2026-12-07: ElevenLabs Starter assinado (Gabriel)
+- Plano `starter` confirmado na API (30.265 caracteres/mês). Vozes geradas a partir de agora têm licença comercial.
+- Reels 08, 09, 10 e 11/12 narrados (Eric), re-renderizados no tempo da fala, −14 LUFS; 01.mp4 e capa trocados no Drive (antigos na lixeira).
+- Reel 07/12 (dentistês, sai hoje 18:00): voz regerada no Starter (mesmo texto e voz) e 01.mp4 trocado no Drive, para sair com licença.
+- Continuam com voz do plano grátis (sem licença): jornada 05/12 e paciente-sumiu 06/12 (já no ar), além dos reels narrados de 01–03/12. Upgrade não licencia retroativamente.
+- Marcar "AI info" em todos os reels com voz.

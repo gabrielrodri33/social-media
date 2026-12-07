@@ -36,7 +36,7 @@ Quer saber de onde vêm os seus pacientes? Chame a gente no WhatsApp: link na bi
 #marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica
 
 ## Roteiro / narração
-Sem narração (tempo de leitura) na versão entregue. `voice.txt` pronto: falta saldo/licença ElevenLabs (cota grátis zerada até 24/12). **Música: adicionar no app** (biblioteca liberada do Instagram), volume baixo.
+Narração ElevenLabs **plano Starter (licença comercial)**, voz Eric, gerada em 2026-12-07; cenas no tempo da fala; MP4 final normalizado a −14 LUFS. **Marcar "AI info" ao publicar.** Música: adicionar no app, volume bem baixo para não brigar com a voz.
 
 ## Notas de aprovação
 - 2026-12-05: aprovado pelo Gabriel em lote; final no Drive sem RASCUNHO- (padrão PADRAO-ENTREGA.md).
