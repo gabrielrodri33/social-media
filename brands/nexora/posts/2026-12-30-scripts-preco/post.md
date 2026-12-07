@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-30
-status: draft
+status: approved
 format: carousel
 tipo: carrossel
 hora: "12:00"
@@ -41,6 +41,7 @@ Salve e mande para quem atende o WhatsApp da clínica. Quer revisar o atendiment
 Estático, sem narração.
 
 ## Notas de aprovação
+- 2026-12-07: aprovado pelo Gabriel em lote ("Todos aprovados"), sem resposta às pendências do STATUS (escopo do diagnóstico, serviços citados, CFO); risco aceito.
 - 2026-12-07: produzido no lote 12/12–15/01 (pedido do Gabriel: produzir o calendário, sem reels).
 - Tema já apareceu no reel de 29/11 ("Quanto custa?"). Aqui em carrossel salvável, com mensagens diferentes.
 

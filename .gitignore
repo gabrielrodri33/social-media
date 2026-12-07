@@ -9,3 +9,4 @@ growkaz-stickman-studio/node_modules/
 growkaz-stickman-studio/**/build/
 growkaz-stickman-studio/**/out/
 brands/*/apresentacao/render/
+.claude/settings.local.json

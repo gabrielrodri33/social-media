@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-14
-status: draft
+status: approved
 format: carousel
 tipo: carrossel
 hora: "12:00"
@@ -39,6 +39,7 @@ Quer que a gente olhe a sua clínica? Chame a Nexora no WhatsApp: link na bio.
 Estático, sem narração.
 
 ## Notas de aprovação
+- 2026-12-07: aprovado pelo Gabriel em lote ("Todos aprovados"), sem resposta às pendências do STATUS (escopo do diagnóstico, serviços citados, CFO); risco aceito.
 - 2026-12-07: produzido no lote 12/12–15/01 (pedido do Gabriel: produzir o calendário, sem reels).
 - Escopo do diagnóstico conforme o calendário do Gabriel (Google, Instagram e caminho até o WhatsApp). Confirmar se "página" e "velocidade de resposta" também entram (ver 29/12 e 11/01).
 

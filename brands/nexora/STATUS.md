@@ -213,4 +213,6 @@
   7. Normas do CFO sobre avaliações e CRO na página (27/12, 28/12).
   8. Temas repetidos: 30/12 ≈ "quanto custa" (29/11), 12/01 ≈ link da bio (05/12), 06/01 ≈ 15/12.
   9. Reels 18:00 do plano não produzidos (por pedido). Reels 08–11/12 seguem sem voz.
-- Depois da aprovação: `scripts/pacote-drive.py <post> --final`, subir sem prefixo, rascunhos para a lixeira, status `approved`.
+- **2026-12-07: aprovado em lote pelo Gabriel ("Todos aprovados"), sem resposta às pendências 1–8 acima: risco aceito por ele.** Status `approved` nos 35 `post.md`.
+- Entrega final: os arquivos finais (`pacote-drive.py --final`) são byte a byte iguais aos rascunhos (hash conferido), então os 208 arquivos do Drive foram **renomeados** (sem `RASCUNHO-`) em vez de reenviados. Busca no Drive por "RASCUNHO" no lote: zero. Pastas prontas para o agendamento.
+- Ainda vale revisar antes de cada data: pendências 1–7 continuam sem confirmação (se algum serviço citado não existir, apagar/trocar o post antes de publicar).

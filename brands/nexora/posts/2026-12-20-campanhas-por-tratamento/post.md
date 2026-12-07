@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-20
-status: draft
+status: approved
 format: carousel
 tipo: carrossel
 hora: "12:00"
@@ -43,6 +43,7 @@ Salve para a próxima campanha. Quer revisar a sua? Chame a Nexora no WhatsApp: 
 Estático, sem narração.
 
 ## Notas de aprovação
+- 2026-12-07: aprovado pelo Gabriel em lote ("Todos aprovados"), sem resposta às pendências do STATUS (escopo do diagnóstico, serviços citados, CFO); risco aceito.
 - 2026-12-07: produzido no lote 12/12–15/01 (pedido do Gabriel: produzir o calendário, sem reels).
 
 

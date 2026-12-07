@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2027-01-01
-status: draft
+status: approved
 format: feed
 tipo: imagem
 hora: "12:00"
@@ -37,6 +37,7 @@ Qual é a meta da sua clínica para 2027? Se quiser começar pelo diagnóstico, 
 Estático, sem narração.
 
 ## Notas de aprovação
+- 2026-12-07: aprovado pelo Gabriel em lote ("Todos aprovados"), sem resposta às pendências do STATUS (escopo do diagnóstico, serviços citados, CFO); risco aceito.
 - 2026-12-07: produzido no lote 12/12–15/01 (pedido do Gabriel: produzir o calendário, sem reels).
 
 

@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-19
-status: draft
+status: approved
 format: feed
 tipo: imagem
 hora: "12:00"
@@ -38,6 +38,7 @@ Salve para olhar a sua lista esta semana. Fale com a Nexora no WhatsApp: link na
 Estático, sem narração.
 
 ## Notas de aprovação
+- 2026-12-07: aprovado pelo Gabriel em lote ("Todos aprovados"), sem resposta às pendências do STATUS (escopo do diagnóstico, serviços citados, CFO); risco aceito.
 - 2026-12-07: produzido no lote 12/12–15/01 (pedido do Gabriel: produzir o calendário, sem reels).
 
 

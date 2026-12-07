@@ -135,7 +135,7 @@ Fichas marcadas como `published` no repo sem post correspondente nos dados colet
 publicado em 2026-11-27) e [agenda-janeiro](posts/2026-12-06-agenda-janeiro/post.md) (informado em
 2026-12-04). Nenhum post do feed coletado tem a legenda ou a data desses dois.
 
-## Plano 12/12/2026 a 15/01/2027 (estáticos + stories produzidos em 2026-12-07, draft; reels não produzidos)
+## Plano 12/12/2026 a 15/01/2027 (estáticos + stories aprovados pelo Gabriel em 2026-12-07, finais no Drive; reels não produzidos)
 
 Plano montado em 2026-12-06 e ajustado no mesmo dia a pedido do Gabriel: **1 carrossel ou criativo/dia às 12:00 + 1 reel/dia às 18:00 America/Sao_Paulo + 1 story/dia**. São 35 dias, 35 reels, 35 carrosséis/criativos e 35 stories. Os posts de 07 a 11/12 já produzidos/agendados não entram de novo aqui; os reels de 07 a 11/12 que falharam no agendamento continuam pendentes de confirmação no app antes de qualquer reagendamento.
 
@@ -184,46 +184,46 @@ Padrões observados em posts recentes do nicho, adaptados sem copiar: velocidade
 ### Produção dos estáticos 12/12–15/01 (2026-12-07)
 
 Gabriel pediu em 2026-12-07: **produzir só carrossel/criativo (12:00) + story; nada de reel.** A coluna "Reel 18:00" acima fica como ideia, sem produção.
-Os 35 dias passaram pelo revisor-copy (8 reprovações corrigidas) e pelo revisor-visual. Tudo no Drive com prefixo `RASCUNHO-`, status `draft`.
+Os 35 dias passaram pelo revisor-copy (8 reprovações corrigidas) e pelo revisor-visual. Aprovados em lote pelo Gabriel em 2026-12-07 ("Todos aprovados"): arquivos finais no Drive (sem `RASCUNHO-`), status `approved`.
 Diferenças em relação ao plano: os stories de 03/01, 06/01 e 12/01 viraram enquete (quiz sem resposta certa). 20/12 e 27/12 seguem como quiz; o texto do quiz de 27/12 mudou na revisão (pedido de avaliação para todos os pacientes).
 
 | Data | Ficha | Formato | Template | Status | Drive |
 |---|---|---|---|---|---|
-| 2026-12-12 | [responder-rapido-marketing](posts/2026-12-12-responder-rapido-marketing/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1lFahwTHJ0CfY4cqjDnwSahvn7m5dMFsz) |
-| 2026-12-13 | [checklist-google-recesso](posts/2026-12-13-checklist-google-recesso/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1LWkTwJRzDSsofVJpaiX_Vh3NNMe59gOc) |
-| 2026-12-14 | [diagnostico-nao-e-venda](posts/2026-12-14-diagnostico-nao-e-venda/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1VtPUPtf9gbN36nv-fd2LO-1gbr8_KS_1) |
-| 2026-12-15 | [agencia-nao-prende-conta](posts/2026-12-15-agencia-nao-prende-conta/post.md) | feed | Nexora-StatementCard | draft | [pasta](https://drive.google.com/drive/folders/1RUWlVIi2MoQdWclP5XYhhjTwro6p_5Tp) |
-| 2026-12-16 | [scripts-confirmacao](posts/2026-12-16-scripts-confirmacao/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1-005UPPo5UjLlRzz_KvH8NzhKqamQMND) |
-| 2026-12-17 | [mensagens-follow-up](posts/2026-12-17-mensagens-follow-up/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1nBPoCMdBUgCZP-ElhH1SGMSRETNGSFij) |
-| 2026-12-18 | [cronograma-dezembro](posts/2026-12-18-cronograma-dezembro/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1zFna06wfsKtPGfjVylsgxp8d24RwsepI) |
-| 2026-12-19 | [reativar-base-antiga](posts/2026-12-19-reativar-base-antiga/post.md) | feed | Nexora-StatementCard | draft | [pasta](https://drive.google.com/drive/folders/1T70NzzoYVzCIxNCdAKlQybJXO3qYG5tG) |
-| 2026-12-20 | [campanhas-por-tratamento](posts/2026-12-20-campanhas-por-tratamento/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1RpwDBBILhLDnRtY8dzCCMOv1o9oBiwn8) |
-| 2026-12-21 | [o-que-medimos](posts/2026-12-21-o-que-medimos/post.md) | feed | Nexora-SwapCard | draft | [pasta](https://drive.google.com/drive/folders/1UOs13p8ZJOkyy4sgECBADkPQy6y8NoW0) |
-| 2026-12-22 | [perguntas-relatorio](posts/2026-12-22-perguntas-relatorio/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1JwxzHuklSdJdvl3Te_vfDIcmQlWHF6TH) |
-| 2026-12-23 | [horarios-recesso](posts/2026-12-23-horarios-recesso/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/11i8JjSA5wvAli58EMf-OFPkwnsbzXlG0) |
-| 2026-12-24 | [pessoas-nexora](posts/2026-12-24-pessoas-nexora/post.md) | feed | Nexora-StatementCard | draft | [pasta](https://drive.google.com/drive/folders/1OTh9Efs-RH2TSlvZjfKV0SHUAerXLim0) |
-| 2026-12-25 | [feliz-natal](posts/2026-12-25-feliz-natal/post.md) | feed | Nexora-StatementCard | draft | [pasta](https://drive.google.com/drive/folders/1wrmF66g6TutxJaYNgak7D1M0odnrq1d_) |
-| 2026-12-26 | [checklist-urgencia-google](posts/2026-12-26-checklist-urgencia-google/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/11h4I-fpEN78BpzUcHriqVALtKaE21yn5) |
-| 2026-12-27 | [pedir-avaliacoes](posts/2026-12-27-pedir-avaliacoes/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1Wn0a1gsdAo60UAkmXdUbCKPMmCDdGpIf) |
-| 2026-12-28 | [anatomia-pagina-agenda](posts/2026-12-28-anatomia-pagina-agenda/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1r2R5KGkKwZxraMpr8Fm-aHqVDOGAeSAs) |
-| 2026-12-29 | [diagnostico-checklist](posts/2026-12-29-diagnostico-checklist/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1El2jsAGTiCvRCMI_o554-wjifCzLkn4c) |
-| 2026-12-30 | [scripts-preco](posts/2026-12-30-scripts-preco/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1bSFAp4gMnoLdZn2HSZb6lfselJ3_-rtV) |
-| 2026-12-31 | [obrigado-2026](posts/2026-12-31-obrigado-2026/post.md) | feed | Nexora-StatementCard | draft | [pasta](https://drive.google.com/drive/folders/1hsDpiwbEUml6pZF6Qu676mHVTJeQ6FGb) |
-| 2027-01-01 | [agenda-previsivel-2027](posts/2027-01-01-agenda-previsivel-2027/post.md) | feed | Nexora-StatementCard | draft | [pasta](https://drive.google.com/drive/folders/1R-1imMchzwsNEyYSAp8lNFezFP8yL5oo) |
-| 2027-01-02 | [conteudo-janeiro](posts/2027-01-02-conteudo-janeiro/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1jDdwEFvI_pPDtH8zdumWwQCey6IYEPxx) |
-| 2027-01-03 | [auditoria-10-minutos](posts/2027-01-03-auditoria-10-minutos/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/16wC_aSzMDXltiBQim3m2ob_CST89LKzO) |
-| 2027-01-04 | [funil-sem-jargao](posts/2027-01-04-funil-sem-jargao/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1X0nTod8QeUfssPblF3R2vFbFLYxeffJS) |
-| 2027-01-05 | [checklist-fotos-google](posts/2027-01-05-checklist-fotos-google/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1715VIL-Hao8CgdmeK_OB2pW3L44L5vIN) |
-| 2027-01-06 | [dados-da-clinica](posts/2027-01-06-dados-da-clinica/post.md) | feed | Nexora-StatementCard | draft | [pasta](https://drive.google.com/drive/folders/1LSLiEjyjnNDjWqpI5Q_vf--Rpbxto2zR) |
-| 2027-01-07 | [calendario-follow-up](posts/2027-01-07-calendario-follow-up/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/18qBz7n2jd4uZb8Bx6OrRX8Hj43hxvOp2) |
-| 2027-01-08 | [busca-com-intencao](posts/2027-01-08-busca-com-intencao/post.md) | feed | Nexora-StatementCard | draft | [pasta](https://drive.google.com/drive/folders/1Kev6vRywIO_4_kJ45ne-E5Q0uKoxwg60) |
-| 2027-01-09 | [pagina-confusa-clara](posts/2027-01-09-pagina-confusa-clara/post.md) | feed | Nexora-SwapCard | draft | [pasta](https://drive.google.com/drive/folders/1wsnT1uejyCq9NrSidZptg6z5fxqAb1zP) |
-| 2027-01-10 | [recepcao-mensagens-prontas](posts/2027-01-10-recepcao-mensagens-prontas/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1tcqaWPQurptLyGXYTt1MpxgE1SMm9zCo) |
-| 2027-01-11 | [convite-diagnostico-card](posts/2027-01-11-convite-diagnostico-card/post.md) | feed | Nexora-StatementCard | draft | [pasta](https://drive.google.com/drive/folders/1OWQoN2jcqwXu0NAts33eMo337RUxh9Wd) |
-| 2027-01-12 | [bio-um-botao](posts/2027-01-12-bio-um-botao/post.md) | feed | Nexora-SwapCard | draft | [pasta](https://drive.google.com/drive/folders/1Nk_vzi1dAJ5O9HlqgHg3RE6vkFHZLZSz) |
-| 2027-01-13 | [busca-local-fatores](posts/2027-01-13-busca-local-fatores/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1o_GsbtmDrUknusb5JDq9NHkOyG8tGZ29) |
-| 2027-01-14 | [perguntas-para-agencia](posts/2027-01-14-perguntas-para-agencia/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1TNcO7Fa_qswwd7IFVtG2IK_gKEdNFRD-) |
-| 2027-01-15 | [primeiros-30-dias](posts/2027-01-15-primeiros-30-dias/post.md) | carousel | Nexora-Slide | draft | [pasta](https://drive.google.com/drive/folders/1h9xdSsOUDuz8Z1xWfnfaD4EWAYdUccEJ) |
+| 2026-12-12 | [responder-rapido-marketing](posts/2026-12-12-responder-rapido-marketing/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1lFahwTHJ0CfY4cqjDnwSahvn7m5dMFsz) |
+| 2026-12-13 | [checklist-google-recesso](posts/2026-12-13-checklist-google-recesso/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1LWkTwJRzDSsofVJpaiX_Vh3NNMe59gOc) |
+| 2026-12-14 | [diagnostico-nao-e-venda](posts/2026-12-14-diagnostico-nao-e-venda/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1VtPUPtf9gbN36nv-fd2LO-1gbr8_KS_1) |
+| 2026-12-15 | [agencia-nao-prende-conta](posts/2026-12-15-agencia-nao-prende-conta/post.md) | feed | Nexora-StatementCard | approved | [pasta](https://drive.google.com/drive/folders/1RUWlVIi2MoQdWclP5XYhhjTwro6p_5Tp) |
+| 2026-12-16 | [scripts-confirmacao](posts/2026-12-16-scripts-confirmacao/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1-005UPPo5UjLlRzz_KvH8NzhKqamQMND) |
+| 2026-12-17 | [mensagens-follow-up](posts/2026-12-17-mensagens-follow-up/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1nBPoCMdBUgCZP-ElhH1SGMSRETNGSFij) |
+| 2026-12-18 | [cronograma-dezembro](posts/2026-12-18-cronograma-dezembro/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1zFna06wfsKtPGfjVylsgxp8d24RwsepI) |
+| 2026-12-19 | [reativar-base-antiga](posts/2026-12-19-reativar-base-antiga/post.md) | feed | Nexora-StatementCard | approved | [pasta](https://drive.google.com/drive/folders/1T70NzzoYVzCIxNCdAKlQybJXO3qYG5tG) |
+| 2026-12-20 | [campanhas-por-tratamento](posts/2026-12-20-campanhas-por-tratamento/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1RpwDBBILhLDnRtY8dzCCMOv1o9oBiwn8) |
+| 2026-12-21 | [o-que-medimos](posts/2026-12-21-o-que-medimos/post.md) | feed | Nexora-SwapCard | approved | [pasta](https://drive.google.com/drive/folders/1UOs13p8ZJOkyy4sgECBADkPQy6y8NoW0) |
+| 2026-12-22 | [perguntas-relatorio](posts/2026-12-22-perguntas-relatorio/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1JwxzHuklSdJdvl3Te_vfDIcmQlWHF6TH) |
+| 2026-12-23 | [horarios-recesso](posts/2026-12-23-horarios-recesso/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/11i8JjSA5wvAli58EMf-OFPkwnsbzXlG0) |
+| 2026-12-24 | [pessoas-nexora](posts/2026-12-24-pessoas-nexora/post.md) | feed | Nexora-StatementCard | approved | [pasta](https://drive.google.com/drive/folders/1OTh9Efs-RH2TSlvZjfKV0SHUAerXLim0) |
+| 2026-12-25 | [feliz-natal](posts/2026-12-25-feliz-natal/post.md) | feed | Nexora-StatementCard | approved | [pasta](https://drive.google.com/drive/folders/1wrmF66g6TutxJaYNgak7D1M0odnrq1d_) |
+| 2026-12-26 | [checklist-urgencia-google](posts/2026-12-26-checklist-urgencia-google/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/11h4I-fpEN78BpzUcHriqVALtKaE21yn5) |
+| 2026-12-27 | [pedir-avaliacoes](posts/2026-12-27-pedir-avaliacoes/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1Wn0a1gsdAo60UAkmXdUbCKPMmCDdGpIf) |
+| 2026-12-28 | [anatomia-pagina-agenda](posts/2026-12-28-anatomia-pagina-agenda/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1r2R5KGkKwZxraMpr8Fm-aHqVDOGAeSAs) |
+| 2026-12-29 | [diagnostico-checklist](posts/2026-12-29-diagnostico-checklist/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1El2jsAGTiCvRCMI_o554-wjifCzLkn4c) |
+| 2026-12-30 | [scripts-preco](posts/2026-12-30-scripts-preco/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1bSFAp4gMnoLdZn2HSZb6lfselJ3_-rtV) |
+| 2026-12-31 | [obrigado-2026](posts/2026-12-31-obrigado-2026/post.md) | feed | Nexora-StatementCard | approved | [pasta](https://drive.google.com/drive/folders/1hsDpiwbEUml6pZF6Qu676mHVTJeQ6FGb) |
+| 2027-01-01 | [agenda-previsivel-2027](posts/2027-01-01-agenda-previsivel-2027/post.md) | feed | Nexora-StatementCard | approved | [pasta](https://drive.google.com/drive/folders/1R-1imMchzwsNEyYSAp8lNFezFP8yL5oo) |
+| 2027-01-02 | [conteudo-janeiro](posts/2027-01-02-conteudo-janeiro/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1jDdwEFvI_pPDtH8zdumWwQCey6IYEPxx) |
+| 2027-01-03 | [auditoria-10-minutos](posts/2027-01-03-auditoria-10-minutos/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/16wC_aSzMDXltiBQim3m2ob_CST89LKzO) |
+| 2027-01-04 | [funil-sem-jargao](posts/2027-01-04-funil-sem-jargao/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1X0nTod8QeUfssPblF3R2vFbFLYxeffJS) |
+| 2027-01-05 | [checklist-fotos-google](posts/2027-01-05-checklist-fotos-google/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1715VIL-Hao8CgdmeK_OB2pW3L44L5vIN) |
+| 2027-01-06 | [dados-da-clinica](posts/2027-01-06-dados-da-clinica/post.md) | feed | Nexora-StatementCard | approved | [pasta](https://drive.google.com/drive/folders/1LSLiEjyjnNDjWqpI5Q_vf--Rpbxto2zR) |
+| 2027-01-07 | [calendario-follow-up](posts/2027-01-07-calendario-follow-up/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/18qBz7n2jd4uZb8Bx6OrRX8Hj43hxvOp2) |
+| 2027-01-08 | [busca-com-intencao](posts/2027-01-08-busca-com-intencao/post.md) | feed | Nexora-StatementCard | approved | [pasta](https://drive.google.com/drive/folders/1Kev6vRywIO_4_kJ45ne-E5Q0uKoxwg60) |
+| 2027-01-09 | [pagina-confusa-clara](posts/2027-01-09-pagina-confusa-clara/post.md) | feed | Nexora-SwapCard | approved | [pasta](https://drive.google.com/drive/folders/1wsnT1uejyCq9NrSidZptg6z5fxqAb1zP) |
+| 2027-01-10 | [recepcao-mensagens-prontas](posts/2027-01-10-recepcao-mensagens-prontas/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1tcqaWPQurptLyGXYTt1MpxgE1SMm9zCo) |
+| 2027-01-11 | [convite-diagnostico-card](posts/2027-01-11-convite-diagnostico-card/post.md) | feed | Nexora-StatementCard | approved | [pasta](https://drive.google.com/drive/folders/1OWQoN2jcqwXu0NAts33eMo337RUxh9Wd) |
+| 2027-01-12 | [bio-um-botao](posts/2027-01-12-bio-um-botao/post.md) | feed | Nexora-SwapCard | approved | [pasta](https://drive.google.com/drive/folders/1Nk_vzi1dAJ5O9HlqgHg3RE6vkFHZLZSz) |
+| 2027-01-13 | [busca-local-fatores](posts/2027-01-13-busca-local-fatores/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1o_GsbtmDrUknusb5JDq9NHkOyG8tGZ29) |
+| 2027-01-14 | [perguntas-para-agencia](posts/2027-01-14-perguntas-para-agencia/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1TNcO7Fa_qswwd7IFVtG2IK_gKEdNFRD-) |
+| 2027-01-15 | [primeiros-30-dias](posts/2027-01-15-primeiros-30-dias/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1h9xdSsOUDuz8Z1xWfnfaD4EWAYdUccEJ) |
 
 ### Regras para o Claude Code produzir
 

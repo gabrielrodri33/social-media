@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2026-12-24
-status: draft
+status: approved
 format: feed
 tipo: imagem
 hora: "12:00"
@@ -35,6 +35,7 @@ Boas festas! Amanhã é Natal. 🎄
 Estático, sem narração.
 
 ## Notas de aprovação
+- 2026-12-07: aprovado pelo Gabriel em lote ("Todos aprovados"), sem resposta às pendências do STATUS (escopo do diagnóstico, serviços citados, CFO); risco aceito.
 - 2026-12-07: produzido no lote 12/12–15/01 (pedido do Gabriel: produzir o calendário, sem reels).
 - Sem foto da equipe no repo (pessoas.js ainda sem fotos). Com fotos do Gabriel e do João, vira carrossel como o de 26/11.
 - Frase "quem responde o seu WhatsApp é quem cuida da sua conta" retirada (revisor-copy): só volta se o Gabriel confirmar.

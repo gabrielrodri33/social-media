@@ -1,7 +1,7 @@
 ---
 brand: nexora
 date: 2027-01-04
-status: draft
+status: approved
 format: carousel
 tipo: carrossel
 hora: "12:00"
@@ -42,6 +42,7 @@ Em que etapa a sua clínica perde mais gente? Salve e responda nos comentários.
 Estático, sem narração.
 
 ## Notas de aprovação
+- 2026-12-07: aprovado pelo Gabriel em lote ("Todos aprovados"), sem resposta às pendências do STATUS (escopo do diagnóstico, serviços citados, CFO); risco aceito.
 - 2026-12-07: produzido no lote 12/12–15/01 (pedido do Gabriel: produzir o calendário, sem reels).
 
 

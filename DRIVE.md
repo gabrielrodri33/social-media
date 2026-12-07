@@ -67,41 +67,41 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | nexora/2026-12-10-medir-anuncio-reel | `15Rg49ovUwmymD_UeKaqUZ_U4_3gVoTVK` (final, aprovado 2026-12-05, semana 2) |
 | nexora/2026-12-11-diagnostico | `1KYi2gVXSFDVCkyEYvHFHcxo67YqyYX5U` (final, aprovado 2026-12-05, semana 2) |
 | nexora/2026-12-11-numeros-2027-reel | `1oU1mZKBYj7KPFozqTiRaUZkSTPeYY-7q` (final, aprovado 2026-12-05, semana 2) |
-| nexora/2026-12-12-responder-rapido-marketing | `1lFahwTHJ0CfY4cqjDnwSahvn7m5dMFsz` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-13-checklist-google-recesso | `1LWkTwJRzDSsofVJpaiX_Vh3NNMe59gOc` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-14-diagnostico-nao-e-venda | `1VtPUPtf9gbN36nv-fd2LO-1gbr8_KS_1` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-15-agencia-nao-prende-conta | `1RUWlVIi2MoQdWclP5XYhhjTwro6p_5Tp` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-16-scripts-confirmacao | `1-005UPPo5UjLlRzz_KvH8NzhKqamQMND` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-17-mensagens-follow-up | `1nBPoCMdBUgCZP-ElhH1SGMSRETNGSFij` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-18-cronograma-dezembro | `1zFna06wfsKtPGfjVylsgxp8d24RwsepI` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-19-reativar-base-antiga | `1T70NzzoYVzCIxNCdAKlQybJXO3qYG5tG` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-20-campanhas-por-tratamento | `1RpwDBBILhLDnRtY8dzCCMOv1o9oBiwn8` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-21-o-que-medimos | `1UOs13p8ZJOkyy4sgECBADkPQy6y8NoW0` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-22-perguntas-relatorio | `1JwxzHuklSdJdvl3Te_vfDIcmQlWHF6TH` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-23-horarios-recesso | `11i8JjSA5wvAli58EMf-OFPkwnsbzXlG0` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-24-pessoas-nexora | `1OTh9Efs-RH2TSlvZjfKV0SHUAerXLim0` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-25-feliz-natal | `1wrmF66g6TutxJaYNgak7D1M0odnrq1d_` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-26-checklist-urgencia-google | `11h4I-fpEN78BpzUcHriqVALtKaE21yn5` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-27-pedir-avaliacoes | `1Wn0a1gsdAo60UAkmXdUbCKPMmCDdGpIf` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-28-anatomia-pagina-agenda | `1r2R5KGkKwZxraMpr8Fm-aHqVDOGAeSAs` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-29-diagnostico-checklist | `1El2jsAGTiCvRCMI_o554-wjifCzLkn4c` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-30-scripts-preco | `1bSFAp4gMnoLdZn2HSZb6lfselJ3_-rtV` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2026-12-31-obrigado-2026 | `1hsDpiwbEUml6pZF6Qu676mHVTJeQ6FGb` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-01-agenda-previsivel-2027 | `1R-1imMchzwsNEyYSAp8lNFezFP8yL5oo` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-02-conteudo-janeiro | `1jDdwEFvI_pPDtH8zdumWwQCey6IYEPxx` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-03-auditoria-10-minutos | `16wC_aSzMDXltiBQim3m2ob_CST89LKzO` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-04-funil-sem-jargao | `1X0nTod8QeUfssPblF3R2vFbFLYxeffJS` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-05-checklist-fotos-google | `1715VIL-Hao8CgdmeK_OB2pW3L44L5vIN` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-06-dados-da-clinica | `1LSLiEjyjnNDjWqpI5Q_vf--Rpbxto2zR` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-07-calendario-follow-up | `18qBz7n2jd4uZb8Bx6OrRX8Hj43hxvOp2` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-08-busca-com-intencao | `1Kev6vRywIO_4_kJ45ne-E5Q0uKoxwg60` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-09-pagina-confusa-clara | `1wsnT1uejyCq9NrSidZptg6z5fxqAb1zP` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-10-recepcao-mensagens-prontas | `1tcqaWPQurptLyGXYTt1MpxgE1SMm9zCo` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-11-convite-diagnostico-card | `1OWQoN2jcqwXu0NAts33eMo337RUxh9Wd` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-12-bio-um-botao | `1Nk_vzi1dAJ5O9HlqgHg3RE6vkFHZLZSz` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-13-busca-local-fatores | `1o_GsbtmDrUknusb5JDq9NHkOyG8tGZ29` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-14-perguntas-para-agencia | `1TNcO7Fa_qswwd7IFVtG2IK_gKEdNFRD-` (RASCUNHO-, lote 12/12–15/01) |
-| nexora/2027-01-15-primeiros-30-dias | `1h9xdSsOUDuz8Z1xWfnfaD4EWAYdUccEJ` (RASCUNHO-, lote 12/12–15/01) |
+| nexora/2026-12-12-responder-rapido-marketing | `1lFahwTHJ0CfY4cqjDnwSahvn7m5dMFsz` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-13-checklist-google-recesso | `1LWkTwJRzDSsofVJpaiX_Vh3NNMe59gOc` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-14-diagnostico-nao-e-venda | `1VtPUPtf9gbN36nv-fd2LO-1gbr8_KS_1` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-15-agencia-nao-prende-conta | `1RUWlVIi2MoQdWclP5XYhhjTwro6p_5Tp` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-16-scripts-confirmacao | `1-005UPPo5UjLlRzz_KvH8NzhKqamQMND` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-17-mensagens-follow-up | `1nBPoCMdBUgCZP-ElhH1SGMSRETNGSFij` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-18-cronograma-dezembro | `1zFna06wfsKtPGfjVylsgxp8d24RwsepI` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-19-reativar-base-antiga | `1T70NzzoYVzCIxNCdAKlQybJXO3qYG5tG` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-20-campanhas-por-tratamento | `1RpwDBBILhLDnRtY8dzCCMOv1o9oBiwn8` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-21-o-que-medimos | `1UOs13p8ZJOkyy4sgECBADkPQy6y8NoW0` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-22-perguntas-relatorio | `1JwxzHuklSdJdvl3Te_vfDIcmQlWHF6TH` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-23-horarios-recesso | `11i8JjSA5wvAli58EMf-OFPkwnsbzXlG0` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-24-pessoas-nexora | `1OTh9Efs-RH2TSlvZjfKV0SHUAerXLim0` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-25-feliz-natal | `1wrmF66g6TutxJaYNgak7D1M0odnrq1d_` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-26-checklist-urgencia-google | `11h4I-fpEN78BpzUcHriqVALtKaE21yn5` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-27-pedir-avaliacoes | `1Wn0a1gsdAo60UAkmXdUbCKPMmCDdGpIf` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-28-anatomia-pagina-agenda | `1r2R5KGkKwZxraMpr8Fm-aHqVDOGAeSAs` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-29-diagnostico-checklist | `1El2jsAGTiCvRCMI_o554-wjifCzLkn4c` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-30-scripts-preco | `1bSFAp4gMnoLdZn2HSZb6lfselJ3_-rtV` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2026-12-31-obrigado-2026 | `1hsDpiwbEUml6pZF6Qu676mHVTJeQ6FGb` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-01-agenda-previsivel-2027 | `1R-1imMchzwsNEyYSAp8lNFezFP8yL5oo` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-02-conteudo-janeiro | `1jDdwEFvI_pPDtH8zdumWwQCey6IYEPxx` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-03-auditoria-10-minutos | `16wC_aSzMDXltiBQim3m2ob_CST89LKzO` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-04-funil-sem-jargao | `1X0nTod8QeUfssPblF3R2vFbFLYxeffJS` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-05-checklist-fotos-google | `1715VIL-Hao8CgdmeK_OB2pW3L44L5vIN` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-06-dados-da-clinica | `1LSLiEjyjnNDjWqpI5Q_vf--Rpbxto2zR` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-07-calendario-follow-up | `18qBz7n2jd4uZb8Bx6OrRX8Hj43hxvOp2` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-08-busca-com-intencao | `1Kev6vRywIO_4_kJ45ne-E5Q0uKoxwg60` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-09-pagina-confusa-clara | `1wsnT1uejyCq9NrSidZptg6z5fxqAb1zP` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-10-recepcao-mensagens-prontas | `1tcqaWPQurptLyGXYTt1MpxgE1SMm9zCo` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-11-convite-diagnostico-card | `1OWQoN2jcqwXu0NAts33eMo337RUxh9Wd` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-12-bio-um-botao | `1Nk_vzi1dAJ5O9HlqgHg3RE6vkFHZLZSz` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-13-busca-local-fatores | `1o_GsbtmDrUknusb5JDq9NHkOyG8tGZ29` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-14-perguntas-para-agencia | `1TNcO7Fa_qswwd7IFVtG2IK_gKEdNFRD-` (final, aprovado 2026-12-07, lote 12/12–15/01) |
+| nexora/2027-01-15-primeiros-30-dias | `1h9xdSsOUDuz8Z1xWfnfaD4EWAYdUccEJ` (final, aprovado 2026-12-07, lote 12/12–15/01) |
 | lelayer3d/2026-11-30-conjunto-natal-carrossel | `18t12FsNwEflV9_TNjM8pj6Dy_amECTru` |
 | lelayer3d/2026-12-01-amigo-secreto | `1J4OtDVhaJrS08gksvPyKSl943AD2zEHM` |
 | lelayer3d/2026-12-02-separado-ou-conjunto | `13e6MKyxZoT6qEUgGIju6UwK3VQYoxkhp` |
