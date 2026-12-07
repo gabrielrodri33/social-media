@@ -7,7 +7,7 @@ composition: Nexora-Story
 ---
 
 ## Arte
-FELIZ NATAL / **Boas festas da equipe Nexora! 🎄** / Obrigado por acompanhar a gente em 2026.
+FELIZ NATAL / **Boas festas da equipe Nexora!** / Obrigado por acompanhar a gente em 2026.
 
 ## Como publicar
 Sem figurinha. Música natalina leve no app, se quiser.
