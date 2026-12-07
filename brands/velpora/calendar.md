@@ -114,3 +114,63 @@ Recent high-engagement patterns in the niche, adapted without copying: cold-weat
 - Do not show unapproved products, invent reviews, announce inactive discounts, promise shipping times, or make medical/health claims. Safety posts stay general and tell people to call a vet when ingestion or injury is involved.
 - Use licensed lifestyle media or generated scenes that do not pretend to be a real VELPORA product. Before/after only with real product footage, which this plan does not assume.
 
+## Plan Dec 8, 2026 to Jan 15, 2027 (status: idea, awaiting Gabriel's approval)
+
+> **New cadence, decided by Gabriel on 2026-12-07:** 1 criativo/carrossel por dia + 1 reel a cada 2 dias + 1 story por dia. Copy pública em **en-US**, horários em **US Eastern (ET)** — criativo às 12:00 ET, reel às 18:00 ET. Este plano **substitui** o plano pausado de 07/12–15/01 acima: reaproveita os temas dele (já pesquisados a partir dos padrões do nicho), redistribuídos na nova cadência. O reel de 07/12 (winter paw routine) não foi publicado; o tema entra como reel de 08/12.
+>
+> **Totais:** 39 dias · 39 criativos/carrosséis · 20 reels · 39 stories · 59 posts de feed.
+>
+> **Produtos definidos (Shopify, conferido em 2026-12-07):** os 4 produtos abaixo são o catálogo para os posts de produto. Todos estavam em DRAFT com estoque 0 — os posts de produto assumem que Gabriel confirma estes 4 como finais e que haverá foto/vídeo real do produto (nunca imagem gerada "parecida" nem foto de outro modelo).
+> - COMFORT — VELPORA Orthopedic Comfort Dog Bed — M $69.99 / L $89.99 / XL $119.99
+> - EVERYDAY — VELPORA Travel Car Seat & Carrier for Dogs — $49.99
+> - CARE — VELPORA Electrostatic Pet Hair Removal Glove — $24.99
+> - CARE — VELPORA Stainless Steel Grooming Comb — $19.99
+
+| Data | Slug do criativo | Criativo / carrossel do dia | Reel (a cada 2 dias) | Story do dia |
+|---|---|---|---|---|
+| Ter 08/12 | `2026-12-08-cold-weather-checklist` | Carousel “9 cold-weather checks for dogs and cats”: water, warm sleep spot, paw care, sweaters for small/short-haired/senior dogs, checking under cars for cats. | `2026-12-08-winter-paw-routine-reel` — “Winter walks end at the door. Paw care starts there.” Wipe, dry, check between the toes. | Poll: “Do you wipe paws after winter walks?” |
+| Qua 09/12 | `2026-12-09-cozymaxxing-corner` | Carousel “Your pet’s winter cozymaxxing corner”: draft-free bed, soft blanket, favorite toy, room to move away if too warm. | — | Poll: “Dog bed or couch cuddle?” |
+| Qui 10/12 | `2026-12-10-little-things` | Card “Better care starts with the little things.” Calm brand quote, no product claim. | `2026-12-10-cozy-corner-tour-reel` — Cozy corner tour, featuring the Orthopedic Comfort Dog Bed (COMFORT). | Reaction sticker on the card |
+| Sex 11/12 | `2026-12-11-holiday-hazards` | Carousel holiday hazards to keep away from pets: chocolate, grapes/raisins, xylitol, tree water, ribbons and cords. If a pet eats something unsafe, call a vet. | — | Quiz: “Which holiday food is unsafe for pets?” |
+| Sáb 12/12 | `2026-12-12-cat-tree-safety` | Carousel cat + Christmas tree safety checklist: secure the tree, breakables higher, a better place to climb. | `2026-12-12-cat-tree-calm-reel` — Cat + Christmas tree, the calm way. | Poll: “Has your cat claimed the tree?” |
+| Dom 13/12 | `2026-12-13-gifts-pets-use` | Carousel “Gifts pets actually use”: your time, a predictable routine, a cozy corner, and play every day. No shopping list, no product promise. | — | Question: “What does your pet love most?” |
+| Seg 14/12 | `2026-12-14-indoor-enrichment` | Carousel indoor enrichment ideas: sniff game, puzzle feeder, hide-and-seek with a favorite toy. | `2026-12-14-indoor-games-reel` — Try it: a sniff game in 30 seconds. | Poll: “Puzzle or sniff game?” |
+| Ter 15/12 | `2026-12-15-salt-deicer-paws` | Carousel salt and de-icer paw routine: wipe after walks, dry well, check for cracks or ice, consider booties or paw balm. | — | Repost + paw-care checklist |
+| Qua 16/12 | `2026-12-16-senior-winter-comfort` | Carousel senior pets in winter: warm sleep spot, easy water access, shorter walks, extra patience on cold mornings. | `2026-12-16-senior-comfort-reel` — A slower winter morning with a senior pet. | Question: “How old is your senior pet?” |
+| Qui 17/12 | `2026-12-17-our-philosophy` | Card “Functional, beautiful, thoughtfully chosen.” VELPORA philosophy without promising a launch date. | — | Poll: “CARE, COMFORT or EVERYDAY?” |
+| Sex 18/12 | `2026-12-18-winter-grooming` | Carousel winter grooming, gently: brush little and often, bathe only when needed, dry paws and coat after wet walks. | `2026-12-18-grooming-demo-reel` — Gentle brush-out with the Electrostatic Pet Hair Removal Glove + Stainless Steel Grooming Comb (CARE). Real product footage only. | Quiz: “Brush daily or weekly?” |
+| Sáb 19/12 | `2026-12-19-shorter-walks` | Carousel shorter winter walks can still be good walks: layers for small/short-haired dogs, visible leash time, indoor play after. | — | Poll: “Long walk or cozy day in?” |
+| Dom 20/12 | `2026-12-20-cat-cozy-spots` | Carousel cat-approved cozy spots: away from drafts, near the family, with a blanket that smells like home. | `2026-12-20-cat-nap-spot-reel` — The bed test: where cats actually nap (Orthopedic Comfort Dog Bed — cats welcome). | Question: “Where does your cat nap?” |
+| Seg 21/12 | `2026-12-21-first-day-of-winter` | Carousel first day of winter routine: warm bed, fresh water, paw check, and a slower evening together. | — | Reaction sticker + winter poll |
+| Ter 22/12 | `2026-12-22-holiday-travel-checklist` | Carousel holiday travel with pets checklist: carrier or harness, ID, records, water, breaks, and a familiar blanket. | `2026-12-22-travel-carrier-reel` — Packing the Travel Car Seat & Carrier (EVERYDAY): harness, ID, water, familiar blanket. Real product footage only. | Question: “Traveling with your pet this year?” |
+| Qua 23/12 | `2026-12-23-quiet-holiday-routine` | Carousel guests, noise, new smells: give pets a quiet room, familiar routine, and a place to opt out. | — | Poll: “Does your pet love guests or hide?” |
+| Qui 24/12 | `2026-12-24-christmas-eve-cozy` | Card “Merry Christmas Eve from our cozy corner to yours.” Warm, minimal, no sales message. | `2026-12-24-cozy-eve-reel` — Christmas Eve, slow edition: bed, blanket, quiet house. | Christmas Eve greeting |
+| Sex 25/12 | `2026-12-25-christmas-morning` | Carousel Christmas morning, pet edition: slow start, fresh water, a walk, and time together before the day gets busy. | — | Question: “What is your pet doing today?” |
+| Sáb 26/12 | `2026-12-26-post-holiday-reset` | Carousel post-holiday reset for pets: back to routine, fresh water, normal walks, tidy sleep spot, calm play. | `2026-12-26-reset-routine-reel` — Back to routine in 60 seconds. | Poll: “Routine back already?” |
+| Dom 27/12 | `2026-12-27-fireworks-prep` | Carousel New Year fireworks prep: safe indoor room, ID tags up to date, curtains closed, familiar sounds, staying calm together. | — | Question: “How does your pet handle fireworks?” |
+| Seg 28/12 | `2026-12-28-pet-care-resolutions` | Carousel 2027 pet-care resolutions that are actually doable: brush more, walk with intention, refresh the sleep spot, play daily. | `2026-12-28-resolution-reel` — One resolution, one week: brush more. | Poll: “Which resolution fits your pet?” |
+| Ter 29/12 | `2026-12-29-winter-hydration` | Carousel pets may drink less in winter. Fresh water, clean bowls, more than one water spot. | — | Quiz: “How many water bowls at home?” |
+| Qua 30/12 | `2026-12-30-care-beyond-expectations` | Card “Care Beyond Expectations.” What thoughtful essentials mean: useful, beautiful, chosen with care. | `2026-12-30-what-thoughtful-means-reel` — What “thoughtful essentials” means, in 30 seconds. | Repost card + reaction sticker |
+| Qui 31/12 | `2026-12-31-year-of-little-moments` | Carousel a year of little moments: naps, walks, baths, play, and the routines that make a house feel like home. | — | Question box: “Best pet moment of 2026?” |
+| Sex 01/01 | `2027-01-01-new-year-slow-morning` | Carousel New Year, slow morning: no rush, warm blanket, fresh water, and a pet who has no idea what year it is. | `2027-01-01-slow-morning-reel` — Slow morning, no rush. | Poll: “Slow morning or big plans?” |
+| Sáb 02/01 | `2027-01-02-entryway-paw-station` | Carousel January home reset: a simple entryway paw station with towel, wipes, leash hook, and a mat for muddy days. | — | Repost + checklist |
+| Dom 03/01 | `2027-01-03-cat-enrichment` | Carousel cat enrichment for cold days: scratch, climb, hide, hunt-style play, then nap. | `2027-01-03-cat-play-reel` — 30 seconds of hunt-style play, then nap. | Poll: “Scratcher or cat tree?” |
+| Seg 04/01 | `2027-01-04-brush-little-often` | Card “Brush little, brush often.” A calmer grooming routine starts before the coat becomes a project. (Glove + Comb, CARE.) | — | Quiz: “Does your pet enjoy brushing?” |
+| Ter 05/01 | `2027-01-05-dog-boredom-signs` | Carousel indoor boredom signs in dogs and simple games to try: sniff, search, tug, train, rest. | `2027-01-05-boredom-buster-reel` — One game to try today: sniff + search. | Question: “What game works at home?” |
+| Qua 06/01 | `2027-01-06-dark-walk-visibility` | Carousel dark winter walks: be visible, keep the leash short near roads, choose lit routes when you can. | — | Poll: “Morning walk or evening walk?” |
+| Qui 07/01 | `2027-01-07-sleep-comfort` | Carousel better sleep setup: draft-free corner, supportive bed, clean blanket, space to stretch or curl. | `2027-01-07-bed-setup-reel` — Setting up the sleep corner with the Orthopedic Comfort Dog Bed (COMFORT). | Question: “Curler or sprawler?” |
+| Sex 08/01 | `2027-01-08-grooming-routine` | Carousel a gentle grooming routine: brush, check paws, clean ears only as advised by your vet, end with praise. (Glove + Comb, CARE.) | — | Poll: “Bath day: love it or tolerate it?” |
+| Sáb 09/01 | `2027-01-09-winter-personality` | Card “Winter personality check”: snow explorer, blanket burrito, couch supervisor, or window watcher? | `2027-01-09-personality-reel` — Meet the four winter personalities. | Poll with the four personalities |
+| Dom 10/01 | `2027-01-10-january-pet-reset` | Carousel January pet reset checklist: records in one place, supplies inventory, ID check, routine refresh, vet questions noted. | — | Checklist in stories |
+| Seg 11/01 | `2027-01-11-ice-balls-paws` | Carousel ice balls between toes? Melt gently with a warm towel. Do not pull. Check paws after snowy walks. | `2027-01-11-paw-check-reel` — The 30-second paw check after snowy walks. | Quiz: “Warm towel or pull?” |
+| Ter 12/01 | `2027-01-12-cat-hydration` | Carousel cat hydration basics: fresh water, clean bowl, quiet spot, wet food routines if your vet recommends them. | — | Question: “Fountain or bowl?” |
+| Qua 13/01 | `2027-01-13-senior-home-comfort` | Carousel senior pet home comfort: rugs on slippery floors, easy access to bed and water, shorter, kinder routines. | `2027-01-13-senior-home-reel` — Rugs, easy bed access, shorter kinder routines. | Question: “What helps your senior pet?” |
+| Qui 14/01 | `2027-01-14-three-lines-reminder` | Card “Three lines. One promise.” CARE, COMFORT and EVERYDAY, without showing unapproved products. | — | Poll: “Which line should we explain next?” |
+| Sex 15/01 | `2027-01-15-winter-struggle` | Carousel “Tell us your biggest winter pet struggle”: muddy paws, dry air, boredom, shedding, or cold walks. Real answers guide what we build next. | `2027-01-15-winter-struggle-reel` — Muddy paws, dry air, boredom, shedding, cold walks — which one is yours? | Question box for product research |
+
+### Production rules for this plan (Claude Code)
+
+- Create each post under `posts/YYYY-MM-DD-slug/` with `post.md`, following the delivery standard and Drive rule: drafts always use the `RASCUNHO-` prefix; final files only after Gabriel approves.
+- Public copy always in en-US. Premium, warm, practical, minimal. No vibrant colors, no generic store look, no excessive emojis.
+- Product posts show only the 4 products listed above, with real product photos/footage. Do not invent reviews, announce inactive discounts, promise shipping times, or make medical/health claims. Safety posts stay general and tell people to call a vet when ingestion or injury is involved.
+- Before/after only with real product footage, which this plan does not assume.
