@@ -30,7 +30,8 @@ STORY DO DIA:
 ```
 - `TIPO` só pode ser: `reel`, `imagem` ou `carrossel`.
 - `DATA` é `YYYY-MM-DD`, igual à data da pasta.
-- `HORA` é sempre no fuso `America/Sao_Paulo`. Se vier sem hora, o padrão é `18:00` — melhor horário para reels no @mkt.nexora pelos insights dos últimos 28 dias (faixa 18h-21h é o pico todos os dias; sexta: 521 seguidores online em média, vs 477 em 15h-18h e 485 em 12h-15h).
+- `HORA` é sempre no fuso `America/Sao_Paulo` e segue a regra por tipo, definida pelo Gabriel em 2026-12-06: **criativo/imagem e carrossel às `12:00`; reel às `18:00`**. Se o `LEGENDA.txt` vier sem hora, o agendamento usa essa tabela por `TIPO`. A regra não muda o que já está programado.
+- O `18:00` do reel é o melhor horário pelos insights dos últimos 28 dias (faixa 18h-21h é o pico todos os dias; sexta: 521 seguidores online em média, vs 477 em 15h-18h e 485 em 12h-15h).
 - A legenda do feed é só o que estiver em `LEGENDA DO FEED`, até o `---`. Hashtags no final. Máximo 2.200 caracteres — se passar, avisar o Gabriel antes, nunca cortar.
 
 ## 4. Nome da mídia — a ordem é o nome do arquivo
