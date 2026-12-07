@@ -35,7 +35,7 @@ Sua clínica aparece nessa busca? Diagnóstico gratuito pelo link na bio.
 
 ## Roteiro / narração
 Narração ElevenLabs **plano Starter (licença comercial)**, voz **Samuel**, gerada em 2026-12-07; `voice.txt` uma linha por cena; cenas no tempo da fala; MP4 final normalizado a −14 LUFS. **Marcar "AI info" ao publicar.** Música: adicionar no app, volume bem baixo para não brigar com a voz.
-Foto de abertura: Unsplash `espelho.jpg` (sem rosto; crédito em `assets/unsplash/CREDITS.json`).
+Foto de abertura: Unsplash `celular-preto.jpg` (sem rosto; crédito em `assets/unsplash/CREDITS.json`).
 
 ## Notas de aprovação
 - 2026-12-07: produzido a pedido do Gabriel ("pode produzir todos os reels agora"), a partir do plano 12/12–15/01 do calendar.md. Template Remotion (foto + texto).
