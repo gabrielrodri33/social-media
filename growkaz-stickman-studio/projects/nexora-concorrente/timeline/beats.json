@@ -1,0 +1,66 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 2.565,
+  "text": "Seu concorrente pode não ser melhor que você.",
+  "end": 2.815
+ },
+ {
+  "i": 1,
+  "start": 2.815,
+  "speechStart": 2.965,
+  "speechEnd": 5.108,
+  "text": "A diferença pode estar em outro lugar.",
+  "end": 5.306
+ },
+ {
+  "i": 2,
+  "start": 5.306,
+  "speechStart": 5.456,
+  "speechEnd": 9.256,
+  "text": "Quando o paciente procura dentista perto de mim, ele aparece antes.",
+  "end": 9.36
+ },
+ {
+  "i": 3,
+  "start": 9.36,
+  "speechStart": 9.51,
+  "speechEnd": 12.338,
+  "text": "E quem aparece antes recebe a primeira mensagem.",
+  "end": 12.484
+ },
+ {
+  "i": 4,
+  "start": 12.484,
+  "speechStart": 12.634,
+  "speechEnd": 16.835,
+  "text": "Na busca local, contam relevância, distância e reputação.",
+  "end": 16.843
+ },
+ {
+  "i": 5,
+  "start": 16.843,
+  "speechStart": 16.993,
+  "speechEnd": 22.143,
+  "text": "Perfil completo, avaliações e uma página clara ajudam sua clínica a ser vista.",
+  "end": 22.457
+ },
+ {
+  "i": 6,
+  "start": 22.457,
+  "speechStart": 22.607,
+  "speechEnd": 25.056,
+  "text": "Quer entender por que ele aparece antes?",
+  "end": 25.096
+ },
+ {
+  "i": 7,
+  "start": 25.096,
+  "speechStart": 25.246,
+  "speechEnd": 27.779,
+  "text": "Diagnóstico gratuito, link na bio.",
+  "end": 29.279
+ }
+]

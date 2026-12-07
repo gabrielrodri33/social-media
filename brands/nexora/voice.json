@@ -1,5 +1,5 @@
 {
-  "voice_id": "cjVigY5qzO86Huf0OWal",
+  "voice_id": "F6z5r8W1ZxTsvUyVlvpG",
   "model_id": "eleven_multilingual_v2",
   "language_code": "pt",
   "voice_settings": {
@@ -10,5 +10,6 @@
   },
   "voice_url": "https://elevenlabs.io/voices/F6z5r8W1ZxTsvUyVlvpG",
   "voice_id_preferida": "F6z5r8W1ZxTsvUyVlvpG",
-  "nota": "Eric (premade) escolhido pelo Gabriel em 2026-11-26. Plano Starter (licença comercial) assinado em 2026-12-07: o que foi gerado antes disso (plano grátis) continua sem licença. Samuel (F6z5r8W1ZxTsvUyVlvpG) era a preferida; agora pode ser usada, se o Gabriel quiser trocar."
+  "nota": "Samuel (F6z5r8W1ZxTsvUyVlvpG) escolhido pelo Gabriel em 2026-12-07 (após comparar com Eric), a partir do lote de reels 12/12–15/01. Plano Starter (licença comercial). Reels até 11/12 ficaram com Eric (cjVigY5qzO86Huf0OWal).",
+  "voice_id_eric": "cjVigY5qzO86Huf0OWal"
 }

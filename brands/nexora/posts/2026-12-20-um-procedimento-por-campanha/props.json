@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "Não anuncie \"a clínica inteira\".",
+      "highlight": "a clínica inteira",
+      "eyebrow": "CAMPANHAS",
+      "photo": "assets/nexora/unsplash/luva-instrumentos.jpg"
+    },
+    {
+      "text": "Quem procura implante quer ler sobre implante.",
+      "highlight": "implante."
+    },
+    {
+      "text": "Um procedimento.",
+      "highlight": "Um procedimento."
+    },
+    {
+      "text": "Uma página.",
+      "highlight": "Uma página."
+    },
+    {
+      "text": "Um próximo passo.",
+      "highlight": "próximo passo.",
+      "sub": "A decisão fica mais fácil."
+    },
+    {
+      "text": "Sua campanha fala de um tratamento ou de tudo?",
+      "highlight": "um tratamento",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

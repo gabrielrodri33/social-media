@@ -1,0 +1,42 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 1.974,
+  "text": "Hoje a agenda pode esperar.",
+  "end": 2.119
+ },
+ {
+  "i": 1,
+  "start": 2.119,
+  "speechStart": 2.269,
+  "speechEnd": 5.288,
+  "text": "Feliz Natal para quem cuida de sorrisos o ano inteiro.",
+  "end": 5.359
+ },
+ {
+  "i": 2,
+  "start": 5.359,
+  "speechStart": 5.509,
+  "speechEnd": 9.584,
+  "text": "Para o dentista, para a recepção, para toda a equipe da clínica.",
+  "end": 9.571
+ },
+ {
+  "i": 3,
+  "start": 9.571,
+  "speechStart": 9.721,
+  "speechEnd": 13.742,
+  "text": "Que o descanso seja tão bom quanto o cuidado que vocês entregam.",
+  "end": 13.993
+ },
+ {
+  "i": 4,
+  "start": 13.993,
+  "speechStart": 14.143,
+  "speechEnd": 16.634,
+  "text": "Feliz Natal, da equipe Nexora.",
+  "end": 18.134
+ }
+]

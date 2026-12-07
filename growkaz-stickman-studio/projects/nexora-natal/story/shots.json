@@ -1,0 +1,106 @@
+{
+ "title": "Natal da equipe",
+ "duration": 16.666,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.149,
+   "line": "Hoje a agenda pode esperar.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.149,
+   "end": 5.389,
+   "line": "Feliz Natal para quem cuida de sorrisos o ano inteiro.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 5.389,
+   "end": 9.601,
+   "line": "Para o dentista, para a recepção, para toda a equipe da clínica.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s04",
+   "start": 9.601,
+   "end": 14.023,
+   "line": "Que o descanso seja tão bom quanto o cuidado que vocês entregam.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s05",
+   "start": 14.023,
+   "end": 16.666,
+   "line": "Feliz Natal, da equipe Nexora.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -18
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 16.666,
+   "mood": "wonder",
+   "intensity": 0.4
+  }
+ ]
+}

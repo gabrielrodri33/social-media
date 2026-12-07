@@ -1,0 +1,319 @@
+{
+ "words": [
+  {
+   "word": "Paciente",
+   "start": 0,
+   "end": 0.517
+  },
+  {
+   "word": "antigo",
+   "start": 0.538,
+   "end": 0.939
+  },
+  {
+   "word": "não",
+   "start": 0.982,
+   "end": 1.097
+  },
+  {
+   "word": "é",
+   "start": 1.14,
+   "end": 1.172
+  },
+  {
+   "word": "paciente",
+   "start": 1.225,
+   "end": 1.636
+  },
+  {
+   "word": "perdido.",
+   "start": 1.689,
+   "end": 2.333
+  },
+  {
+   "word": "Ele",
+   "start": 2.47,
+   "end": 2.638
+  },
+  {
+   "word": "já",
+   "start": 2.67,
+   "end": 2.775
+  },
+  {
+   "word": "conhece",
+   "start": 2.818,
+   "end": 3.187
+  },
+  {
+   "word": "a",
+   "start": 3.208,
+   "end": 3.23
+  },
+  {
+   "word": "clínica,",
+   "start": 3.283,
+   "end": 3.853
+  },
+  {
+   "word": "o",
+   "start": 3.99,
+   "end": 4.032
+  },
+  {
+   "word": "dentista",
+   "start": 4.085,
+   "end": 4.728
+  },
+  {
+   "word": "e",
+   "start": 4.918,
+   "end": 5.024
+  },
+  {
+   "word": "o",
+   "start": 5.066,
+   "end": 5.108
+  },
+  {
+   "word": "caminho",
+   "start": 5.151,
+   "end": 5.562
+  },
+  {
+   "word": "até",
+   "start": 5.594,
+   "end": 5.795
+  },
+  {
+   "word": "a",
+   "start": 5.826,
+   "end": 5.847
+  },
+  {
+   "word": "recepção.",
+   "start": 5.889,
+   "end": 6.628
+  },
+  {
+   "word": "Fez",
+   "start": 6.976,
+   "end": 7.198
+  },
+  {
+   "word": "uma",
+   "start": 7.251,
+   "end": 7.367
+  },
+  {
+   "word": "avaliação,",
+   "start": 7.388,
+   "end": 8.137
+  },
+  {
+   "word": "faltou,",
+   "start": 8.243,
+   "end": 8.94
+  },
+  {
+   "word": "ou",
+   "start": 9.045,
+   "end": 9.14
+  },
+  {
+   "word": "ficou",
+   "start": 9.193,
+   "end": 9.478
+  },
+  {
+   "word": "de",
+   "start": 9.52,
+   "end": 9.573
+  },
+  {
+   "word": "voltar.",
+   "start": 9.615,
+   "end": 10.164
+  },
+  {
+   "word": "E",
+   "start": 10.385,
+   "end": 10.491
+  },
+  {
+   "word": "a",
+   "start": 10.555,
+   "end": 10.575
+  },
+  {
+   "word": "vida",
+   "start": 10.639,
+   "end": 10.892
+  },
+  {
+   "word": "seguiu.",
+   "start": 10.945,
+   "end": 11.441
+  },
+  {
+   "word": "Antes",
+   "start": 11.842,
+   "end": 12.169
+  },
+  {
+   "word": "de",
+   "start": 12.201,
+   "end": 12.244
+  },
+  {
+   "word": "buscar",
+   "start": 12.296,
+   "end": 12.602
+  },
+  {
+   "word": "gente",
+   "start": 12.645,
+   "end": 12.855
+  },
+  {
+   "word": "nova,",
+   "start": 12.908,
+   "end": 13.352
+  },
+  {
+   "word": "olhe",
+   "start": 13.542,
+   "end": 13.785
+  },
+  {
+   "word": "para",
+   "start": 13.826,
+   "end": 14.005
+  },
+  {
+   "word": "quem",
+   "start": 14.08,
+   "end": 14.238
+  },
+  {
+   "word": "já",
+   "start": 14.291,
+   "end": 14.396
+  },
+  {
+   "word": "confiou",
+   "start": 14.449,
+   "end": 14.893
+  },
+  {
+   "word": "em",
+   "start": 14.945,
+   "end": 14.987
+  },
+  {
+   "word": "você.",
+   "start": 15.029,
+   "end": 15.515
+  },
+  {
+   "word": "Uma",
+   "start": 15.864,
+   "end": 16.054
+  },
+  {
+   "word": "mensagem",
+   "start": 16.095,
+   "end": 16.634
+  },
+  {
+   "word": "com",
+   "start": 16.686,
+   "end": 16.803
+  },
+  {
+   "word": "cuidado",
+   "start": 16.845,
+   "end": 17.299
+  },
+  {
+   "word": "pode",
+   "start": 17.352,
+   "end": 17.605
+  },
+  {
+   "word": "reabrir",
+   "start": 17.657,
+   "end": 18.08
+  },
+  {
+   "word": "essa",
+   "start": 18.133,
+   "end": 18.291
+  },
+  {
+   "word": "porta.",
+   "start": 18.344,
+   "end": 18.935
+  },
+  {
+   "word": "Quer",
+   "start": 19.23,
+   "end": 19.42
+  },
+  {
+   "word": "organizar",
+   "start": 19.473,
+   "end": 20.001
+  },
+  {
+   "word": "sua",
+   "start": 20.054,
+   "end": 20.223
+  },
+  {
+   "word": "base",
+   "start": 20.275,
+   "end": 20.518
+  },
+  {
+   "word": "antiga?",
+   "start": 20.539,
+   "end": 21.088
+  },
+  {
+   "word": "Peça",
+   "start": 21.636,
+   "end": 21.932
+  },
+  {
+   "word": "o",
+   "start": 21.985,
+   "end": 22.006
+  },
+  {
+   "word": "diagnóstico",
+   "start": 22.059,
+   "end": 22.703
+  },
+  {
+   "word": "gratuito.",
+   "start": 22.745,
+   "end": 23.431
+  },
+  {
+   "word": "Link",
+   "start": 23.726,
+   "end": 24.012
+  },
+  {
+   "word": "na",
+   "start": 24.095,
+   "end": 24.18
+  },
+  {
+   "word": "bio.",
+   "start": 24.244,
+   "end": 24.74
+  }
+ ]
+}

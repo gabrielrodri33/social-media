@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "text": "Como funciona o diagnóstico gratuito?",
+      "highlight": "diagnóstico gratuito?",
+      "eyebrow": "DIAGNÓSTICO",
+      "photo": "assets/nexora/unsplash/consultorio-monitor.jpg",
+      "focus": "40% 50%"
+    },
+    {
+      "text": "A gente olha Google, Instagram, página e WhatsApp.",
+      "highlight": "Google, Instagram, página e WhatsApp."
+    },
+    {
+      "text": "Anota onde o paciente pode travar.",
+      "highlight": "travar."
+    },
+    {
+      "text": "E explica em linguagem simples.",
+      "highlight": "linguagem simples."
+    },
+    {
+      "text": "Depois, você decide o que fazer.",
+      "highlight": "você decide",
+      "sub": "Sem compromisso."
+    },
+    {
+      "text": "Quer que a gente olhe a sua clínica?",
+      "highlight": "a sua clínica?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

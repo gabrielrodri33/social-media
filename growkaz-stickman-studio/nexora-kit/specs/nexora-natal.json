@@ -1,0 +1,8 @@
+{"music":[{"until":null,"mood":"wonder","intensity":0.4}],
+"shots":[
+{"id":"s01","s":0,"in":{"type":"fade","dur":0.5},"amb":{"name":"roomtone","gain":-28}},
+{"id":"s02","s":1,"in":{"type":"zoom","dur":0.3},"sfx":[{"at":0.2,"name":"shimmer","gain":-17}]},
+{"id":"s03","s":2,"in":{"type":"cut"},"amb":{"name":"roomtone","gain":-28}},
+{"id":"s04","s":3,"in":{"type":"cut"},"amb":{"name":"roomtone","gain":-28}},
+{"id":"s05","s":4,"in":{"type":"fade","dur":0.4},"sfx":[{"at":0.2,"name":"shimmer","gain":-18}]}
+]}

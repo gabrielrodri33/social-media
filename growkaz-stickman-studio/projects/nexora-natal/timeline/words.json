@@ -1,0 +1,225 @@
+{
+ "source": "script:script.json",
+ "words": [
+  {
+   "word": "Hoje",
+   "start": 0.0,
+   "end": 0.285
+  },
+  {
+   "word": "a",
+   "start": 0.444,
+   "end": 0.581
+  },
+  {
+   "word": "agenda",
+   "start": 0.602,
+   "end": 1.055
+  },
+  {
+   "word": "pode",
+   "start": 1.108,
+   "end": 1.351
+  },
+  {
+   "word": "esperar.",
+   "start": 1.372,
+   "end": 1.974
+  },
+  {
+   "word": "Feliz",
+   "start": 2.269,
+   "end": 2.607
+  },
+  {
+   "word": "Natal",
+   "start": 2.66,
+   "end": 2.976
+  },
+  {
+   "word": "para",
+   "start": 3.029,
+   "end": 3.187
+  },
+  {
+   "word": "quem",
+   "start": 3.23,
+   "end": 3.377
+  },
+  {
+   "word": "cuida",
+   "start": 3.462,
+   "end": 3.768
+  },
+  {
+   "word": "de",
+   "start": 3.81,
+   "end": 3.884
+  },
+  {
+   "word": "sorrisos",
+   "start": 3.926,
+   "end": 4.485
+  },
+  {
+   "word": "o",
+   "start": 4.56,
+   "end": 4.581
+  },
+  {
+   "word": "ano",
+   "start": 4.644,
+   "end": 4.749
+  },
+  {
+   "word": "inteiro.",
+   "start": 4.781,
+   "end": 5.288
+  },
+  {
+   "word": "Para",
+   "start": 5.509,
+   "end": 5.71
+  },
+  {
+   "word": "o",
+   "start": 5.731,
+   "end": 5.752
+  },
+  {
+   "word": "dentista,",
+   "start": 5.795,
+   "end": 6.438
+  },
+  {
+   "word": "para",
+   "start": 6.544,
+   "end": 6.745
+  },
+  {
+   "word": "a",
+   "start": 6.765,
+   "end": 6.786
+  },
+  {
+   "word": "recepção,",
+   "start": 6.829,
+   "end": 7.61
+  },
+  {
+   "word": "para",
+   "start": 7.747,
+   "end": 7.958
+  },
+  {
+   "word": "toda",
+   "start": 8.022,
+   "end": 8.327
+  },
+  {
+   "word": "a",
+   "start": 8.348,
+   "end": 8.37
+  },
+  {
+   "word": "equipe",
+   "start": 8.423,
+   "end": 8.824
+  },
+  {
+   "word": "da",
+   "start": 8.845,
+   "end": 8.94
+  },
+  {
+   "word": "clínica.",
+   "start": 8.971,
+   "end": 9.584
+  },
+  {
+   "word": "Que",
+   "start": 9.721,
+   "end": 9.847
+  },
+  {
+   "word": "o",
+   "start": 9.911,
+   "end": 9.964
+  },
+  {
+   "word": "descanso",
+   "start": 10.005,
+   "end": 10.575
+  },
+  {
+   "word": "seja",
+   "start": 10.628,
+   "end": 10.861
+  },
+  {
+   "word": "tão",
+   "start": 10.924,
+   "end": 11.145
+  },
+  {
+   "word": "bom",
+   "start": 11.198,
+   "end": 11.462
+  },
+  {
+   "word": "quanto",
+   "start": 11.758,
+   "end": 12.085
+  },
+  {
+   "word": "o",
+   "start": 12.106,
+   "end": 12.127
+  },
+  {
+   "word": "cuidado",
+   "start": 12.159,
+   "end": 12.645
+  },
+  {
+   "word": "que",
+   "start": 12.686,
+   "end": 12.75
+  },
+  {
+   "word": "vocês",
+   "start": 12.792,
+   "end": 13.077
+  },
+  {
+   "word": "entregam.",
+   "start": 13.13,
+   "end": 13.742
+  },
+  {
+   "word": "Feliz",
+   "start": 14.143,
+   "end": 14.47
+  },
+  {
+   "word": "Natal,",
+   "start": 14.523,
+   "end": 15.114
+  },
+  {
+   "word": "da",
+   "start": 15.22,
+   "end": 15.325
+  },
+  {
+   "word": "equipe",
+   "start": 15.357,
+   "end": 15.768
+  },
+  {
+   "word": "Nexora.",
+   "start": 15.821,
+   "end": 16.634
+  }
+ ]
+}

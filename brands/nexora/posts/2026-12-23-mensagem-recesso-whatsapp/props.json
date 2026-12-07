@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "Vai fechar no recesso?",
+      "highlight": "recesso?",
+      "eyebrow": "RECESSO",
+      "photo": "assets/nexora/unsplash/celular-bokeh.jpg"
+    },
+    {
+      "text": "Deixe uma mensagem automática no WhatsApp.",
+      "highlight": "mensagem automática"
+    },
+    {
+      "text": "Diga até quando a clínica fica fechada.",
+      "highlight": "fechada."
+    },
+    {
+      "text": "O que fazer em caso de urgência.",
+      "highlight": "urgência."
+    },
+    {
+      "text": "E quando a equipe volta a responder.",
+      "highlight": "volta a responder.",
+      "sub": "Quem escreveu sabe que não foi esquecido."
+    },
+    {
+      "text": "Quer revisar o atendimento da sua clínica?",
+      "highlight": "atendimento",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

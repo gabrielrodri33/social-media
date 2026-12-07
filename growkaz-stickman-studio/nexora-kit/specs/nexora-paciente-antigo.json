@@ -1,0 +1,10 @@
+{"music":[{"until":11.8,"mood":"calm","intensity":0.35},{"until":null,"mood":"hopeful","intensity":0.45}],
+"shots":[
+{"id":"s01","s":0,"in":{"type":"fade","dur":0.4},"sfx":[{"at":1.7,"name":"swish","gain":-17}]},
+{"id":"s02","s":1,"in":{"type":"zoom","dur":0.3},"sfx":[{"at":0.8,"name":"pop","gain":-17},{"at":2.0,"name":"pop","gain":-17},{"at":3.2,"name":"pop","gain":-17}],"amb":{"name":"roomtone","gain":-27}},
+{"id":"s03","s":2,"in":{"type":"whip","dur":0.3,"dir":1},"sfx":[{"at":0.3,"name":"blip","gain":-17},{"at":1.3,"name":"blip","gain":-17},{"at":2.2,"name":"blip","gain":-17}]},
+{"id":"s04","s":3,"in":{"type":"cut"},"amb":{"name":"city","gain":-26}},
+{"id":"s05","s":4,"in":{"type":"zoom","dur":0.3},"sfx":[{"at":2.9,"name":"shimmer","gain":-17}]},
+{"id":"s06","s":5,"in":{"type":"cut"},"sfx":[{"at":0.2,"name":"blip","gain":-17}]},
+{"id":"s07","s":6,"in":{"type":"cut"},"sfx":[{"at":0.3,"name":"pop","gain":-16}],"amb":{"name":"roomtone","gain":-27}}
+]}

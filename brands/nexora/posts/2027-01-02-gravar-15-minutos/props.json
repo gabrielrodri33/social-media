@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "text": "3 conteúdos para gravar em 15 minutos.",
+      "highlight": "15 minutos.",
+      "eyebrow": "CONTEÚDO",
+      "photo": "assets/nexora/unsplash/celular-mao.jpg",
+      "focus": "50% 40%"
+    },
+    {
+      "text": "1. A equipe se apresentando.",
+      "highlight": "equipe",
+      "sub": "Só quem autorizar aparecer."
+    },
+    {
+      "text": "2. Um bastidor da rotina.",
+      "highlight": "bastidor",
+      "sub": "Esterilização, recepção, preparo da sala."
+    },
+    {
+      "text": "3. A resposta a uma dúvida frequente.",
+      "highlight": "dúvida frequente."
+    },
+    {
+      "text": "Mostre pessoas e rotina, não procedimentos.",
+      "highlight": "pessoas e rotina,"
+    },
+    {
+      "text": "Salve para gravar esta semana.",
+      "highlight": "Salve",
+      "sub": "Siga a @mkt.nexora."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scenes": [
+    {
+      "text": "Quem busca no Google não está passeando no feed.",
+      "highlight": "não está passeando",
+      "eyebrow": "GOOGLE",
+      "photo": "assets/nexora/unsplash/espelho.jpg"
+    },
+    {
+      "text": "Está tentando resolver um problema.",
+      "highlight": "resolver um problema."
+    },
+    {
+      "text": "Agora.",
+      "highlight": "Agora."
+    },
+    {
+      "text": "Sua clínica precisa aparecer com informação clara.",
+      "highlight": "informação clara."
+    },
+    {
+      "text": "E um caminho curto até a conversa.",
+      "highlight": "caminho curto"
+    },
+    {
+      "text": "Sua clínica aparece nessa busca?",
+      "highlight": "aparece",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

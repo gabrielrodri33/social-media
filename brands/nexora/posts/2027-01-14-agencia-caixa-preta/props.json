@@ -1,0 +1,32 @@
+{
+  "scenes": [
+    {
+      "text": "Sinais de agência caixa-preta:",
+      "highlight": "caixa-preta:",
+      "eyebrow": "SINAIS DE ALERTA",
+      "photo": "assets/nexora/unsplash/espelho-sonda.jpg"
+    },
+    {
+      "text": "Você não tem acesso às contas.",
+      "highlight": "acesso às contas."
+    },
+    {
+      "text": "O relatório é confuso.",
+      "highlight": "confuso."
+    },
+    {
+      "text": "A promessa é boa demais.",
+      "highlight": "boa demais.",
+      "sub": "Ninguém sério garante número de pacientes."
+    },
+    {
+      "text": "Transparência não é favor.",
+      "highlight": "não é favor."
+    },
+    {
+      "text": "Siga para mais dicas assim.",
+      "highlight": "Siga",
+      "sub": "Siga a @mkt.nexora."
+    }
+  ]
+}

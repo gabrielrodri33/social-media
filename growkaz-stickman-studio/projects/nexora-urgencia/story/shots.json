@@ -1,0 +1,178 @@
+{
+ "title": "Urgência no feriado",
+ "duration": 28.787,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.751,
+   "line": "Feriado. Muitos consultórios fechados.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -27
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.751,
+   "end": 4.756,
+   "line": "E, de repente, o dente dói.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "stinger",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s03",
+   "start": 4.756,
+   "end": 8.44,
+   "line": "A primeira coisa que o paciente faz é pegar o celular e procurar.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 2.2,
+     "name": "blip",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 8.44,
+   "end": 12.799,
+   "line": "Ele quer saber quem atende, em que horário, e como falar com alguém.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -17
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -17
+    },
+    {
+     "at": 3.1,
+     "name": "pop",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 12.799,
+   "end": 18.583,
+   "line": "Se o perfil da sua clínica no Google estiver incompleto, ele passa para o próximo.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 4.4,
+     "name": "swish",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 18.583,
+   "end": 23.785,
+   "line": "Horário certo, telefone clicável e avaliações recentes fazem diferença.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 23.785,
+   "end": 28.787,
+   "line": "Quer saber se sua clínica está pronta? Diagnóstico gratuito, link na bio.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -27
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 12.9,
+   "mood": "tension",
+   "intensity": 0.35
+  },
+  {
+   "start": 12.9,
+   "end": 28.787,
+   "mood": "hopeful",
+   "intensity": 0.45
+  }
+ ]
+}

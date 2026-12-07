@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "A recepção não é o problema.",
+      "highlight": "não é o problema.",
+      "eyebrow": "RECEPÇÃO",
+      "photo": "assets/nexora/unsplash/recepcao-moderna.jpg",
+      "focus": "60% 50%"
+    },
+    {
+      "text": "Falta processo.",
+      "highlight": "processo."
+    },
+    {
+      "text": "Mensagens prontas para as dúvidas de sempre.",
+      "highlight": "Mensagens prontas"
+    },
+    {
+      "text": "Um tempo de resposta combinado.",
+      "highlight": "tempo de resposta"
+    },
+    {
+      "text": "E follow-up para quem não respondeu.",
+      "highlight": "follow-up"
+    },
+    {
+      "text": "Quer organizar isso na sua clínica?",
+      "highlight": "organizar",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

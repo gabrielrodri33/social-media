@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 2.175,
+  "text": "Duas clínicas. O mesmo tratamento.",
+  "end": 2.13
+ },
+ {
+  "i": 1,
+  "start": 2.13,
+  "speechStart": 2.28,
+  "speechEnd": 4.781,
+  "text": "A mesma pergunta chega no WhatsApp das duas.",
+  "end": 4.853
+ },
+ {
+  "i": 2,
+  "start": 4.853,
+  "speechStart": 5.003,
+  "speechEnd": 6.955,
+  "text": "Uma responde em poucos minutos.",
+  "end": 7.027
+ },
+ {
+  "i": 3,
+  "start": 7.027,
+  "speechStart": 7.177,
+  "speechEnd": 9.362,
+  "text": "A outra só responde no dia seguinte.",
+  "end": 9.507
+ },
+ {
+  "i": 4,
+  "start": 9.507,
+  "speechStart": 9.657,
+  "speechEnd": 15.104,
+  "text": "Quando a resposta chega, o paciente já marcou a avaliação na primeira. Ele não sumiu.",
+  "end": 15.144
+ },
+ {
+  "i": 5,
+  "start": 15.144,
+  "speechStart": 15.294,
+  "speechEnd": 16.624,
+  "text": "Só cansou de esperar.",
+  "end": 16.875
+ },
+ {
+  "i": 6,
+  "start": 16.875,
+  "speechStart": 17.025,
+  "speechEnd": 19.231,
+  "text": "Responder rápido também é marketing.",
+  "end": 19.429
+ },
+ {
+  "i": 7,
+  "start": 19.429,
+  "speechStart": 19.579,
+  "speechEnd": 21.69,
+  "text": "Quer ver onde sua clínica perde tempo?",
+  "end": 21.888
+ },
+ {
+  "i": 8,
+  "start": 21.888,
+  "speechStart": 22.038,
+  "speechEnd": 25.12,
+  "text": "Peça o diagnóstico gratuito. Link na bio.",
+  "end": 26.62
+ }
+]

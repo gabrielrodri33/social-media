@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 0.792,
+  "text": "Feriado.",
+  "end": 0.864
+ },
+ {
+  "i": 1,
+  "start": 0.864,
+  "speechStart": 1.014,
+  "speechEnd": 2.765,
+  "text": "Muitos consultórios fechados.",
+  "end": 2.721
+ },
+ {
+  "i": 2,
+  "start": 2.721,
+  "speechStart": 2.871,
+  "speechEnd": 4.623,
+  "text": "E, de repente, o dente dói.",
+  "end": 4.726
+ },
+ {
+  "i": 3,
+  "start": 4.726,
+  "speechStart": 4.876,
+  "speechEnd": 8.265,
+  "text": "A primeira coisa que o paciente faz é pegar o celular e procurar.",
+  "end": 8.41
+ },
+ {
+  "i": 4,
+  "start": 8.41,
+  "speechStart": 8.56,
+  "speechEnd": 12.57,
+  "text": "Ele quer saber quem atende, em que horário, e como falar com alguém.",
+  "end": 12.769
+ },
+ {
+  "i": 5,
+  "start": 12.769,
+  "speechStart": 12.919,
+  "speechEnd": 18.154,
+  "text": "Se o perfil da sua clínica no Google estiver incompleto, ele passa para o próximo.",
+  "end": 18.553
+ },
+ {
+  "i": 6,
+  "start": 18.553,
+  "speechStart": 18.703,
+  "speechEnd": 23.557,
+  "text": "Horário certo, telefone clicável e avaliações recentes fazem diferença.",
+  "end": 23.755
+ },
+ {
+  "i": 7,
+  "start": 23.755,
+  "speechStart": 23.905,
+  "speechEnd": 25.995,
+  "text": "Quer saber se sua clínica está pronta?",
+  "end": 26.067
+ },
+ {
+  "i": 8,
+  "start": 26.067,
+  "speechStart": 26.217,
+  "speechEnd": 28.75,
+  "text": "Diagnóstico gratuito, link na bio.",
+  "end": 30.25
+ }
+]

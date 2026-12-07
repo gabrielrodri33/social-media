@@ -1,0 +1,32 @@
+{
+  "scenes": [
+    {
+      "text": "Quando pedir avaliação no Google?",
+      "highlight": "avaliação no Google?",
+      "eyebrow": "AVALIAÇÕES",
+      "photo": "assets/nexora/unsplash/cadeira-laranja.jpg"
+    },
+    {
+      "text": "Logo depois de um bom atendimento.",
+      "highlight": "bom atendimento."
+    },
+    {
+      "text": "Com o link direto, sem o paciente procurar.",
+      "highlight": "link direto"
+    },
+    {
+      "text": "Sem constrangimento e sem oferecer nada em troca.",
+      "highlight": "sem oferecer nada em troca."
+    },
+    {
+      "text": "Pedir para todos, não só para quem elogiou.",
+      "highlight": "para todos"
+    },
+    {
+      "text": "Quer ajuda com o perfil da sua clínica?",
+      "highlight": "perfil",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

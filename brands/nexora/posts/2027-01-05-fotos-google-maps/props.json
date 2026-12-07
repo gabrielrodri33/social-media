@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "As fotos que o paciente olha antes de chamar:",
+      "highlight": "antes de chamar:",
+      "eyebrow": "GOOGLE MAPS",
+      "photo": "assets/nexora/unsplash/consultorio.jpg"
+    },
+    {
+      "text": "A fachada.",
+      "highlight": "fachada.",
+      "sub": "Para achar a clínica na rua."
+    },
+    {
+      "text": "A recepção.",
+      "highlight": "recepção."
+    },
+    {
+      "text": "O consultório.",
+      "highlight": "consultório."
+    },
+    {
+      "text": "A equipe, se ela quiser aparecer.",
+      "highlight": "equipe"
+    },
+    {
+      "text": "Seu perfil mostra isso?",
+      "highlight": "mostra isso?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

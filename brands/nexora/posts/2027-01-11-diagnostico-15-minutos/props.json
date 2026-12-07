@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "text": "Um convite direto:",
+      "highlight": "convite",
+      "eyebrow": "CONVITE",
+      "photo": "assets/nexora/unsplash/cadeira-laranja.jpg",
+      "focus": "40% 50%"
+    },
+    {
+      "text": "Deixa a gente olhar o Google da sua clínica.",
+      "highlight": "Google"
+    },
+    {
+      "text": "A sua página.",
+      "highlight": "página."
+    },
+    {
+      "text": "E o caminho até o WhatsApp.",
+      "highlight": "WhatsApp."
+    },
+    {
+      "text": "Você recebe tudo em linguagem simples.",
+      "highlight": "linguagem simples.",
+      "sub": "Diagnóstico gratuito, sem compromisso."
+    },
+    {
+      "text": "Bora?",
+      "highlight": "Bora?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

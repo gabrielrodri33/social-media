@@ -1,0 +1,329 @@
+{
+ "words": [
+  {
+   "word": "Por",
+   "start": 0,
+   "end": 0.19
+  },
+  {
+   "word": "trás",
+   "start": 0.254,
+   "end": 0.517
+  },
+  {
+   "word": "da",
+   "start": 0.549,
+   "end": 0.612
+  },
+  {
+   "word": "Nexora",
+   "start": 0.665,
+   "end": 1.245
+  },
+  {
+   "word": "tem",
+   "start": 1.309,
+   "end": 1.446
+  },
+  {
+   "word": "gente.",
+   "start": 1.52,
+   "end": 2.005
+  },
+  {
+   "word": "Gente",
+   "start": 2.301,
+   "end": 2.596
+  },
+  {
+   "word": "que",
+   "start": 2.649,
+   "end": 2.723
+  },
+  {
+   "word": "estuda",
+   "start": 2.745,
+   "end": 3.114
+  },
+  {
+   "word": "como",
+   "start": 3.177,
+   "end": 3.441
+  },
+  {
+   "word": "o",
+   "start": 3.483,
+   "end": 3.505
+  },
+  {
+   "word": "paciente",
+   "start": 3.557,
+   "end": 4.085
+  },
+  {
+   "word": "procura",
+   "start": 4.137,
+   "end": 4.528
+  },
+  {
+   "word": "um",
+   "start": 4.56,
+   "end": 4.602
+  },
+  {
+   "word": "dentista.",
+   "start": 4.644,
+   "end": 5.341
+  },
+  {
+   "word": "Que",
+   "start": 5.499,
+   "end": 5.615
+  },
+  {
+   "word": "monta",
+   "start": 5.668,
+   "end": 5.953
+  },
+  {
+   "word": "campanha,",
+   "start": 5.995,
+   "end": 6.617
+  },
+  {
+   "word": "escreve",
+   "start": 6.649,
+   "end": 7.061
+  },
+  {
+   "word": "página",
+   "start": 7.114,
+   "end": 7.642
+  },
+  {
+   "word": "e",
+   "start": 7.779,
+   "end": 7.915
+  },
+  {
+   "word": "olha",
+   "start": 8.022,
+   "end": 8.233
+  },
+  {
+   "word": "o",
+   "start": 8.275,
+   "end": 8.306
+  },
+  {
+   "word": "caminho",
+   "start": 8.348,
+   "end": 8.803
+  },
+  {
+   "word": "até",
+   "start": 8.845,
+   "end": 9.035
+  },
+  {
+   "word": "o",
+   "start": 9.087,
+   "end": 9.108
+  },
+  {
+   "word": "WhatsApp",
+   "start": 9.151,
+   "end": 9.657
+  },
+  {
+   "word": "da",
+   "start": 9.731,
+   "end": 9.795
+  },
+  {
+   "word": "recepção.",
+   "start": 9.826,
+   "end": 10.534
+  },
+  {
+   "word": "E",
+   "start": 10.882,
+   "end": 10.987
+  },
+  {
+   "word": "que",
+   "start": 11.072,
+   "end": 11.135
+  },
+  {
+   "word": "aprendeu",
+   "start": 11.156,
+   "end": 11.568
+  },
+  {
+   "word": "uma",
+   "start": 11.599,
+   "end": 11.747
+  },
+  {
+   "word": "coisa",
+   "start": 11.8,
+   "end": 12.095
+  },
+  {
+   "word": "este",
+   "start": 12.159,
+   "end": 12.391
+  },
+  {
+   "word": "ano:",
+   "start": 12.423,
+   "end": 12.792
+  },
+  {
+   "word": "marketing",
+   "start": 13.193,
+   "end": 13.774
+  },
+  {
+   "word": "para",
+   "start": 13.837,
+   "end": 14.048
+  },
+  {
+   "word": "clínica",
+   "start": 14.101,
+   "end": 14.565
+  },
+  {
+   "word": "não",
+   "start": 14.618,
+   "end": 14.765
+  },
+  {
+   "word": "é",
+   "start": 14.818,
+   "end": 14.85
+  },
+  {
+   "word": "só",
+   "start": 14.913,
+   "end": 15.082
+  },
+  {
+   "word": "anúncio.",
+   "start": 15.125,
+   "end": 15.715
+  },
+  {
+   "word": "É",
+   "start": 15.905,
+   "end": 15.968
+  },
+  {
+   "word": "o",
+   "start": 16.032,
+   "end": 16.064
+  },
+  {
+   "word": "caminho",
+   "start": 16.105,
+   "end": 16.475
+  },
+  {
+   "word": "inteiro",
+   "start": 16.507,
+   "end": 16.971
+  },
+  {
+   "word": "até",
+   "start": 17.077,
+   "end": 17.298
+  },
+  {
+   "word": "a",
+   "start": 17.341,
+   "end": 17.362
+  },
+  {
+   "word": "cadeira.",
+   "start": 17.404,
+   "end": 17.974
+  },
+  {
+   "word": "Obrigado",
+   "start": 18.438,
+   "end": 18.935
+  },
+  {
+   "word": "por",
+   "start": 18.976,
+   "end": 19.082
+  },
+  {
+   "word": "acompanhar",
+   "start": 19.125,
+   "end": 19.546
+  },
+  {
+   "word": "a",
+   "start": 19.599,
+   "end": 19.621
+  },
+  {
+   "word": "gente.",
+   "start": 19.674,
+   "end": 20.19
+  },
+  {
+   "word": "Siga",
+   "start": 20.486,
+   "end": 20.813
+  },
+  {
+   "word": "a",
+   "start": 20.845,
+   "end": 20.866
+  },
+  {
+   "word": "Nexora",
+   "start": 20.908,
+   "end": 21.383
+  },
+  {
+   "word": "para",
+   "start": 21.435,
+   "end": 21.595
+  },
+  {
+   "word": "o",
+   "start": 21.615,
+   "end": 21.636
+  },
+  {
+   "word": "que",
+   "start": 21.678,
+   "end": 21.763
+  },
+  {
+   "word": "vem",
+   "start": 21.826,
+   "end": 21.995
+  },
+  {
+   "word": "no",
+   "start": 22.016,
+   "end": 22.09
+  },
+  {
+   "word": "próximo",
+   "start": 22.133,
+   "end": 22.555
+  },
+  {
+   "word": "ano.",
+   "start": 22.586,
+   "end": 23.093
+  }
+ ]
+}

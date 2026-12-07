@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "Faça um teste de 10 segundos.",
+      "highlight": "10 segundos.",
+      "eyebrow": "TESTE RÁPIDO",
+      "photo": "assets/nexora/unsplash/celular-mao.jpg",
+      "focus": "50% 55%"
+    },
+    {
+      "text": "Abra o link da bio da sua clínica.",
+      "highlight": "link da bio"
+    },
+    {
+      "text": "Como se fosse um paciente.",
+      "highlight": "paciente."
+    },
+    {
+      "text": "Dá para agendar sem pensar?",
+      "highlight": "sem pensar?"
+    },
+    {
+      "text": "Se precisou procurar, o paciente também precisa.",
+      "highlight": "também precisa."
+    },
+    {
+      "text": "Quer uma segunda opinião?",
+      "highlight": "segunda opinião?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "Meta para 2027:",
+      "highlight": "2027:",
+      "eyebrow": "2027",
+      "photo": "assets/nexora/unsplash/sala-espera-azul.jpg"
+    },
+    {
+      "text": "Não só \"atender mais\".",
+      "highlight": "atender mais"
+    },
+    {
+      "text": "Agenda previsível.",
+      "highlight": "previsível."
+    },
+    {
+      "text": "Atendimento rápido.",
+      "highlight": "rápido."
+    },
+    {
+      "text": "Números claros todo mês.",
+      "highlight": "claros",
+      "sub": "Meta boa vira processo."
+    },
+    {
+      "text": "Qual é a meta da sua clínica?",
+      "highlight": "da sua clínica?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

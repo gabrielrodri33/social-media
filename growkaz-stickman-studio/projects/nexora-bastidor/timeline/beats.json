@@ -1,0 +1,66 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 2.005,
+  "text": "Por trás da Nexora tem gente.",
+  "end": 2.151
+ },
+ {
+  "i": 1,
+  "start": 2.151,
+  "speechStart": 2.301,
+  "speechEnd": 5.341,
+  "text": "Gente que estuda como o paciente procura um dentista.",
+  "end": 5.349
+ },
+ {
+  "i": 2,
+  "start": 5.349,
+  "speechStart": 5.499,
+  "speechEnd": 10.534,
+  "text": "Que monta campanha, escreve página e olha o caminho até o WhatsApp da recepção.",
+  "end": 10.732
+ },
+ {
+  "i": 3,
+  "start": 10.732,
+  "speechStart": 10.882,
+  "speechEnd": 12.792,
+  "text": "E que aprendeu uma coisa este ano:",
+  "end": 13.043
+ },
+ {
+  "i": 4,
+  "start": 13.043,
+  "speechStart": 13.193,
+  "speechEnd": 15.715,
+  "text": "marketing para clínica não é só anúncio.",
+  "end": 15.755
+ },
+ {
+  "i": 5,
+  "start": 15.755,
+  "speechStart": 15.905,
+  "speechEnd": 17.974,
+  "text": "É o caminho inteiro até a cadeira.",
+  "end": 18.288
+ },
+ {
+  "i": 6,
+  "start": 18.288,
+  "speechStart": 18.438,
+  "speechEnd": 20.19,
+  "text": "Obrigado por acompanhar a gente.",
+  "end": 20.336
+ },
+ {
+  "i": 7,
+  "start": 20.336,
+  "speechStart": 20.486,
+  "speechEnd": 23.093,
+  "text": "Siga a Nexora para o que vem no próximo ano.",
+  "end": 24.593
+ }
+]

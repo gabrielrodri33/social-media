@@ -2,7 +2,7 @@
 """Empacota um post renderizado no padrão do PADRAO-ENTREGA.md.
 Uso: python3 scripts/pacote-drive.py brands/<marca>/posts/<slug> [--final]
 Gera <post>/render/drive/ com: 01.jpg | 01.jpg,02.jpg… | 01.mp4 + capa.jpg (1080x1920), 01-story.png, LEGENDA.txt.
-Sem --final, todo arquivo leva o prefixo RASCUNHO-. Reel acima de 3 MB ganha cópia recomprimida (limite do upload por aqui)."""
+Sem --final, todo arquivo leva o prefixo RASCUNHO-. Reel acima de ~10 MB ganha cópia recomprimida na MESMA resolução (limite do upload por aqui = 10 MB)."""
 import sys, re, glob, os, shutil, subprocess, pathlib
 from PIL import Image
 
@@ -17,6 +17,7 @@ assert tipo in ('reel', 'imagem', 'carrossel'), tipo
 data, hora = fm['date'], fm.get('hora') or '18:00'
 render = post / 'render'; out = render / 'drive'; shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
 slug = post.name
+LIMITE = 9_500_000
 
 def jpg(src, dst, size=None):
     im = Image.open(src).convert('RGB')
@@ -25,9 +26,13 @@ def jpg(src, dst, size=None):
 
 if tipo == 'reel':
     mp4 = render / f'{slug}.mp4'; dst = out / f'{pre}01.mp4'
-    if mp4.stat().st_size > 3_000_000:
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(mp4), '-vf', 'scale=720:1280', '-c:v', 'libx264', '-crf', '28', '-preset', 'slow',
-                        '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', str(dst)], check=True)
+    # Limite do upload por referência daqui: 10 MB. Mantém a resolução (1440p mínimo, Gabriel 2026-12-03); só sobe o CRF até caber.
+    if mp4.stat().st_size > LIMITE:
+        for crf in (22, 24, 26, 28, 30):
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(mp4), '-c:v', 'libx264', '-crf', str(crf), '-preset', 'medium', '-pix_fmt', 'yuv420p',
+                            '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', str(dst)], check=True)
+            if dst.stat().st_size <= LIMITE: break
+        assert dst.stat().st_size <= LIMITE, f'{dst} acima de 10 MB mesmo com CRF 30'
     else: shutil.copy(mp4, dst)
     jpg(render / f'{slug}-capa.png', out / f'{pre}capa.jpg', (1080, 1920))
 elif tipo == 'imagem':

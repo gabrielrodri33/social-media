@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "text": "Começar agora ou esperar fevereiro?",
+      "highlight": "esperar fevereiro?",
+      "eyebrow": "PLANEJAMENTO",
+      "photo": "assets/nexora/unsplash/calendario-mesa.jpg",
+      "focus": "60% 50%"
+    },
+    {
+      "text": "Página, campanha e atendimento levam tempo para ajustar.",
+      "highlight": "levam tempo"
+    },
+    {
+      "text": "Quem começa antes ajusta antes.",
+      "highlight": "ajusta antes."
+    },
+    {
+      "text": "E não fica correndo atrás da agenda depois.",
+      "highlight": "correndo atrás"
+    },
+    {
+      "text": "O primeiro passo é o diagnóstico.",
+      "highlight": "diagnóstico.",
+      "sub": "Gratuito."
+    },
+    {
+      "text": "Vamos começar?",
+      "highlight": "começar?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

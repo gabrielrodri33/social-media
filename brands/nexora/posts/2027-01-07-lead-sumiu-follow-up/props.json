@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "text": "Respondeu e sumiu?",
+      "highlight": "sumiu?",
+      "eyebrow": "FOLLOW-UP",
+      "photo": "assets/nexora/unsplash/celular-bokeh.jpg",
+      "focus": "50% 40%"
+    },
+    {
+      "text": "No mesmo dia: tire a dúvida que ficou.",
+      "highlight": "No mesmo dia:"
+    },
+    {
+      "text": "No dia seguinte: ofereça um horário.",
+      "highlight": "No dia seguinte:"
+    },
+    {
+      "text": "Alguns dias depois: deixe a porta aberta.",
+      "highlight": "Alguns dias depois:"
+    },
+    {
+      "text": "Cada mensagem diferente da anterior.",
+      "highlight": "diferente",
+      "sub": "Lembrete, não cobrança."
+    },
+    {
+      "text": "Sua recepção faz follow-up?",
+      "highlight": "follow-up?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

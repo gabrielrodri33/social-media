@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "Falta não é só um horário vazio.",
+      "highlight": "horário vazio.",
+      "eyebrow": "FALTAS",
+      "photo": "assets/nexora/unsplash/cadeira-claraboia.jpg"
+    },
+    {
+      "text": "É equipe esperando.",
+      "highlight": "equipe"
+    },
+    {
+      "text": "Sala parada.",
+      "highlight": "parada."
+    },
+    {
+      "text": "Equipamento desligado.",
+      "highlight": "desligado."
+    },
+    {
+      "text": "Confirmação e lembrete também são marketing.",
+      "highlight": "também são marketing.",
+      "sub": "Um dia antes e na manhã da consulta."
+    },
+    {
+      "text": "Quer revisar como sua clínica confirma consultas?",
+      "highlight": "confirma consultas?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

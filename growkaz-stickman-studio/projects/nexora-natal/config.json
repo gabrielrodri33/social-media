@@ -1,0 +1,23 @@
+{
+ "title": "Natal da equipe",
+ "aspect": "9:16",
+ "resolution": "1440p",
+ "fps": 24,
+ "style": "nexora",
+ "voiceover": "input/voiceover.mp3",
+ "script": "input/script.json",
+ "duration": 16.666,
+ "captions": true,
+ "bars": null,
+ "fadeIn": 0.5,
+ "fadeOut": 0.8,
+ "music": {
+  "enabled": true,
+  "gainDb": -23
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -14
+ },
+ "loudness": -14
+}

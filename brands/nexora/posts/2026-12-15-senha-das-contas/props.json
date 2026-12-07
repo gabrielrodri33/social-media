@@ -1,0 +1,32 @@
+{
+  "scenes": [
+    {
+      "text": "Você tem acesso às contas da sua clínica?",
+      "highlight": "acesso às contas",
+      "eyebrow": "SUAS CONTAS",
+      "photo": "assets/nexora/unsplash/contrato-assinatura.jpg"
+    },
+    {
+      "text": "Conta de anúncios.",
+      "highlight": "anúncios."
+    },
+    {
+      "text": "Perfil no Google.",
+      "highlight": "Google."
+    },
+    {
+      "text": "Instagram.",
+      "highlight": "Instagram."
+    },
+    {
+      "text": "Tudo isso precisa estar no nome da clínica.",
+      "highlight": "no nome da clínica.",
+      "sub": "A agência recebe acesso. A dona da conta é você."
+    },
+    {
+      "text": "Mais dicas assim toda semana.",
+      "highlight": "toda semana.",
+      "sub": "Siga a @mkt.nexora."
+    }
+  ]
+}

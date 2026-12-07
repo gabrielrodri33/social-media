@@ -1,0 +1,32 @@
+{
+  "scenes": [
+    {
+      "text": "O anúncio traz o clique.",
+      "highlight": "o clique.",
+      "eyebrow": "DO CLIQUE À CONVERSA",
+      "photo": "assets/nexora/unsplash/celular-preto.jpg"
+    },
+    {
+      "text": "Mas clique não é paciente.",
+      "highlight": "não é paciente."
+    },
+    {
+      "text": "A página explica.",
+      "highlight": "explica."
+    },
+    {
+      "text": "A mensagem pronta facilita.",
+      "highlight": "facilita."
+    },
+    {
+      "text": "A resposta rápida transforma em conversa.",
+      "highlight": "em conversa."
+    },
+    {
+      "text": "Onde o clique trava na sua clínica?",
+      "highlight": "trava",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

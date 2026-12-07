@@ -1,0 +1,58 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 2.333,
+  "text": "Paciente antigo não é paciente perdido.",
+  "end": 2.32
+ },
+ {
+  "i": 1,
+  "start": 2.32,
+  "speechStart": 2.47,
+  "speechEnd": 6.628,
+  "text": "Ele já conhece a clínica, o dentista e o caminho até a recepção.",
+  "end": 6.826
+ },
+ {
+  "i": 2,
+  "start": 6.826,
+  "speechStart": 6.976,
+  "speechEnd": 11.441,
+  "text": "Fez uma avaliação, faltou, ou ficou de voltar. E a vida seguiu.",
+  "end": 11.692
+ },
+ {
+  "i": 3,
+  "start": 11.692,
+  "speechStart": 11.842,
+  "speechEnd": 15.515,
+  "text": "Antes de buscar gente nova, olhe para quem já confiou em você.",
+  "end": 15.714
+ },
+ {
+  "i": 4,
+  "start": 15.714,
+  "speechStart": 15.864,
+  "speechEnd": 18.935,
+  "text": "Uma mensagem com cuidado pode reabrir essa porta.",
+  "end": 19.08
+ },
+ {
+  "i": 5,
+  "start": 19.08,
+  "speechStart": 19.23,
+  "speechEnd": 21.088,
+  "text": "Quer organizar sua base antiga?",
+  "end": 21.486
+ },
+ {
+  "i": 6,
+  "start": 21.486,
+  "speechStart": 21.636,
+  "speechEnd": 24.74,
+  "text": "Peça o diagnóstico gratuito. Link na bio.",
+  "end": 26.24
+ }
+]

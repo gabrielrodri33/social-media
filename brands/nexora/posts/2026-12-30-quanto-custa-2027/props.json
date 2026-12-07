@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "\"Quanto custa?\"",
+      "highlight": "Quanto custa?",
+      "eyebrow": "ATENDIMENTO",
+      "photo": "assets/nexora/unsplash/recepcao-moderna.jpg"
+    },
+    {
+      "text": "Responder só o número costuma encerrar a conversa.",
+      "highlight": "encerrar a conversa."
+    },
+    {
+      "text": "Explique o que muda o valor.",
+      "highlight": "o que muda o valor."
+    },
+    {
+      "text": "Mostre que tudo começa na avaliação.",
+      "highlight": "na avaliação."
+    },
+    {
+      "text": "E ofereça o próximo passo.",
+      "highlight": "próximo passo.",
+      "sub": "Um horário, não um ponto final."
+    },
+    {
+      "text": "Como sua recepção responde hoje?",
+      "highlight": "responde hoje?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

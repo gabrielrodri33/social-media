@@ -1,0 +1,11 @@
+{"music":[{"until":9.5,"mood":"tension","intensity":0.3},{"until":null,"mood":"hopeful","intensity":0.45}],
+"shots":[
+{"id":"s01","s":0,"scene":"duas clínicas iguais","in":{"type":"fade","dur":0.4},"sfx":[{"at":0.1,"name":"pop","gain":-17},{"at":0.45,"name":"pop","gain":-17}]},
+{"id":"s02","s":2,"scene":"paciente manda a mesma pergunta para A e B","in":{"type":"zoom","dur":0.3},"sfx":[{"at":0.5,"name":"blip","gain":-17}],"amb":{"name":"roomtone","gain":-28}},
+{"id":"s03","s":3,"scene":"clínica A responde rápido","in":{"type":"whip","dur":0.3,"dir":1},"sfx":[{"at":0.8,"name":"ding","gain":-16}],"amb":{"name":"roomtone","gain":-27}},
+{"id":"s04","s":4,"scene":"clínica B vazia, anoitece","in":{"type":"whip","dur":0.3,"dir":-1},"sfx":[{"at":0.3,"name":"phonebuzz","gain":-20},{"at":0.6,"name":"clock","gain":-20}]},
+{"id":"s05","s":5,"scene":"resposta de B chega tarde; avaliação marcada em A","in":{"type":"cut"},"sfx":[{"at":2.6,"name":"stinger","gain":-17}]},
+{"id":"s06","s":6,"scene":"não sumiu, cansou de esperar","in":{"type":"cut"},"amb":{"name":"roomtone","gain":-28}},
+{"id":"s07","s":8,"scene":"responder rápido é marketing","in":{"type":"zoom","dur":0.3},"sfx":[{"at":1.5,"name":"shimmer","gain":-17}]},
+{"id":"s08","s":9,"scene":"encerramento CTA","in":{"type":"cut"},"sfx":[{"at":0.3,"name":"pop","gain":-16}],"amb":{"name":"roomtone","gain":-27}}
+]}

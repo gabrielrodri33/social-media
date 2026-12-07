@@ -1,0 +1,355 @@
+{
+ "source": "script:script.json",
+ "words": [
+  {
+   "word": "Primeiro",
+   "start": 0.0,
+   "end": 0.359
+  },
+  {
+   "word": "tempo:",
+   "start": 0.412,
+   "end": 0.865
+  },
+  {
+   "word": "o",
+   "start": 0.929,
+   "end": 0.982
+  },
+  {
+   "word": "paciente",
+   "start": 1.035,
+   "end": 1.446
+  },
+  {
+   "word": "pergunta",
+   "start": 1.488,
+   "end": 1.836
+  },
+  {
+   "word": "o",
+   "start": 1.857,
+   "end": 1.879
+  },
+  {
+   "word": "preço.",
+   "start": 1.932,
+   "end": 2.47
+  },
+  {
+   "word": "A",
+   "start": 2.765,
+   "end": 2.828
+  },
+  {
+   "word": "recepção",
+   "start": 2.892,
+   "end": 3.356
+  },
+  {
+   "word": "responde,",
+   "start": 3.388,
+   "end": 4.095
+  },
+  {
+   "word": "e",
+   "start": 4.316,
+   "end": 4.433
+  },
+  {
+   "word": "ele",
+   "start": 4.465,
+   "end": 4.602
+  },
+  {
+   "word": "some.",
+   "start": 4.655,
+   "end": 5.14
+  },
+  {
+   "word": "Segundo",
+   "start": 5.33,
+   "end": 5.731
+  },
+  {
+   "word": "tempo:",
+   "start": 5.784,
+   "end": 6.291
+  },
+  {
+   "word": "silêncio.",
+   "start": 6.481,
+   "end": 7.166
+  },
+  {
+   "word": "A",
+   "start": 7.272,
+   "end": 7.335
+  },
+  {
+   "word": "clínica",
+   "start": 7.399,
+   "end": 7.768
+  },
+  {
+   "word": "acha",
+   "start": 7.821,
+   "end": 8.0
+  },
+  {
+   "word": "que",
+   "start": 8.043,
+   "end": 8.116
+  },
+  {
+   "word": "perdeu.",
+   "start": 8.159,
+   "end": 8.634
+  },
+  {
+   "word": "Terceiro",
+   "start": 8.855,
+   "end": 9.256
+  },
+  {
+   "word": "tempo:",
+   "start": 9.298,
+   "end": 9.763
+  },
+  {
+   "word": "uma",
+   "start": 9.953,
+   "end": 10.101
+  },
+  {
+   "word": "mensagem",
+   "start": 10.143,
+   "end": 10.586
+  },
+  {
+   "word": "curta,",
+   "start": 10.639,
+   "end": 11.082
+  },
+  {
+   "word": "sem",
+   "start": 11.241,
+   "end": 11.42
+  },
+  {
+   "word": "cobrança.",
+   "start": 11.462,
+   "end": 12.127
+  },
+  {
+   "word": "Ainda",
+   "start": 12.423,
+   "end": 12.686
+  },
+  {
+   "word": "tem",
+   "start": 12.729,
+   "end": 12.835
+  },
+  {
+   "word": "interesse",
+   "start": 12.876,
+   "end": 13.341
+  },
+  {
+   "word": "na",
+   "start": 13.373,
+   "end": 13.425
+  },
+  {
+   "word": "avaliação?",
+   "start": 13.446,
+   "end": 14.175
+  },
+  {
+   "word": "Separei",
+   "start": 14.523,
+   "end": 14.945
+  },
+  {
+   "word": "dois",
+   "start": 14.998,
+   "end": 15.219
+  },
+  {
+   "word": "horários",
+   "start": 15.262,
+   "end": 15.631
+  },
+  {
+   "word": "pra",
+   "start": 15.695,
+   "end": 15.789
+  },
+  {
+   "word": "você.",
+   "start": 15.832,
+   "end": 16.306
+  },
+  {
+   "word": "E",
+   "start": 16.602,
+   "end": 16.707
+  },
+  {
+   "word": "a",
+   "start": 16.75,
+   "end": 16.771
+  },
+  {
+   "word": "conversa",
+   "start": 16.814,
+   "end": 17.183
+  },
+  {
+   "word": "volta.",
+   "start": 17.235,
+   "end": 17.742
+  },
+  {
+   "word": "Muita",
+   "start": 18.037,
+   "end": 18.312
+  },
+  {
+   "word": "gente",
+   "start": 18.365,
+   "end": 18.586
+  },
+  {
+   "word": "não",
+   "start": 18.628,
+   "end": 18.724
+  },
+  {
+   "word": "sumiu.",
+   "start": 18.765,
+   "end": 19.209
+  },
+  {
+   "word": "Só",
+   "start": 19.505,
+   "end": 19.674
+  },
+  {
+   "word": "se",
+   "start": 19.726,
+   "end": 19.8
+  },
+  {
+   "word": "distraiu.",
+   "start": 19.853,
+   "end": 20.475
+  },
+  {
+   "word": "Follow-up",
+   "start": 20.94,
+   "end": 21.405
+  },
+  {
+   "word": "no",
+   "start": 21.478,
+   "end": 21.542
+  },
+  {
+   "word": "tempo",
+   "start": 21.595,
+   "end": 21.826
+  },
+  {
+   "word": "certo",
+   "start": 21.858,
+   "end": 22.217
+  },
+  {
+   "word": "traz",
+   "start": 22.27,
+   "end": 22.481
+  },
+  {
+   "word": "a",
+   "start": 22.534,
+   "end": 22.555
+  },
+  {
+   "word": "conversa",
+   "start": 22.597,
+   "end": 22.956
+  },
+  {
+   "word": "de",
+   "start": 22.998,
+   "end": 23.062
+  },
+  {
+   "word": "volta.",
+   "start": 23.115,
+   "end": 23.61
+  },
+  {
+   "word": "Quer",
+   "start": 23.905,
+   "end": 24.065
+  },
+  {
+   "word": "montar",
+   "start": 24.117,
+   "end": 24.381
+  },
+  {
+   "word": "esse",
+   "start": 24.434,
+   "end": 24.55
+  },
+  {
+   "word": "processo",
+   "start": 24.592,
+   "end": 25.056
+  },
+  {
+   "word": "na",
+   "start": 25.098,
+   "end": 25.151
+  },
+  {
+   "word": "sua",
+   "start": 25.194,
+   "end": 25.341
+  },
+  {
+   "word": "clínica?",
+   "start": 25.373,
+   "end": 25.911
+  },
+  {
+   "word": "Diagnóstico",
+   "start": 26.133,
+   "end": 26.766
+  },
+  {
+   "word": "gratuito,",
+   "start": 26.808,
+   "end": 27.421
+  },
+  {
+   "word": "link",
+   "start": 27.557,
+   "end": 27.769
+  },
+  {
+   "word": "na",
+   "start": 27.843,
+   "end": 27.927
+  },
+  {
+   "word": "bio.",
+   "start": 27.98,
+   "end": 28.497
+  }
+ ]
+}

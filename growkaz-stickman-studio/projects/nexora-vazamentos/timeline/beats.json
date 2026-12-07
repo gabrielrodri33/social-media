@@ -1,0 +1,58 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 1.731,
+  "text": "Agenda de janeiro vazia?",
+  "end": 2.045
+ },
+ {
+  "i": 1,
+  "start": 2.045,
+  "speechStart": 2.195,
+  "speechEnd": 5.52,
+  "text": "Antes de investir mais, procure três vazamentos. Um:",
+  "end": 5.528
+ },
+ {
+  "i": 2,
+  "start": 5.528,
+  "speechStart": 5.678,
+  "speechEnd": 9.584,
+  "text": "o paciente procura e não encontra sua clínica no Google. Dois:",
+  "end": 9.624
+ },
+ {
+  "i": 3,
+  "start": 9.624,
+  "speechStart": 9.774,
+  "speechEnd": 14.428,
+  "text": "ele encontra, manda mensagem e demora para receber resposta. Três:",
+  "end": 14.384
+ },
+ {
+  "i": 4,
+  "start": 14.384,
+  "speechStart": 14.534,
+  "speechEnd": 18.618,
+  "text": "ele pede informação, não marca, e ninguém volta a falar com ele.",
+  "end": 18.721
+ },
+ {
+  "i": 5,
+  "start": 18.721,
+  "speechStart": 18.871,
+  "speechEnd": 23.441,
+  "text": "Fechar esses vazamentos vem antes de comprar mais clique. Quer achar os seus?",
+  "end": 23.481
+ },
+ {
+  "i": 6,
+  "start": 23.481,
+  "speechStart": 23.631,
+  "speechEnd": 26.639,
+  "text": "Peça o diagnóstico gratuito. Link na bio.",
+  "end": 28.139
+ }
+]

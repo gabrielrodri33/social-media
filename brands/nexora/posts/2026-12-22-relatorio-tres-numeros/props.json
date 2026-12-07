@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "text": "3 números que o dono da clínica precisa entender.",
+      "highlight": "3 números",
+      "eyebrow": "RELATÓRIO",
+      "photo": "assets/nexora/unsplash/caderno-anotacoes.jpg",
+      "focus": "50% 60%"
+    },
+    {
+      "text": "1. Quantas conversas o anúncio trouxe.",
+      "highlight": "conversas"
+    },
+    {
+      "text": "2. Quantas viraram avaliação agendada.",
+      "highlight": "avaliação agendada."
+    },
+    {
+      "text": "3. Quantos pacientes compareceram.",
+      "highlight": "compareceram."
+    },
+    {
+      "text": "Sem caixa-preta.",
+      "highlight": "caixa-preta.",
+      "sub": "Se travou, dá para ver onde."
+    },
+    {
+      "text": "Seu relatório mostra isso?",
+      "highlight": "mostra isso?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

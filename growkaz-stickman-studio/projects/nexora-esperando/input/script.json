@@ -1,0 +1,319 @@
+{
+ "words": [
+  {
+   "word": "Duas",
+   "start": 0,
+   "end": 0.285
+  },
+  {
+   "word": "clínicas.",
+   "start": 0.338,
+   "end": 1.003
+  },
+  {
+   "word": "O",
+   "start": 1.055,
+   "end": 1.119
+  },
+  {
+   "word": "mesmo",
+   "start": 1.193,
+   "end": 1.456
+  },
+  {
+   "word": "tratamento.",
+   "start": 1.488,
+   "end": 2.175
+  },
+  {
+   "word": "A",
+   "start": 2.28,
+   "end": 2.343
+  },
+  {
+   "word": "mesma",
+   "start": 2.417,
+   "end": 2.713
+  },
+  {
+   "word": "pergunta",
+   "start": 2.755,
+   "end": 3.198
+  },
+  {
+   "word": "chega",
+   "start": 3.23,
+   "end": 3.473
+  },
+  {
+   "word": "no",
+   "start": 3.515,
+   "end": 3.567
+  },
+  {
+   "word": "WhatsApp",
+   "start": 3.599,
+   "end": 4.053
+  },
+  {
+   "word": "das",
+   "start": 4.116,
+   "end": 4.254
+  },
+  {
+   "word": "duas.",
+   "start": 4.316,
+   "end": 4.781
+  },
+  {
+   "word": "Uma",
+   "start": 5.003,
+   "end": 5.214
+  },
+  {
+   "word": "responde",
+   "start": 5.256,
+   "end": 5.774
+  },
+  {
+   "word": "em",
+   "start": 5.795,
+   "end": 5.9
+  },
+  {
+   "word": "poucos",
+   "start": 6.005,
+   "end": 6.322
+  },
+  {
+   "word": "minutos.",
+   "start": 6.375,
+   "end": 6.955
+  },
+  {
+   "word": "A",
+   "start": 7.177,
+   "end": 7.24
+  },
+  {
+   "word": "outra",
+   "start": 7.346,
+   "end": 7.62
+  },
+  {
+   "word": "só",
+   "start": 7.663,
+   "end": 7.779
+  },
+  {
+   "word": "responde",
+   "start": 7.821,
+   "end": 8.338
+  },
+  {
+   "word": "no",
+   "start": 8.391,
+   "end": 8.475
+  },
+  {
+   "word": "dia",
+   "start": 8.528,
+   "end": 8.686
+  },
+  {
+   "word": "seguinte.",
+   "start": 8.728,
+   "end": 9.362
+  },
+  {
+   "word": "Quando",
+   "start": 9.657,
+   "end": 9.911
+  },
+  {
+   "word": "a",
+   "start": 9.932,
+   "end": 9.953
+  },
+  {
+   "word": "resposta",
+   "start": 9.985,
+   "end": 10.428
+  },
+  {
+   "word": "chega,",
+   "start": 10.47,
+   "end": 10.924
+  },
+  {
+   "word": "o",
+   "start": 11.061,
+   "end": 11.125
+  },
+  {
+   "word": "paciente",
+   "start": 11.177,
+   "end": 11.695
+  },
+  {
+   "word": "já",
+   "start": 11.736,
+   "end": 11.821
+  },
+  {
+   "word": "marcou",
+   "start": 11.874,
+   "end": 12.244
+  },
+  {
+   "word": "a",
+   "start": 12.296,
+   "end": 12.327
+  },
+  {
+   "word": "avaliação",
+   "start": 12.391,
+   "end": 13.025
+  },
+  {
+   "word": "na",
+   "start": 13.056,
+   "end": 13.13
+  },
+  {
+   "word": "primeira.",
+   "start": 13.172,
+   "end": 13.763
+  },
+  {
+   "word": "Ele",
+   "start": 14.165,
+   "end": 14.385
+  },
+  {
+   "word": "não",
+   "start": 14.449,
+   "end": 14.576
+  },
+  {
+   "word": "sumiu.",
+   "start": 14.629,
+   "end": 15.104
+  },
+  {
+   "word": "Só",
+   "start": 15.294,
+   "end": 15.463
+  },
+  {
+   "word": "cansou",
+   "start": 15.515,
+   "end": 15.875
+  },
+  {
+   "word": "de",
+   "start": 15.927,
+   "end": 15.98
+  },
+  {
+   "word": "esperar.",
+   "start": 16.001,
+   "end": 16.624
+  },
+  {
+   "word": "Responder",
+   "start": 17.025,
+   "end": 17.468
+  },
+  {
+   "word": "rápido",
+   "start": 17.521,
+   "end": 17.88
+  },
+  {
+   "word": "também",
+   "start": 17.943,
+   "end": 18.27
+  },
+  {
+   "word": "é",
+   "start": 18.345,
+   "end": 18.418
+  },
+  {
+   "word": "marketing.",
+   "start": 18.524,
+   "end": 19.231
+  },
+  {
+   "word": "Quer",
+   "start": 19.579,
+   "end": 19.737
+  },
+  {
+   "word": "ver",
+   "start": 19.822,
+   "end": 19.991
+  },
+  {
+   "word": "onde",
+   "start": 20.054,
+   "end": 20.213
+  },
+  {
+   "word": "sua",
+   "start": 20.265,
+   "end": 20.465
+  },
+  {
+   "word": "clínica",
+   "start": 20.497,
+   "end": 20.845
+  },
+  {
+   "word": "perde",
+   "start": 20.888,
+   "end": 21.131
+  },
+  {
+   "word": "tempo?",
+   "start": 21.184,
+   "end": 21.69
+  },
+  {
+   "word": "Peça",
+   "start": 22.038,
+   "end": 22.418
+  },
+  {
+   "word": "o",
+   "start": 22.471,
+   "end": 22.503
+  },
+  {
+   "word": "diagnóstico",
+   "start": 22.566,
+   "end": 23.146
+  },
+  {
+   "word": "gratuito.",
+   "start": 23.189,
+   "end": 23.885
+  },
+  {
+   "word": "Link",
+   "start": 24.107,
+   "end": 24.392
+  },
+  {
+   "word": "na",
+   "start": 24.465,
+   "end": 24.54
+  },
+  {
+   "word": "bio.",
+   "start": 24.593,
+   "end": 25.12
+  }
+ ]
+}

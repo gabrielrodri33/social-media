@@ -1,0 +1,32 @@
+{
+  "scenes": [
+    {
+      "text": "Relatório não é print bonito.",
+      "highlight": "print bonito.",
+      "eyebrow": "RELATÓRIO",
+      "photo": "assets/nexora/unsplash/consultorio-monitor.jpg"
+    },
+    {
+      "text": "Curtida e alcance, sozinhos, não dizem muito.",
+      "highlight": "não dizem muito."
+    },
+    {
+      "text": "A pergunta é outra:",
+      "highlight": "outra:"
+    },
+    {
+      "text": "O que esse número muda no mês que vem?",
+      "highlight": "no mês que vem?"
+    },
+    {
+      "text": "Número bom é o que ajuda a decidir.",
+      "highlight": "ajuda a decidir."
+    },
+    {
+      "text": "Quer um relatório que você entende?",
+      "highlight": "você entende?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

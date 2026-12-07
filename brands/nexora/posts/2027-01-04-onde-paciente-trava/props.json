@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "Ele buscou no Google.",
+      "highlight": "buscou",
+      "eyebrow": "CAMINHO DO PACIENTE",
+      "photo": "assets/nexora/unsplash/celular-preto.jpg",
+      "focus": "50% 35%"
+    },
+    {
+      "text": "Clicou na sua clínica.",
+      "highlight": "Clicou"
+    },
+    {
+      "text": "Chamou no WhatsApp.",
+      "highlight": "Chamou"
+    },
+    {
+      "text": "E ficou esperando.",
+      "highlight": "esperando."
+    },
+    {
+      "text": "Enquanto isso, outra clínica respondeu.",
+      "highlight": "outra clínica respondeu."
+    },
+    {
+      "text": "Onde o paciente trava na sua clínica?",
+      "highlight": "trava",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

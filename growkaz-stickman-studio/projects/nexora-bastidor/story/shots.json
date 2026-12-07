@@ -1,0 +1,162 @@
+{
+ "title": "Bastidor de fim de ano",
+ "duration": 23.118,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.181,
+   "line": "Por trás da Nexora tem gente.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.181,
+   "end": 5.379,
+   "line": "Gente que estuda como o paciente procura um dentista.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "blip",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 5.379,
+   "end": 10.762,
+   "line": "Que monta campanha, escreve página e olha o caminho até o WhatsApp da recepção.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -17
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -17
+    },
+    {
+     "at": 3.5,
+     "name": "pop",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 10.762,
+   "end": 15.785,
+   "line": "E que aprendeu uma coisa este ano: marketing para clínica não é só anúncio.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 4.0,
+     "name": "swish",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 15.785,
+   "end": 18.318,
+   "line": "É o caminho inteiro até a cadeira.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "shimmer",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 18.318,
+   "end": 20.366,
+   "line": "Obrigado por acompanhar a gente.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "applause",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 20.366,
+   "end": 23.118,
+   "line": "Siga a Nexora para o que vem no próximo ano.",
+   "scene": "",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 23.118,
+   "mood": "hopeful",
+   "intensity": 0.45
+  }
+ ]
+}

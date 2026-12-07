@@ -1,0 +1,32 @@
+{
+  "scenes": [
+    {
+      "text": "Janeiro não começa em janeiro.",
+      "highlight": "em janeiro.",
+      "eyebrow": "PLANEJAMENTO",
+      "photo": "assets/nexora/unsplash/calendario-mesa.jpg"
+    },
+    {
+      "text": "A campanha precisa estar pronta.",
+      "highlight": "campanha"
+    },
+    {
+      "text": "A página, revisada.",
+      "highlight": "página"
+    },
+    {
+      "text": "O atendimento, combinado.",
+      "highlight": "atendimento"
+    },
+    {
+      "text": "Quem prepara agora não começa o ano correndo.",
+      "highlight": "prepara agora"
+    },
+    {
+      "text": "Vamos olhar a estrutura da sua clínica?",
+      "highlight": "estrutura",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

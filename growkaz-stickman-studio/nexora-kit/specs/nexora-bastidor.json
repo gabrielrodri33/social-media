@@ -1,0 +1,10 @@
+{"music":[{"until":null,"mood":"hopeful","intensity":0.45}],
+"shots":[
+{"id":"s01","s":0,"in":{"type":"fade","dur":0.4},"sfx":[{"at":1.4,"name":"pop","gain":-17}]},
+{"id":"s02","s":1,"in":{"type":"zoom","dur":0.3},"sfx":[{"at":1.6,"name":"blip","gain":-18}]},
+{"id":"s03","s":2,"in":{"type":"whip","dur":0.3,"dir":1},"sfx":[{"at":0.5,"name":"pop","gain":-17},{"at":1.6,"name":"pop","gain":-17},{"at":3.5,"name":"pop","gain":-17}]},
+{"id":"s04","s":3,"in":{"type":"zoom","dur":0.3},"sfx":[{"at":4.0,"name":"swish","gain":-17}]},
+{"id":"s05","s":4,"in":{"type":"cut"},"sfx":[{"at":1.6,"name":"shimmer","gain":-17}]},
+{"id":"s06","s":5,"in":{"type":"cut"},"sfx":[{"at":0.3,"name":"applause","gain":-24}]},
+{"id":"s07","s":6,"in":{"type":"cut"},"sfx":[{"at":0.3,"name":"pop","gain":-16}]}
+]}

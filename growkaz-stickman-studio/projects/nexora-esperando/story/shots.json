@@ -1,0 +1,199 @@
+{
+ "title": "Paciente esperando resposta",
+ "duration": 25.156,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.16,
+   "line": "Duas clínicas. O mesmo tratamento.",
+   "scene": "duas clínicas iguais",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -17
+    },
+    {
+     "at": 0.45,
+     "name": "pop",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.16,
+   "end": 4.883,
+   "line": "A mesma pergunta chega no WhatsApp das duas.",
+   "scene": "paciente manda a mesma pergunta para A e B",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -17
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s03",
+   "start": 4.883,
+   "end": 7.057,
+   "line": "Uma responde em poucos minutos.",
+   "scene": "clínica A responde rápido",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -27
+   }
+  },
+  {
+   "id": "s04",
+   "start": 7.057,
+   "end": 9.537,
+   "line": "A outra só responde no dia seguinte.",
+   "scene": "clínica B vazia, anoitece",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": -1
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "phonebuzz",
+     "gain": -20
+    },
+    {
+     "at": 0.6,
+     "name": "clock",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 9.537,
+   "end": 14.045,
+   "line": "Quando a resposta chega, o paciente já marcou a avaliação na primeira.",
+   "scene": "resposta de B chega tarde; avaliação marcada em A",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "stinger",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 14.045,
+   "end": 16.905,
+   "line": "Ele não sumiu. Só cansou de esperar.",
+   "scene": "não sumiu, cansou de esperar",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s07",
+   "start": 16.905,
+   "end": 19.459,
+   "line": "Responder rápido também é marketing.",
+   "scene": "responder rápido é marketing",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "zoom",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 1.5,
+     "name": "shimmer",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 19.459,
+   "end": 25.156,
+   "line": "Quer ver onde sua clínica perde tempo? Peça o diagnóstico gratuito. Link na bio.",
+   "scene": "encerramento CTA",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -27
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 9.5,
+   "mood": "tension",
+   "intensity": 0.3
+  },
+  {
+   "start": 9.5,
+   "end": 25.156,
+   "mood": "hopeful",
+   "intensity": 0.45
+  }
+ ]
+}

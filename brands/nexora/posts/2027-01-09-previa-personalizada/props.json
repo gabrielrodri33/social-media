@@ -1,0 +1,32 @@
+{
+  "scenes": [
+    {
+      "text": "Bastidor: antes de fechar, uma prévia.",
+      "highlight": "uma prévia.",
+      "eyebrow": "BASTIDOR",
+      "photo": "assets/nexora/unsplash/consultorio-roxo.jpg"
+    },
+    {
+      "text": "A gente monta um rascunho da página da clínica.",
+      "highlight": "rascunho da página"
+    },
+    {
+      "text": "Com o tratamento que ela quer divulgar.",
+      "highlight": "tratamento"
+    },
+    {
+      "text": "O dentista enxerga antes de decidir.",
+      "highlight": "enxerga antes de decidir."
+    },
+    {
+      "text": "Sem surpresa depois.",
+      "highlight": "Sem surpresa"
+    },
+    {
+      "text": "Quer ver uma prévia da sua?",
+      "highlight": "prévia da sua?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

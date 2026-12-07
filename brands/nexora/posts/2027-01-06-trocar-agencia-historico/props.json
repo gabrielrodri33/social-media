@@ -1,0 +1,32 @@
+{
+  "scenes": [
+    {
+      "text": "Vai trocar de agência?",
+      "highlight": "trocar de agência?",
+      "eyebrow": "SUAS CONTAS",
+      "photo": "assets/nexora/unsplash/contrato-assinatura.jpg",
+      "focus": "40% 50%"
+    },
+    {
+      "text": "Não comece do zero.",
+      "highlight": "do zero."
+    },
+    {
+      "text": "As contas de anúncio ficam com a clínica.",
+      "highlight": "contas de anúncio"
+    },
+    {
+      "text": "Os públicos e o histórico também.",
+      "highlight": "histórico"
+    },
+    {
+      "text": "E os relatórios antigos.",
+      "highlight": "relatórios antigos."
+    },
+    {
+      "text": "Mais dicas para donos de clínica.",
+      "highlight": "donos de clínica.",
+      "sub": "Siga a @mkt.nexora."
+    }
+  ]
+}

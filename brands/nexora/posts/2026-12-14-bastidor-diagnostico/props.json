@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "Antes de propor qualquer campanha, a gente olha.",
+      "highlight": "a gente olha.",
+      "eyebrow": "BASTIDOR",
+      "photo": "assets/nexora/unsplash/caderno-anotacoes.jpg"
+    },
+    {
+      "text": "1. Como a clínica aparece no Google.",
+      "highlight": "Google."
+    },
+    {
+      "text": "2. O que o Instagram mostra para quem chega.",
+      "highlight": "Instagram"
+    },
+    {
+      "text": "3. O caminho até o WhatsApp.",
+      "highlight": "WhatsApp.",
+      "sub": "Quantos toques até a conversa começar."
+    },
+    {
+      "text": "Só depois disso falamos de anúncio.",
+      "highlight": "Só depois"
+    },
+    {
+      "text": "Quer esse olhar na sua clínica?",
+      "highlight": "na sua clínica?",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}

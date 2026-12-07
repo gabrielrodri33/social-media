@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "text": "Seu horário de Natal pode estar errado no Google.",
+      "highlight": "errado no Google.",
+      "eyebrow": "GOOGLE",
+      "photo": "assets/nexora/unsplash/celular-mao.jpg"
+    },
+    {
+      "text": "O paciente vê \"aberto\" e liga.",
+      "highlight": "liga."
+    },
+    {
+      "text": "Ninguém atende.",
+      "highlight": "Ninguém atende."
+    },
+    {
+      "text": "No perfil da clínica, abra \"Horário de funcionamento\".",
+      "highlight": "Horário de funcionamento",
+      "sub": "Use os horários especiais para os feriados."
+    },
+    {
+      "text": "Leva poucos minutos.",
+      "highlight": "poucos minutos."
+    },
+    {
+      "text": "Quer que a gente olhe o perfil da sua clínica?",
+      "highlight": "olhe o perfil",
+      "sub": "Link na bio.",
+      "button": "Chame no WhatsApp"
+    }
+  ]
+}
