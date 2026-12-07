@@ -102,21 +102,21 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | nexora/2027-01-13-busca-local-fatores | `1o_GsbtmDrUknusb5JDq9NHkOyG8tGZ29` (final, aprovado 2026-12-07, lote 12/12–15/01) |
 | nexora/2027-01-14-perguntas-para-agencia | `1TNcO7Fa_qswwd7IFVtG2IK_gKEdNFRD-` (final, aprovado 2026-12-07, lote 12/12–15/01) |
 | nexora/2027-01-15-primeiros-30-dias | `1h9xdSsOUDuz8Z1xWfnfaD4EWAYdUccEJ` (final, aprovado 2026-12-07, lote 12/12–15/01) |
-| nexora/2026-12-12-paciente-esperando-resposta | `17fY1GWMhV9QxOOYEMX-G9R7EHxF01XTE` (final, aprovado 2026-12-07, reels 12/12–15/01; capa e legenda; MP4 pendente (8,0 MB)) |
+| nexora/2026-12-12-paciente-esperando-resposta | `17fY1GWMhV9QxOOYEMX-G9R7EHxF01XTE` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-13-horario-natal-google | `1YyD7klua--FwDNMi03NZfLIKH8S_GLKv` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-14-bastidor-diagnostico | `148_OCSPXeCYJiWn3ebuDxpKn6i4FNHJt` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-15-senha-das-contas | `1wG2vf0m7BjSHMcogmZfB0CV-xrbU6Qk0` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-16-falta-custa-cadeira | `1tIPDtyuyMhK-81MeGBvyA3f2DCtiE1gV` (final, aprovado 2026-12-07, reels 12/12–15/01) |
-| nexora/2026-12-17-lead-sumiu-tres-tempos | `1enBwu4dEA-etKJqNnK7JwYCGDAOMwice` (final, aprovado 2026-12-07, reels 12/12–15/01; vazia: MP4 pendente (8,2 MB)) |
+| nexora/2026-12-17-lead-sumiu-tres-tempos | `1enBwu4dEA-etKJqNnK7JwYCGDAOMwice` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-18-janeiro-comeca-agora | `1mMSgfIMLhinFQNT0R3CJcl4q3qU-pGeU` (final, aprovado 2026-12-07, reels 12/12–15/01) |
-| nexora/2026-12-19-paciente-antigo | `1EVQfa0xHcno5k5WwymNUV20kWCOzRhyH` (final, aprovado 2026-12-07, reels 12/12–15/01; vazia: MP4 pendente (9,3 MB)) |
+| nexora/2026-12-19-paciente-antigo | `1EVQfa0xHcno5k5WwymNUV20kWCOzRhyH` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-20-um-procedimento-por-campanha | `1gW5k8LcrdQumgJDgsKQ2G7aH7tS3ZVnN` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-21-relatorio-nao-e-print | `1vq2k3tsjhYP_qNBBOnGUkMNq18vz8UMc` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-22-relatorio-tres-numeros | `1z_FeaEKs23ub6FafJveFx2kym1X30Zfd` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-23-mensagem-recesso-whatsapp | `1ieCbqFT7iAJnOzwEzQVa3TXl2NTks15C` (final, aprovado 2026-12-07, reels 12/12–15/01) |
-| nexora/2026-12-24-bastidor-fim-de-ano | `1KWCGg4BpVxzcXlBn8z7IOdNyROq3OVDr` (final, aprovado 2026-12-07, reels 12/12–15/01; vazia: MP4 pendente (8,9 MB)) |
+| nexora/2026-12-24-bastidor-fim-de-ano | `1KWCGg4BpVxzcXlBn8z7IOdNyROq3OVDr` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-25-natal-equipe | `1ZvUkn9OUScSkI-yAtjuqmHyxIdAJnicH` (final, aprovado 2026-12-07, reels 12/12–15/01) |
-| nexora/2026-12-26-urgencia-feriado | `1pcc2STNY5NIV3-JvjdXgTyFKQryid8cz` (final, aprovado 2026-12-07, reels 12/12–15/01; vazia: MP4 pendente (9,0 MB)) |
+| nexora/2026-12-26-urgencia-feriado | `1pcc2STNY5NIV3-JvjdXgTyFKQryid8cz` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-27-momento-pedir-avaliacao | `1Dd7hl4az64uPohRNC6A_X51vULX_FaoC` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-28-clique-vira-conversa | `1vJ8AVC6Ojk-KTUWBRnI0QgF7T7sI545v` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2026-12-29-convite-diagnostico-bastidor | `16R1FBGOZvCdl39iOPObz_lF0IlHSOoRT` (final, aprovado 2026-12-07, reels 12/12–15/01) |
@@ -134,7 +134,7 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | nexora/2027-01-10-recepcao-processo | `1a2tg-_RrC5ATj1drgPjfIidG4x7rJt3D` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2027-01-11-diagnostico-15-minutos | `1pyC_9_e4_GjTDIunkHk2JoCyorsItBeA` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2027-01-12-teste-link-bio | `19MUcYSdeWbr_wAYhNgQZzflUFD4Ls55H` (final, aprovado 2026-12-07, reels 12/12–15/01) |
-| nexora/2027-01-13-concorrente-aparece-antes | `1nNT6Pktv7qKcXTz2vQtFyWPORMqXiPej` (final, aprovado 2026-12-07, reels 12/12–15/01; vazia: MP4 pendente (8,8 MB)) |
+| nexora/2027-01-13-concorrente-aparece-antes | `1nNT6Pktv7qKcXTz2vQtFyWPORMqXiPej` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2027-01-14-agencia-caixa-preta | `1KJlQsM6ZzNt9gAlSbxf0TFFN62E8xk8n` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | nexora/2027-01-15-comecar-agora | `1yPah7UfVljISSyVKBG6_oh8DcWqsUroF` (final, aprovado 2026-12-07, reels 12/12–15/01) |
 | lelayer3d/2026-11-30-conjunto-natal-carrossel | `18t12FsNwEflV9_TNjM8pj6Dy_amECTru` |

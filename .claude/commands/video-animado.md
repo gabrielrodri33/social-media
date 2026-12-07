@@ -49,7 +49,9 @@ cd .. && scripts/animacao-finalizar.sh <slug> <segundo-em-que-entra-o-logo>
 ```
 - Conferir: frames do final (ffmpeg, 1 por cena), duração, `-14 LUFS`, e **ouvir o equilíbrio voz × trilha × efeitos**.
 - Mandar o `-final.mp4` ao Gabriel. Drive (`DRIVE.md`): pasta `Posts/AAAA-MM-DD-<slug>/`, arquivo `RASCUNHO-…`.
-  Acima de ~3 MB o upload por aqui falha: perguntar se manda o `-drive.mp4` (recomprimido) ou se ele sobe o original.
+  Entrega no padrão: copiar o final para `render/<slug>.mp4`, extrair a capa e rodar `scripts/pacote-drive.py <post> [--final]`.
+  O upload pelo conector aceita ~7,5 MB por arquivo; acima de 7,3 MB o `pacote-drive.py` recomprime sozinho
+  (2 passes, mesma resolução, áudio copiado). Decisão do Gabriel em 2026-12-07: recomprimir, sem perguntar de novo.
 - Atualizar `brands/<marca>/STATUS.md` e `DRIVE.md`. Commit sem `build/` e `out/` (já no .gitignore).
 
 ## Pendências que valem para todo vídeo narrado

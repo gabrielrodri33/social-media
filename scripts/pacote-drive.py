@@ -17,7 +17,7 @@ assert tipo in ('reel', 'imagem', 'carrossel'), tipo
 data, hora = fm['date'], fm.get('hora') or '18:00'
 render = post / 'render'; out = render / 'drive'; shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
 slug = post.name
-LIMITE = 9_500_000
+LIMITE = 7_300_000  # upload por referência pelo conector do Drive: ~7,5 MB de arquivo por chamada (10 MB com base64), medido em 2026-12-07
 
 def jpg(src, dst, size=None):
     im = Image.open(src).convert('RGB')
@@ -26,13 +26,20 @@ def jpg(src, dst, size=None):
 
 if tipo == 'reel':
     mp4 = render / f'{slug}.mp4'; dst = out / f'{pre}01.mp4'
-    # Limite do upload por referência daqui: 10 MB. Mantém a resolução (1440p mínimo, Gabriel 2026-12-03); só sobe o CRF até caber.
+    # Acima do limite: 2 passes do x264 mirando ~7,05 MB, mesma resolução (1440p mínimo, Gabriel 2026-12-03), áudio copiado
+    # (mantém o −14 LUFS). Animação GrowKaz de 8–9 MB ficou com SSIM ≈ 0,997 contra o original (2026-12-07).
     if mp4.stat().st_size > LIMITE:
-        for crf in (22, 24, 26, 28, 30):
-            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(mp4), '-c:v', 'libx264', '-crf', str(crf), '-preset', 'medium', '-pix_fmt', 'yuv420p',
-                            '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', str(dst)], check=True)
-            if dst.stat().st_size <= LIMITE: break
-        assert dst.stat().st_size <= LIMITE, f'{dst} acima de 10 MB mesmo com CRF 30'
+        import tempfile
+        pr = lambda *a: subprocess.run(['ffprobe', '-v', 'error', *a, '-of', 'csv=p=0', str(mp4)], capture_output=True, text=True, check=True).stdout.strip()
+        dur = float(pr('-show_entries', 'format=duration'))
+        abr = int(pr('-select_streams', 'a', '-show_entries', 'stream=bit_rate') or 160000)
+        vk = int((7.05e6 * 8 / dur - abr) / 1000) - 15
+        with tempfile.TemporaryDirectory() as tmp:
+            log = str(pathlib.Path(tmp) / 'x264')
+            base = ['ffmpeg', '-v', 'error', '-y', '-i', str(mp4), '-c:v', 'libx264', '-preset', 'slow', '-b:v', f'{vk}k', '-passlogfile', log]
+            subprocess.run(base + ['-pass', '1', '-an', '-f', 'mp4', '/dev/null'], check=True)
+            subprocess.run(base + ['-pass', '2', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', str(dst)], check=True)
+        assert dst.stat().st_size <= LIMITE, f'{dst} acima de {LIMITE} bytes mesmo com 2 passes'
     else: shutil.copy(mp4, dst)
     jpg(render / f'{slug}-capa.png', out / f'{pre}capa.jpg', (1080, 1920))
 elif tipo == 'imagem':
