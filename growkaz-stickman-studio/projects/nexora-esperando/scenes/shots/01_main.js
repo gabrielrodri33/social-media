@@ -63,7 +63,7 @@ registerShot('s03', { draw(g, t, info) {
   stepBadge(g, 'CLÍNICA A', fadeIn(t, 0.05));
   typing(g, 140, E.H * 0.3, t, t < tR + 0.4 ? pop(t, 0.1) : 0);
   bubble(g, 210, E.H * 0.3, E.W - 300, ['Oi! Temos sim. Quinta de', 'manhã ou sexta à tarde?'], true, pop(t, tR + 0.4));
-  const c = fadeIn(t, tR + 0.9); if (c > 0) { clockIcon(g, E.W / 2 - 200, E.H * 0.47, 60, ui.good, t * 3); text(g, 'POUCOS MINUTOS', E.W / 2 + 50, E.H * 0.47 + 4, { size: 54, color: ui.good, font: FONTS.ui, weight: 900, spacing: 2, alpha: c }); }
+  const c = fadeIn(t, tR + 0.9); if (c > 0) { clockIcon(g, E.W / 2 - 320, E.H * 0.235, 46, ui.good, t * 3); text(g, 'POUCOS MINUTOS', E.W / 2 + 40, E.H * 0.235 + 4, { size: 50, color: ui.good, font: FONTS.ui, weight: 900, spacing: 2, alpha: c }); }
   FX.dust(g, t, { count: 22, color: '#dff6ff', a: 0.22 });
 } });
 
