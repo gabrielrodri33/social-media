@@ -1,11 +1,11 @@
 {
  "title": "Concorrente aparece antes",
- "duration": 27.82,
+ "duration": 29.205,
  "shots": [
   {
    "id": "s01",
    "start": 0.0,
-   "end": 2.845,
+   "end": 2.55,
    "line": "Seu concorrente pode não ser melhor que você.",
    "scene": "",
    "set": null,
@@ -24,8 +24,8 @@
   },
   {
    "id": "s02",
-   "start": 2.845,
-   "end": 5.336,
+   "start": 2.55,
+   "end": 5.242,
    "line": "A diferença pode estar em outro lugar.",
    "scene": "",
    "set": null,
@@ -43,9 +43,9 @@
   },
   {
    "id": "s03",
-   "start": 5.336,
-   "end": 9.39,
-   "line": "Quando o paciente procura dentista perto de mim, ele aparece antes.",
+   "start": 5.242,
+   "end": 9.97,
+   "line": "Quando o paciente procura \"dentista perto de mim\", o concorrente aparece antes.",
    "scene": "",
    "set": null,
    "bars": null,
@@ -67,9 +67,9 @@
   },
   {
    "id": "s04",
-   "start": 9.39,
-   "end": 12.514,
-   "line": "E quem aparece antes recebe a primeira mensagem.",
+   "start": 9.97,
+   "end": 13.569,
+   "line": "E quem aparece antes costuma receber a primeira mensagem.",
    "scene": "",
    "set": null,
    "bars": null,
@@ -86,9 +86,9 @@
   },
   {
    "id": "s05",
-   "start": 12.514,
-   "end": 16.873,
-   "line": "Na busca local, contam relevância, distância e reputação.",
+   "start": 13.569,
+   "end": 17.516,
+   "line": "Na busca local, contam relevância, distância e destaque.",
    "scene": "",
    "set": null,
    "bars": null,
@@ -116,9 +116,9 @@
   },
   {
    "id": "s06",
-   "start": 16.873,
-   "end": 22.487,
-   "line": "Perfil completo, avaliações e uma página clara ajudam sua clínica a ser vista.",
+   "start": 17.516,
+   "end": 24.124,
+   "line": "Perfil completo e avaliações ajudam sua clínica a ser vista, e uma página clara ajuda a ser escolhida.",
    "scene": "",
    "set": null,
    "bars": null,
@@ -135,8 +135,8 @@
   },
   {
    "id": "s07",
-   "start": 22.487,
-   "end": 27.82,
+   "start": 24.124,
+   "end": 29.205,
    "line": "Quer entender por que ele aparece antes? Diagnóstico gratuito, link na bio.",
    "scene": "",
    "set": null,
@@ -166,7 +166,7 @@
   },
   {
    "start": 12.6,
-   "end": 27.82,
+   "end": 29.205,
    "mood": "hopeful",
    "intensity": 0.45
   }

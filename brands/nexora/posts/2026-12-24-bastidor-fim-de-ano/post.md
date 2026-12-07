@@ -18,7 +18,7 @@ Reel animado narrado (/video-animado), bonecos estilo nexora, 9:16 1440p. Projet
 (final em `out/nexora-bastidor-final.mp4`; cenas compartilhadas em `growkaz-stickman-studio/nexora-kit/`).
 
 ## Copy da arte
-Legendas da narração + textos: equipe em boneco (genérica) "POR TRÁS DA NEXORA TEM GENTE" · "ESTUDA COMO O PACIENTE PROCURA" (celular "dentista perto de mim") · CAMPANHA / PÁGINA / WHATSAPP · "O QUE A GENTE APRENDEU" / card de anúncio riscado "NÃO É SÓ ANÚNCIO" · caminho ANÚNCIO → PÁGINA → WHATSAPP → CADEIRA ("O CAMINHO INTEIRO") · "OBRIGADO POR ACOMPANHAR A GENTE" · final "SIGA A @MKT.NEXORA" / "O PRÓXIMO ANO VEM AÍ" + logo.
+Legendas da narração + textos: equipe em boneco (genérica) "POR TRÁS DA NEXORA TEM GENTE" · "ESTUDA COMO O PACIENTE PROCURA" (celular "dentista perto de mim") · CAMPANHA / PÁGINA / WHATSAPP · "O QUE A GENTE APRENDEU" / card de anúncio ("Patrocinado / Anúncio") riscado "NÃO É SÓ ANÚNCIO" · caminho ANÚNCIO → PÁGINA → WHATSAPP → CADEIRA ("O CAMINHO INTEIRO") · "OBRIGADO POR ACOMPANHAR A GENTE" · final "SIGA A @MKT.NEXORA" / "O PRÓXIMO ANO VEM AÍ" + logo.
 
 ## Legenda
 Por trás da Nexora tem gente. 💙

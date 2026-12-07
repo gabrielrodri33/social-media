@@ -3,64 +3,64 @@
   "i": 0,
   "start": 0.0,
   "speechStart": 0.0,
-  "speechEnd": 2.565,
+  "speechEnd": 2.512,
   "text": "Seu concorrente pode não ser melhor que você.",
-  "end": 2.815
+  "end": 2.52
  },
  {
   "i": 1,
-  "start": 2.815,
-  "speechStart": 2.965,
-  "speechEnd": 5.108,
+  "start": 2.52,
+  "speechStart": 2.67,
+  "speechEnd": 5.014,
   "text": "A diferença pode estar em outro lugar.",
-  "end": 5.306
+  "end": 5.212
  },
  {
   "i": 2,
-  "start": 5.306,
-  "speechStart": 5.456,
-  "speechEnd": 9.256,
-  "text": "Quando o paciente procura dentista perto de mim, ele aparece antes.",
-  "end": 9.36
+  "start": 5.212,
+  "speechStart": 5.362,
+  "speechEnd": 9.932,
+  "text": "Quando o paciente procura \"dentista perto de mim\", o concorrente aparece antes.",
+  "end": 9.94
  },
  {
   "i": 3,
-  "start": 9.36,
-  "speechStart": 9.51,
-  "speechEnd": 12.338,
-  "text": "E quem aparece antes recebe a primeira mensagem.",
-  "end": 12.484
+  "start": 9.94,
+  "speechStart": 10.09,
+  "speechEnd": 13.499,
+  "text": "E quem aparece antes costuma receber a primeira mensagem.",
+  "end": 13.539
  },
  {
   "i": 4,
-  "start": 12.484,
-  "speechStart": 12.634,
-  "speechEnd": 16.835,
-  "text": "Na busca local, contam relevância, distância e reputação.",
-  "end": 16.843
+  "start": 13.539,
+  "speechStart": 13.689,
+  "speechEnd": 17.341,
+  "text": "Na busca local, contam relevância, distância e destaque.",
+  "end": 17.486
  },
  {
   "i": 5,
-  "start": 16.843,
-  "speechStart": 16.993,
-  "speechEnd": 22.143,
-  "text": "Perfil completo, avaliações e uma página clara ajudam sua clínica a ser vista.",
-  "end": 22.457
+  "start": 17.486,
+  "speechStart": 17.636,
+  "speechEnd": 23.948,
+  "text": "Perfil completo e avaliações ajudam sua clínica a ser vista, e uma página clara ajuda a ser escolhida.",
+  "end": 24.094
  },
  {
   "i": 6,
-  "start": 22.457,
-  "speechStart": 22.607,
-  "speechEnd": 25.056,
+  "start": 24.094,
+  "speechStart": 24.244,
+  "speechEnd": 26.523,
   "text": "Quer entender por que ele aparece antes?",
-  "end": 25.096
+  "end": 26.669
  },
  {
   "i": 7,
-  "start": 25.096,
-  "speechStart": 25.246,
-  "speechEnd": 27.779,
+  "start": 26.669,
+  "speechStart": 26.819,
+  "speechEnd": 29.173,
   "text": "Diagnóstico gratuito, link na bio.",
-  "end": 29.279
+  "end": 30.673
  }
 ]

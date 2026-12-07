@@ -13,22 +13,22 @@ published_url:
 ---
 
 ## Objetivo
-Bastidor: uma prévia de página personalizada ajuda o dentista a enxergar antes de decidir.
+Bastidor: antes de qualquer proposta, o diagnóstico gratuito mostra o ponto de partida da clínica. (Reescrito em 2026-12-07: a "prévia de página" não tem confirmação do Gabriel; ver STATUS.)
 
 ## Copy da arte
-1. Bastidor: antes de fechar, uma prévia.
-2. A gente monta um rascunho da página da clínica.
-3. Com o tratamento que ela quer divulgar.
-4. O dentista enxerga antes de decidir.
-5. Sem surpresa depois.
-6. Quer ver uma prévia da sua? (Link na bio.) [botão: Chame no WhatsApp]
+1. Bastidor: antes de qualquer proposta, um diagnóstico.
+2. A gente olha como a clínica aparece hoje.
+3. Perfil no Google, Instagram e concorrência no bairro.
+4. O dentista enxerga o ponto de partida.
+5. Sem compromisso.
+6. Quer o diagnóstico da sua? (Link na bio.) [botão: Chame no WhatsApp]
 
 ## Legenda
-Bastidor: antes de fechar, uma prévia. 🖥️
+Bastidor: antes de qualquer proposta, um diagnóstico. 🖥️
 
-A gente monta um rascunho da página da clínica, com o tratamento que ela quer divulgar. Assim o dentista enxerga antes de decidir. Sem surpresa depois.
+A gente olha como a clínica aparece hoje: perfil no Google, Instagram e concorrência no bairro. Assim o dentista enxerga o ponto de partida antes de decidir, sem compromisso.
 
-Quer ver uma prévia da sua? Chame no WhatsApp, link na bio.
+Quer o diagnóstico gratuito da sua clínica? Chame no WhatsApp, link na bio.
 
 ## Hashtags
 #marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica

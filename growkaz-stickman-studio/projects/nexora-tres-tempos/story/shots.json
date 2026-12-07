@@ -1,11 +1,11 @@
 {
  "title": "Lead sumiu em três tempos",
- "duration": 28.526,
+ "duration": 29.414,
  "shots": [
   {
    "id": "s01",
    "start": 0.0,
-   "end": 2.645,
+   "end": 3.025,
    "line": "Primeiro tempo: o paciente pergunta o preço.",
    "scene": "",
    "set": null,
@@ -28,8 +28,8 @@
   },
   {
    "id": "s02",
-   "start": 2.645,
-   "end": 5.21,
+   "start": 3.025,
+   "end": 5.178,
    "line": "A recepção responde, e ele some.",
    "scene": "",
    "set": null,
@@ -52,8 +52,8 @@
   },
   {
    "id": "s03",
-   "start": 5.21,
-   "end": 8.735,
+   "start": 5.178,
+   "end": 9.095,
    "line": "Segundo tempo: silêncio. A clínica acha que perdeu.",
    "scene": "",
    "set": null,
@@ -73,8 +73,8 @@
   },
   {
    "id": "s04",
-   "start": 8.735,
-   "end": 12.303,
+   "start": 9.095,
+   "end": 12.493,
    "line": "Terceiro tempo: uma mensagem curta, sem cobrança.",
    "scene": "",
    "set": null,
@@ -103,8 +103,8 @@
   },
   {
    "id": "s05",
-   "start": 12.303,
-   "end": 16.482,
+   "start": 12.493,
+   "end": 16.535,
    "line": "Ainda tem interesse na avaliação? Separei dois horários pra você.",
    "scene": "",
    "set": null,
@@ -128,8 +128,8 @@
   },
   {
    "id": "s06",
-   "start": 16.482,
-   "end": 17.917,
+   "start": 16.535,
+   "end": 17.875,
    "line": "E a conversa volta.",
    "scene": "",
    "set": null,
@@ -147,8 +147,8 @@
   },
   {
    "id": "s07",
-   "start": 17.917,
-   "end": 20.82,
+   "start": 17.875,
+   "end": 20.725,
    "line": "Muita gente não sumiu. Só se distraiu.",
    "scene": "",
    "set": null,
@@ -164,9 +164,9 @@
   },
   {
    "id": "s08",
-   "start": 20.82,
-   "end": 23.785,
-   "line": "Follow-up no tempo certo traz a conversa de volta.",
+   "start": 20.725,
+   "end": 24.082,
+   "line": "Follow-up no tempo certo pode trazer a conversa de volta.",
    "scene": "",
    "set": null,
    "bars": null,
@@ -184,9 +184,9 @@
   },
   {
    "id": "s09",
-   "start": 23.785,
-   "end": 28.526,
-   "line": "Quer montar esse processo na sua clínica? Diagnóstico gratuito, link na bio.",
+   "start": 24.082,
+   "end": 29.414,
+   "line": "Quer ver como sua clínica cuida dessas conversas? Diagnóstico gratuito, link na bio.",
    "scene": "",
    "set": null,
    "bars": null,
@@ -215,7 +215,7 @@
   },
   {
    "start": 8.8,
-   "end": 28.526,
+   "end": 29.414,
    "mood": "hopeful",
    "intensity": 0.45
   }

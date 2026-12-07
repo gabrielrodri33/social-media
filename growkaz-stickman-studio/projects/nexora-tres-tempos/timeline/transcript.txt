@@ -1,13 +1,13 @@
-[00:00.00 -> 00:02.47] Primeiro tempo: o paciente pergunta o preço.
-[00:02.77 -> 00:05.14] A recepção responde, e ele some.
-[00:05.33 -> 00:07.17] Segundo tempo: silêncio.
-[00:07.27 -> 00:08.63] A clínica acha que perdeu.
-[00:08.86 -> 00:12.13] Terceiro tempo: uma mensagem curta, sem cobrança.
-[00:12.42 -> 00:14.18] Ainda tem interesse na avaliação?
-[00:14.52 -> 00:16.31] Separei dois horários pra você.
-[00:16.60 -> 00:17.74] E a conversa volta.
-[00:18.04 -> 00:19.21] Muita gente não sumiu.
-[00:19.50 -> 00:20.48] Só se distraiu.
-[00:20.94 -> 00:23.61] Follow-up no tempo certo traz a conversa de volta.
-[00:23.91 -> 00:25.91] Quer montar esse processo na sua clínica?
-[00:26.13 -> 00:28.50] Diagnóstico gratuito, link na bio.
+[00:00.00 -> 00:02.75] Primeiro tempo: o paciente pergunta o preço.
+[00:03.15 -> 00:05.04] A recepção responde, e ele some.
+[00:05.30 -> 00:06.91] Segundo tempo: silêncio.
+[00:07.32 -> 00:08.87] A clínica acha que perdeu.
+[00:09.21 -> 00:12.36] Terceiro tempo: uma mensagem curta, sem cobrança.
+[00:12.61 -> 00:14.42] Ainda tem interesse na avaliação?
+[00:14.77 -> 00:16.46] Separei dois horários pra você.
+[00:16.66 -> 00:17.84] E a conversa volta.
+[00:18.00 -> 00:19.27] Muita gente não sumiu.
+[00:19.46 -> 00:20.50] Só se distraiu.
+[00:20.84 -> 00:24.01] Follow-up no tempo certo pode trazer a conversa de volta.
+[00:24.20 -> 00:26.91] Quer ver como sua clínica cuida dessas conversas?
+[00:27.14 -> 00:29.38] Diagnóstico gratuito, link na bio.

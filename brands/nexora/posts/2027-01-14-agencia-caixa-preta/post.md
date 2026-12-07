@@ -21,7 +21,7 @@ Sinais de agência caixa-preta: sem acesso às contas, relatório confuso e prom
 3. O relatório é confuso.
 4. A promessa é boa demais. (Ninguém sério garante número de pacientes.)
 5. Transparência não é favor.
-6. Siga para mais dicas assim. (Siga a @mkt.nexora.)
+6. Mais dicas assim? (Siga a @mkt.nexora.)
 
 ## Legenda
 Sinais de agência caixa-preta 🚩

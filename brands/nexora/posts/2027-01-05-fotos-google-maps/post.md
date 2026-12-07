@@ -24,7 +24,7 @@ As fotos do perfil no Google que o paciente olha antes de chamar.
 6. Seu perfil mostra isso? (Link na bio.) [botão: Chame no WhatsApp]
 
 ## Legenda
-As fotos do Google que o paciente olha antes de chamar 📍
+As fotos do Google que o paciente costuma olhar antes de chamar 📍
 
 • A fachada, para achar a clínica na rua.
 • A recepção.

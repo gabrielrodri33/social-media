@@ -18,16 +18,16 @@ Reel animado narrado (/video-animado), bonecos estilo nexora, 9:16 1440p. Projet
 (final em `out/nexora-tres-tempos-final.mp4`; cenas compartilhadas em `growkaz-stickman-studio/nexora-kit/`).
 
 ## Copy da arte
-Legendas da narração + textos: "1º TEMPO" celular com "Oi! Quanto custa a avaliação?" · recepção responde ("E ELE SOME.") · "2º TEMPO" "SILÊNCIO" / "A CLÍNICA ACHA QUE PERDEU" · "3º TEMPO" "MENSAGEM CURTA" ✓ "SEM COBRANÇA" ✓ · "Oi! Ainda tem interesse na avaliação?" / "Separei dois horários pra você." · resposta do paciente · "MUITA GENTE NÃO SUMIU. SÓ SE DISTRAIU" · linha 1º/2º/3º "FOLLOW-UP NO TEMPO CERTO" · final "DIAGNÓSTICO GRATUITO" / "LINK NA BIO" + logo.
+Legendas da narração + textos: "1º TEMPO" celular com "Oi! Quanto custa um clareamento?" · recepção responde ("E ELE SOME.") · "2º TEMPO" "SILÊNCIO" / "A CLÍNICA ACHA QUE PERDEU" · "3º TEMPO" "MENSAGEM CURTA" ✓ "SEM COBRANÇA" ✓ · "Oi! Ainda tem interesse na avaliação?" / "Separei dois horários pra você." · "visualizado" · "alguns dias depois" · resposta do paciente "Tenho sim! Qual horário tem?" · "MUITA GENTE NÃO SUMIU. SÓ SE DISTRAIU" · linha 1º/2º/3º "FOLLOW-UP NO TEMPO CERTO" · final "DIAGNÓSTICO GRATUITO" / "LINK NA BIO" + logo.
 
 ## Legenda
 Ele perguntou o preço, você respondeu… e ele sumiu. 👻
 
 Primeiro tempo: a pergunta. Segundo tempo: silêncio, e a sensação de que o paciente foi embora. Terceiro tempo: uma mensagem curta, sem cobrança, oferecendo dois horários. E a conversa volta.
 
-Muita gente não sumiu. Só se distraiu com a rotina. Follow-up no tempo certo é cuidado, não insistência.
+Muita gente não sumiu. Só se distraiu com a rotina. Follow-up no tempo certo pode trazer a conversa de volta. É cuidado, não insistência.
 
-Quer montar esse processo de follow-up na sua clínica? Peça o diagnóstico gratuito pelo link na bio.
+Quer ver como sua clínica cuida dessas conversas? Peça o diagnóstico gratuito pelo link na bio.
 
 ## Hashtags
 #marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica
@@ -43,7 +43,7 @@ Terceiro tempo: uma mensagem curta, sem cobrança.
 Ainda tem interesse na avaliação? Separei dois horários pra você.
 E a conversa volta.
 Muita gente não sumiu. Só se distraiu.
-Follow-up no tempo certo traz a conversa de volta.
-Quer montar esse processo na sua clínica? Diagnóstico gratuito, link na bio.
+Follow-up no tempo certo pode trazer a conversa de volta.
+Quer ver como sua clínica cuida dessas conversas? Diagnóstico gratuito, link na bio.
 
 ## Notas de aprovação

@@ -36,7 +36,7 @@ registerShot('s02', { draw(g, t, info) {
 // s03 — "A primeira coisa que o paciente faz é pegar o celular e procurar."
 registerShot('s03', { draw(g, t, info) {
   bgHome(g, t);
-  const a = wt('procurar', info, 2.8) - 0.6, n = Math.round(Q.length * clamp((t - a) / 1.0)), cx = E.W / 2, cy = E.H * 0.5 - 20 * ease.inOut(t / info.dur);
+  const a = 0.15, n = Math.round(Q.length * clamp((t - a) / 1.1)), cx = E.W / 2, cy = E.H * 0.5 - 20 * ease.inOut(t / info.dur);
   phone(g, cx, cy, PH.w, PH.h, (g, x, y, w, h) => { searchBar(g, x, y, w, Q.slice(0, n), Math.floor(t * 3) % 2 === 0 || n < Q.length);
     for (let i = 0; i < 4; i++) { rr(g, x + 60, y + 270 + i * 60, (w - 120) * (0.8 - i * 0.12), 22, 11); g.fillStyle = alpha('#eaf4fb', 0.08); g.fill(); } });
   handUnder(g, cx, cy, PH.h);

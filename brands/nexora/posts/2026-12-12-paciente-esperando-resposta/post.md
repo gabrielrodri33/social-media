@@ -18,7 +18,7 @@ Reel animado narrado (/video-animado), bonecos estilo nexora, 9:16 1440p. Projet
 (final em `out/nexora-esperando-final.mp4`; cenas compartilhadas em `growkaz-stickman-studio/nexora-kit/`).
 
 ## Copy da arte
-Legendas da narração + textos: CLÍNICA A / CLÍNICA B · "MESMO TRATAMENTO" · balão "Oi! Vocês têm horário para avaliação essa semana?" · CLÍNICA A responde ("POUCOS MINUTOS") · CLÍNICA B vazia, anoitece ("SÓ NO DIA SEGUINTE") · card "AVALIAÇÃO MARCADA NA CLÍNICA A" · "ELE NÃO SUMIU. SÓ CANSOU DE ESPERAR" · "RESPONDER RÁPIDO TAMBÉM É MARKETING" · final "DIAGNÓSTICO GRATUITO" / "LINK NA BIO" + logo oficial (PNG).
+Legendas da narração + textos: CLÍNICA A / CLÍNICA B · "MESMO TRATAMENTO" · balão "Oi! Vocês têm horário para avaliação essa semana?" · CLÍNICA A responde ("Oi! Temos sim. Quinta de manhã ou sexta à tarde?", "POUCOS MINUTOS") · CLÍNICA B vazia, anoitece ("SÓ NO DIA SEGUINTE") · chat da Clínica B (pergunta "ontem", resposta "hoje": "Oi! Desculpe a demora, temos horário sim.") · card "AVALIAÇÃO MARCADA NA CLÍNICA A" · "ELE NÃO SUMIU. SÓ CANSOU DE ESPERAR" · "RESPONDER RÁPIDO TAMBÉM É MARKETING" · final "DIAGNÓSTICO GRATUITO" / "LINK NA BIO" + logo oficial (PNG).
 
 ## Legenda
 O paciente não sumiu. Ele só cansou de esperar resposta. ⏳

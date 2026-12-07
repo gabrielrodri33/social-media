@@ -58,7 +58,7 @@ registerShot('s04', { draw(g, t, info) {
 // s05 — "Na busca local, contam relevância, distância e reputação."
 registerShot('s05', { draw(g, t, info) {
   UI.blueprint(g); const ui = S().ui;
-  const items = [[searchIcon, 'RELEVÂNCIA', 'relevncia'], [pinIcon, 'DISTÂNCIA', 'distncia'], [(g, x, y, r, c) => star(g, x, y, r * 0.8, c), 'REPUTAÇÃO', 'reputao']];
+  const items = [[searchIcon, 'RELEVÂNCIA', 'relevncia'], [pinIcon, 'DISTÂNCIA', 'distncia'], [(g, x, y, r, c) => star(g, x, y, r * 0.8, c), 'DESTAQUE', 'destaque']];
   bigText(g, [['BUSCA LOCAL', { at: 0.1, gold: true, size: 110 }]], E.H * 0.17, t);
   items.forEach(([ic, lab, w], i) => { const at = wt(w, info, 1.4 + i * 1.0), y = E.H * 0.33 + i * 200;
     iconDisc(g, E.W / 2 - 230, y, 80, ic, pop(t, at - 0.15), ui.gold, t > at);

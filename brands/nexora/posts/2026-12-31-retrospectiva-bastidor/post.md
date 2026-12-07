@@ -28,7 +28,7 @@ Retrospectiva de bastidor do começo da Nexora, sem números.
 
 Escolhemos um nicho só, odontologia. Construímos o método, do diagnóstico ao relatório. E aprendemos a falar a língua do paciente.
 
-Em 2027, seguimos sem promessa milagrosa. Obrigado por acompanhar o começo!
+Em 2027, seguimos sem promessa milagrosa. Obrigado por acompanhar o começo! Siga a @mkt.nexora.
 
 ## Hashtags
 #marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica

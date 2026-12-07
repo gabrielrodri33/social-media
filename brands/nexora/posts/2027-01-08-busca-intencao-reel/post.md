@@ -24,7 +24,7 @@ Quem busca no Google está tentando resolver um problema agora.
 6. Sua clínica aparece nessa busca? (Link na bio.) [botão: Chame no WhatsApp]
 
 ## Legenda
-Quem busca no Google não está passeando no feed. Está tentando resolver um problema. Agora. 🔎
+Quem busca um tratamento no Google não está passeando no feed. Está tentando resolver um problema. Agora. 🔎
 
 Sua clínica precisa aparecer com informação clara e um caminho curto até a conversa.
 

@@ -4,362 +4,337 @@
   {
    "word": "Feriado.",
    "start": 0.0,
-   "end": 0.792
+   "end": 0.824
   },
   {
    "word": "Muitos",
-   "start": 1.014,
-   "end": 1.415
+   "start": 1.225,
+   "end": 1.552
   },
   {
    "word": "consultórios",
-   "start": 1.467,
-   "end": 2.09
+   "start": 1.615,
+   "end": 2.216
   },
   {
    "word": "fechados.",
-   "start": 2.143,
-   "end": 2.765
+   "start": 2.269,
+   "end": 3.008
   },
   {
    "word": "E,",
-   "start": 2.871,
-   "end": 3.018
+   "start": 3.304,
+   "end": 3.441
   },
   {
    "word": "de",
-   "start": 3.04,
-   "end": 3.103
+   "start": 3.473,
+   "end": 3.546
   },
   {
    "word": "repente,",
-   "start": 3.145,
-   "end": 3.694
+   "start": 3.599,
+   "end": 4.043
   },
   {
    "word": "o",
-   "start": 3.747,
-   "end": 3.821
+   "start": 4.064,
+   "end": 4.095
   },
   {
    "word": "dente",
-   "start": 3.884,
-   "end": 4.169
+   "start": 4.148,
+   "end": 4.423
   },
   {
    "word": "dói.",
-   "start": 4.211,
-   "end": 4.623
-  },
-  {
-   "word": "A",
-   "start": 4.876,
+   "start": 4.475,
    "end": 4.939
   },
   {
-   "word": "primeira",
-   "start": 5.003,
-   "end": 5.298
+   "word": "Muita",
+   "start": 5.161,
+   "end": 5.415
   },
   {
-   "word": "coisa",
-   "start": 5.341,
-   "end": 5.573
+   "word": "gente",
+   "start": 5.467,
+   "end": 5.689
   },
   {
-   "word": "que",
-   "start": 5.605,
-   "end": 5.668
-  },
-  {
-   "word": "o",
-   "start": 5.689,
-   "end": 5.71
-  },
-  {
-   "word": "paciente",
-   "start": 5.742,
-   "end": 6.164
-  },
-  {
-   "word": "faz",
-   "start": 6.227,
-   "end": 6.47
-  },
-  {
-   "word": "é",
-   "start": 6.534,
-   "end": 6.555
-  },
-  {
-   "word": "pegar",
-   "start": 6.596,
-   "end": 6.924
+   "word": "pega",
+   "start": 5.752,
+   "end": 5.974
   },
   {
    "word": "o",
-   "start": 6.976,
-   "end": 6.997
+   "start": 5.995,
+   "end": 6.016
   },
   {
    "word": "celular",
-   "start": 7.04,
-   "end": 7.473
+   "start": 6.058,
+   "end": 6.523
   },
   {
    "word": "e",
-   "start": 7.525,
-   "end": 7.546
+   "start": 6.555,
+   "end": 6.575
   },
   {
-   "word": "procurar.",
-   "start": 7.599,
-   "end": 8.265
+   "word": "procura.",
+   "start": 6.617,
+   "end": 7.219
   },
   {
    "word": "Ele",
-   "start": 8.56,
-   "end": 8.75
+   "start": 7.409,
+   "end": 7.631
   },
   {
    "word": "quer",
-   "start": 8.792,
-   "end": 8.908
+   "start": 7.663,
+   "end": 7.789
   },
   {
    "word": "saber",
-   "start": 8.961,
-   "end": 9.225
+   "start": 7.842,
+   "end": 8.222
   },
   {
    "word": "quem",
-   "start": 9.277,
-   "end": 9.404
+   "start": 8.295,
+   "end": 8.455
   },
   {
    "word": "atende,",
-   "start": 9.457,
-   "end": 10.08
+   "start": 8.507,
+   "end": 9.13
   },
   {
    "word": "em",
-   "start": 10.216,
-   "end": 10.312
+   "start": 9.235,
+   "end": 9.362
   },
   {
    "word": "que",
-   "start": 10.365,
-   "end": 10.438
+   "start": 9.435,
+   "end": 9.52
   },
   {
-   "word": "horário,",
-   "start": 10.47,
-   "end": 11.061
+   "word": "horário",
+   "start": 9.541,
+   "end": 10.037
   },
   {
    "word": "e",
-   "start": 11.166,
-   "end": 11.272
+   "start": 10.101,
+   "end": 10.206
   },
   {
    "word": "como",
-   "start": 11.335,
-   "end": 11.557
+   "start": 10.28,
+   "end": 10.481
   },
   {
    "word": "falar",
-   "start": 11.61,
-   "end": 11.916
+   "start": 10.534,
+   "end": 10.85
   },
   {
    "word": "com",
-   "start": 11.969,
-   "end": 12.075
+   "start": 10.903,
+   "end": 11.04
   },
   {
    "word": "alguém.",
-   "start": 12.127,
-   "end": 12.57
+   "start": 11.093,
+   "end": 11.61
   },
   {
    "word": "Se",
-   "start": 12.919,
-   "end": 13.056
+   "start": 11.905,
+   "end": 12.022
   },
   {
    "word": "o",
-   "start": 13.087,
-   "end": 13.119
+   "start": 12.043,
+   "end": 12.064
   },
   {
    "word": "perfil",
-   "start": 13.151,
-   "end": 13.542
+   "start": 12.106,
+   "end": 12.465
   },
   {
    "word": "da",
-   "start": 13.584,
-   "end": 13.668
+   "start": 12.507,
+   "end": 12.592
   },
   {
    "word": "sua",
-   "start": 13.71,
-   "end": 13.89
+   "start": 12.634,
+   "end": 12.813
   },
   {
    "word": "clínica",
-   "start": 13.943,
-   "end": 14.312
+   "start": 12.845,
+   "end": 13.225
   },
   {
    "word": "no",
-   "start": 14.365,
-   "end": 14.438
+   "start": 13.267,
+   "end": 13.341
   },
   {
    "word": "Google",
-   "start": 14.491,
-   "end": 14.85
+   "start": 13.394,
+   "end": 13.805
   },
   {
    "word": "estiver",
-   "start": 14.893,
-   "end": 15.262
+   "start": 13.858,
+   "end": 14.343
   },
   {
    "word": "incompleto,",
-   "start": 15.325,
-   "end": 16.095
+   "start": 14.396,
+   "end": 15.187
   },
   {
    "word": "ele",
-   "start": 16.285,
-   "end": 16.486
+   "start": 15.325,
+   "end": 15.515
   },
   {
-   "word": "passa",
-   "start": 16.549,
-   "end": 16.95
+   "word": "pode",
+   "start": 15.567,
+   "end": 15.8
+  },
+  {
+   "word": "passar",
+   "start": 15.853,
+   "end": 16.19
   },
   {
    "word": "para",
-   "start": 17.004,
-   "end": 17.235
+   "start": 16.233,
+   "end": 16.401
   },
   {
    "word": "o",
-   "start": 17.299,
-   "end": 17.341
+   "start": 16.423,
+   "end": 16.444
   },
   {
    "word": "próximo.",
-   "start": 17.415,
-   "end": 18.154
+   "start": 16.496,
+   "end": 17.183
   },
   {
    "word": "Horário",
-   "start": 18.703,
-   "end": 19.115
+   "start": 17.646,
+   "end": 18.026
   },
   {
    "word": "certo,",
-   "start": 19.145,
-   "end": 19.663
+   "start": 18.069,
+   "end": 18.523
   },
   {
    "word": "telefone",
-   "start": 19.8,
-   "end": 20.285
+   "start": 18.544,
+   "end": 18.966
   },
   {
    "word": "clicável",
-   "start": 20.317,
-   "end": 20.951
+   "start": 18.997,
+   "end": 19.557
   },
   {
    "word": "e",
-   "start": 20.993,
-   "end": 21.035
+   "start": 19.715,
+   "end": 19.821
   },
   {
    "word": "avaliações",
-   "start": 21.077,
-   "end": 21.742
+   "start": 19.864,
+   "end": 20.444
   },
   {
    "word": "recentes",
-   "start": 21.785,
-   "end": 22.344
+   "start": 20.485,
+   "end": 20.972
   },
   {
    "word": "fazem",
-   "start": 22.449,
-   "end": 22.808
+   "start": 21.045,
+   "end": 21.32
   },
   {
    "word": "diferença.",
-   "start": 22.85,
-   "end": 23.557
+   "start": 21.362,
+   "end": 22.048
   },
   {
    "word": "Quer",
-   "start": 23.905,
-   "end": 24.065
+   "start": 22.27,
+   "end": 22.428
   },
   {
    "word": "saber",
-   "start": 24.117,
-   "end": 24.413
+   "start": 22.47,
+   "end": 22.786
   },
   {
    "word": "se",
-   "start": 24.465,
-   "end": 24.539
+   "start": 22.84,
+   "end": 22.914
   },
   {
    "word": "sua",
-   "start": 24.592,
-   "end": 24.761
+   "start": 22.955,
+   "end": 23.125
   },
   {
    "word": "clínica",
-   "start": 24.803,
-   "end": 25.194
+   "start": 23.156,
+   "end": 23.546
   },
   {
    "word": "está",
-   "start": 25.225,
-   "end": 25.405
+   "start": 23.578,
+   "end": 23.726
   },
   {
    "word": "pronta?",
-   "start": 25.457,
-   "end": 25.995
+   "start": 23.768,
+   "end": 24.222
   },
   {
    "word": "Diagnóstico",
-   "start": 26.217,
-   "end": 26.819
+   "start": 24.381,
+   "end": 24.993
   },
   {
    "word": "gratuito,",
-   "start": 26.872,
-   "end": 27.579
+   "start": 25.035,
+   "end": 25.732
   },
   {
    "word": "link",
-   "start": 27.737,
-   "end": 28.044
+   "start": 25.985,
+   "end": 26.217
   },
   {
    "word": "na",
-   "start": 28.117,
-   "end": 28.202
+   "start": 26.28,
+   "end": 26.365
   },
   {
    "word": "bio.",
-   "start": 28.255,
-   "end": 28.75
+   "start": 26.417,
+   "end": 26.935
   }
  ]
 }

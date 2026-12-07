@@ -27,7 +27,7 @@ Agenda de janeiro vazia? Antes de investir mais, procure 3 vazamentos. 🔧
 2. Ele encontra, manda mensagem e demora para receber resposta.
 3. Ele pede informação, não marca, e ninguém volta a falar com ele.
 
-Fechar esses vazamentos vem antes de comprar mais clique.
+Fechar esses vazamentos vem antes de comprar mais cliques.
 
 Quer achar os vazamentos da sua clínica? Peça o diagnóstico gratuito pelo link na bio.
 

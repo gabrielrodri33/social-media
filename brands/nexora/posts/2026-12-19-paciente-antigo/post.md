@@ -23,7 +23,7 @@ Legendas da narração + textos: ficha "PACIENTE ANTIGO NÃO É PERDIDO" (riscad
 ## Legenda
 Paciente antigo não é paciente perdido. 🦷
 
-Ele já conhece a clínica, o dentista e o caminho até a recepção. Fez uma avaliação, faltou, ou ficou de voltar… e a vida seguiu.
+Ele já conhece a clínica, o dentista e o caminho até a recepção. Fez uma avaliação, faltou ou ficou de voltar… e a vida seguiu.
 
 Antes de buscar gente nova, vale olhar para quem já confiou em você. Uma mensagem com cuidado, no tom da clínica, pode reabrir essa porta.
 

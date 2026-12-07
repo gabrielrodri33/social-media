@@ -1,11 +1,11 @@
 {
  "title": "Urgência no feriado",
- "duration": 28.787,
+ "duration": 26.958,
  "shots": [
   {
    "id": "s01",
    "start": 0.0,
-   "end": 2.751,
+   "end": 3.184,
    "line": "Feriado. Muitos consultórios fechados.",
    "scene": "",
    "set": null,
@@ -28,8 +28,8 @@
   },
   {
    "id": "s02",
-   "start": 2.751,
-   "end": 4.756,
+   "start": 3.184,
+   "end": 5.041,
    "line": "E, de repente, o dente dói.",
    "scene": "",
    "set": null,
@@ -51,9 +51,9 @@
   },
   {
    "id": "s03",
-   "start": 4.756,
-   "end": 8.44,
-   "line": "A primeira coisa que o paciente faz é pegar o celular e procurar.",
+   "start": 5.041,
+   "end": 7.289,
+   "line": "Muita gente pega o celular e procura.",
    "scene": "",
    "set": null,
    "bars": null,
@@ -71,9 +71,9 @@
   },
   {
    "id": "s04",
-   "start": 8.44,
-   "end": 12.799,
-   "line": "Ele quer saber quem atende, em que horário, e como falar com alguém.",
+   "start": 7.289,
+   "end": 11.785,
+   "line": "Ele quer saber quem atende, em que horário e como falar com alguém.",
    "scene": "",
    "set": null,
    "bars": null,
@@ -100,9 +100,9 @@
   },
   {
    "id": "s05",
-   "start": 12.799,
-   "end": 18.583,
-   "line": "Se o perfil da sua clínica no Google estiver incompleto, ele passa para o próximo.",
+   "start": 11.785,
+   "end": 17.526,
+   "line": "Se o perfil da sua clínica no Google estiver incompleto, ele pode passar para o próximo.",
    "scene": "",
    "set": null,
    "bars": null,
@@ -119,8 +119,8 @@
   },
   {
    "id": "s06",
-   "start": 18.583,
-   "end": 23.785,
+   "start": 17.526,
+   "end": 22.15,
    "line": "Horário certo, telefone clicável e avaliações recentes fazem diferença.",
    "scene": "",
    "set": null,
@@ -139,8 +139,8 @@
   },
   {
    "id": "s07",
-   "start": 23.785,
-   "end": 28.787,
+   "start": 22.15,
+   "end": 26.958,
    "line": "Quer saber se sua clínica está pronta? Diagnóstico gratuito, link na bio.",
    "scene": "",
    "set": null,
@@ -170,7 +170,7 @@
   },
   {
    "start": 12.9,
-   "end": 28.787,
+   "end": 26.958,
    "mood": "hopeful",
    "intensity": 0.45
   }

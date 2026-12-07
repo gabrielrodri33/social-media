@@ -13,20 +13,20 @@ published_url:
 ---
 
 ## Objetivo
-Trocar de agência sem perder histórico: contas, dados e relatórios ficam com a clínica.
+Trocar de agência sem perder histórico: contas no nome da clínica, para dados e relatórios ficarem com ela.
 
 ## Copy da arte
 1. Vai trocar de agência?
 2. Não comece do zero.
-3. As contas de anúncio ficam com a clínica.
-4. Os públicos e o histórico também.
-5. E os relatórios antigos.
+3. As contas de anúncio precisam estar no nome da clínica.
+4. Assim, públicos e histórico ficam com você.
+5. E peça os relatórios antigos.
 6. Mais dicas para donos de clínica. (Siga a @mkt.nexora.)
 
 ## Legenda
 Vai trocar de agência? Não comece do zero.
 
-Contas de anúncio, públicos, histórico e relatórios antigos são da clínica. Se trocar de agência, tudo isso vai com você.
+Contas de anúncio, públicos, histórico e relatórios antigos precisam estar no nome da clínica. Se estão no nome dela, tudo isso vai com você quando trocar de agência.
 
 Siga a @mkt.nexora para mais dicas para donos de clínica.
 

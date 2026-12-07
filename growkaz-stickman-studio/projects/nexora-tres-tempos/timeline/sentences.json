@@ -2,79 +2,79 @@
  {
   "i": 0,
   "start": 0.0,
-  "end": 2.47,
+  "end": 2.745,
   "text": "Primeiro tempo: o paciente pergunta o preço."
  },
  {
   "i": 1,
-  "start": 2.765,
-  "end": 5.14,
+  "start": 3.145,
+  "end": 5.045,
   "text": "A recepção responde, e ele some."
  },
  {
   "i": 2,
-  "start": 5.33,
-  "end": 7.166,
+  "start": 5.298,
+  "end": 6.914,
   "text": "Segundo tempo: silêncio."
  },
  {
   "i": 3,
-  "start": 7.272,
-  "end": 8.634,
+  "start": 7.315,
+  "end": 8.865,
   "text": "A clínica acha que perdeu."
  },
  {
   "i": 4,
-  "start": 8.855,
-  "end": 12.127,
+  "start": 9.215,
+  "end": 12.359,
   "text": "Terceiro tempo: uma mensagem curta, sem cobrança."
  },
  {
   "i": 5,
-  "start": 12.423,
-  "end": 14.175,
+  "start": 12.613,
+  "end": 14.417,
   "text": "Ainda tem interesse na avaliação?"
  },
  {
   "i": 6,
-  "start": 14.523,
-  "end": 16.306,
+  "start": 14.765,
+  "end": 16.465,
   "text": "Separei dois horários pra você."
  },
  {
   "i": 7,
-  "start": 16.602,
-  "end": 17.742,
+  "start": 16.655,
+  "end": 17.837,
   "text": "E a conversa volta."
  },
  {
   "i": 8,
-  "start": 18.037,
-  "end": 19.209,
+  "start": 17.995,
+  "end": 19.273,
   "text": "Muita gente não sumiu."
  },
  {
   "i": 9,
-  "start": 19.505,
-  "end": 20.475,
+  "start": 19.463,
+  "end": 20.497,
   "text": "Só se distraiu."
  },
  {
   "i": 10,
-  "start": 20.94,
-  "end": 23.61,
-  "text": "Follow-up no tempo certo traz a conversa de volta."
+  "start": 20.845,
+  "end": 24.012,
+  "text": "Follow-up no tempo certo pode trazer a conversa de volta."
  },
  {
   "i": 11,
-  "start": 23.905,
-  "end": 25.911,
-  "text": "Quer montar esse processo na sua clínica?"
+  "start": 24.202,
+  "end": 26.915,
+  "text": "Quer ver como sua clínica cuida dessas conversas?"
  },
  {
   "i": 12,
-  "start": 26.133,
-  "end": 28.497,
+  "start": 27.136,
+  "end": 29.384,
   "text": "Diagnóstico gratuito, link na bio."
  }
 ]

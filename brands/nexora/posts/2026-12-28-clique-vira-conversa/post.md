@@ -20,7 +20,7 @@ O anúncio traz o clique; página, mensagem pronta e resposta rápida transforma
 2. Mas clique não é paciente.
 3. A página explica.
 4. A mensagem pronta facilita.
-5. A resposta rápida transforma em conversa.
+5. A resposta rápida transforma o clique em conversa.
 6. Onde o clique trava na sua clínica? (Link na bio.) [botão: Chame no WhatsApp]
 
 ## Legenda

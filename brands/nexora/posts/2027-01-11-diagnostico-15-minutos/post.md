@@ -17,11 +17,11 @@ Convite direto para o diagnóstico gratuito: Google, página e WhatsApp.
 
 ## Copy da arte
 1. Um convite direto:
-2. Deixa a gente olhar o Google da sua clínica.
+2. Deixe a gente olhar o Google da sua clínica.
 3. A sua página.
 4. E o caminho até o WhatsApp.
 5. Você recebe tudo em linguagem simples. (Diagnóstico gratuito, sem compromisso.)
-6. Bora? (Link na bio.) [botão: Chame no WhatsApp]
+6. Vamos? (Link na bio.) [botão: Chame no WhatsApp]
 
 ## Legenda
 Um convite direto: deixa a gente olhar o Google da sua clínica, a sua página e o caminho até o WhatsApp. 🦷

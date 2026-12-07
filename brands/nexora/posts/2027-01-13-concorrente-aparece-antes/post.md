@@ -18,14 +18,14 @@ Reel animado narrado (/video-animado), bonecos estilo nexora, 9:16 1440p. Projet
 (final em `out/nexora-concorrente-final.mp4`; cenas compartilhadas em `growkaz-stickman-studio/nexora-kit/`).
 
 ## Copy da arte
-Legendas da narração + textos: dois dentistas VOCÊ / CONCORRENTE "SEU CONCORRENTE PODE NÃO SER MELHOR QUE VOCÊ" · lupa "A DIFERENÇA PODE ESTAR EM OUTRO LUGAR" · busca "dentista perto de mim": "Concorrente" no topo, "Sua clínica" abaixo ("APARECE ANTES") · chat "Concorrente" recebe "Oi! Queria agendar uma avaliação." ("PRIMEIRA MENSAGEM") · "BUSCA LOCAL": RELEVÂNCIA / DISTÂNCIA / REPUTAÇÃO · PERFIL COMPLETO / AVALIAÇÕES / PÁGINA CLARA "AJUDAM SUA CLÍNICA A SER VISTA" · final "DIAGNÓSTICO GRATUITO" / "LINK NA BIO" + logo.
+Legendas da narração + textos: dois dentistas VOCÊ / CONCORRENTE "SEU CONCORRENTE PODE NÃO SER MELHOR QUE VOCÊ" · lupa "A DIFERENÇA PODE ESTAR EM OUTRO LUGAR" · busca "dentista perto de mim": "Concorrente" no topo, "Sua clínica" abaixo ("APARECE ANTES") · chat "Concorrente" recebe "Oi! Queria agendar uma avaliação." ("PRIMEIRA MENSAGEM") · "BUSCA LOCAL": RELEVÂNCIA / DISTÂNCIA / DESTAQUE · PERFIL COMPLETO / AVALIAÇÕES / PÁGINA CLARA "AJUDAM SUA CLÍNICA A SER VISTA" · final "DIAGNÓSTICO GRATUITO" / "LINK NA BIO" + logo.
 
 ## Legenda
 Seu concorrente pode não ser melhor que você. Ele pode só aparecer antes. 🔎
 
 Quando o paciente procura "dentista perto de mim", quem aparece primeiro costuma receber a primeira mensagem.
 
-Na busca local, contam relevância, distância e reputação. Perfil completo, avaliações e uma página clara ajudam sua clínica a ser vista por quem já está procurando.
+Na busca local, contam relevância, distância e destaque. Perfil completo e avaliações ajudam sua clínica a ser vista, e uma página clara ajuda a ser escolhida.
 
 Quer entender por que ele aparece antes? Peça o diagnóstico gratuito pelo link na bio.
 
@@ -38,10 +38,10 @@ Narração ElevenLabs **plano Starter (licença comercial)**, voz **Samuel**, ge
 
 Seu concorrente pode não ser melhor que você.
 A diferença pode estar em outro lugar.
-Quando o paciente procura dentista perto de mim, ele aparece antes.
-E quem aparece antes recebe a primeira mensagem.
-Na busca local, contam relevância, distância e reputação.
-Perfil completo, avaliações e uma página clara ajudam sua clínica a ser vista.
+Quando o paciente procura "dentista perto de mim", o concorrente aparece antes.
+E quem aparece antes costuma receber a primeira mensagem.
+Na busca local, contam relevância, distância e destaque.
+Perfil completo e avaliações ajudam sua clínica a ser vista, e uma página clara ajuda a ser escolhida.
 Quer entender por que ele aparece antes? Diagnóstico gratuito, link na bio.
 
 ## Notas de aprovação

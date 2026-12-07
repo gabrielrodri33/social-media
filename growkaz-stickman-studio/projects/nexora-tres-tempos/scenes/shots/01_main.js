@@ -5,7 +5,7 @@ import * as FX from '/engine/fx2d.js';
 import * as UI from '/engine/ui2d.js';
 import { pop, fadeIn, wt, PH, phone, chatHeader, bubble, typing, stepBadge, bigText, card, iconDisc, chatIcon, clockIcon, checkIcon, xIcon, endScene, patientSofa, recDesk, bgRec } from '/nexora-kit/ui.js';
 
-const Q = ['Oi! Quanto custa', 'a avaliação?'];
+const Q = ['Oi! Quanto custa', 'um clareamento?'];
 const A = ['Oi! Depende do caso. Na', 'avaliação o dentista explica', 'tudo. Quer agendar?'];
 function chat(g, x, y, w, t, upto, info) {
   chatHeader(g, x, y, w, 'Paciente', 'WhatsApp da recepção');

@@ -13,11 +13,11 @@ published_url:
 ---
 
 ## Objetivo
-O momento de pedir avaliação no Google é logo depois de uma boa experiência, com link direto.
+O momento de pedir avaliação no Google é logo depois do atendimento, com link direto, para todos os pacientes.
 
 ## Copy da arte
 1. Quando pedir avaliação no Google?
-2. Logo depois de um bom atendimento.
+2. Logo depois do atendimento.
 3. Com o link direto, sem o paciente procurar.
 4. Sem constrangimento e sem oferecer nada em troca.
 5. Pedir para todos, não só para quem elogiou.
@@ -26,7 +26,7 @@ O momento de pedir avaliação no Google é logo depois de uma boa experiência,
 ## Legenda
 Quando pedir avaliação no Google? ⭐
 
-Logo depois de um bom atendimento, com o link direto, sem constrangimento e sem oferecer nada em troca. E pedindo para todos, não só para quem elogiou.
+Logo depois do atendimento, com o link direto, sem constrangimento e sem oferecer nada em troca. E pedindo para todos, não só para quem elogiou.
 
 Quer ajuda com o perfil da sua clínica? Diagnóstico gratuito pelo link na bio.
 

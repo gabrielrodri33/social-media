@@ -28,7 +28,7 @@ Feliz 2027! 🎉
 
 Meta de clínica não é só "atender mais". É agenda previsível, atendimento rápido e números claros todo mês. Meta boa vira processo.
 
-Qual é a meta da sua clínica para 2027? Conta aqui nos comentários.
+Qual é a meta da sua clínica para 2027? Conta aqui nos comentários. E se quiser um olhar de fora, diagnóstico gratuito pelo link na bio.
 
 ## Hashtags
 #marketingodontologico #dentistas #clinicaodontologica #odontologia #dentistasp #gestaodeclinica

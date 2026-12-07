@@ -3,337 +3,372 @@
   {
    "word": "Seu",
    "start": 0,
-   "end": 0.19
+   "end": 0.179
   },
   {
    "word": "concorrente",
-   "start": 0.232,
-   "end": 0.802
+   "start": 0.211,
+   "end": 0.739
   },
   {
    "word": "pode",
-   "start": 0.886,
-   "end": 1.172
+   "start": 0.813,
+   "end": 1.045
   },
   {
    "word": "não",
-   "start": 1.235,
-   "end": 1.362
+   "start": 1.097,
+   "end": 1.214
   },
   {
    "word": "ser",
-   "start": 1.415,
-   "end": 1.562
+   "start": 1.266,
+   "end": 1.425
   },
   {
    "word": "melhor",
-   "start": 1.605,
-   "end": 1.857
+   "start": 1.488,
+   "end": 1.815
   },
   {
    "word": "que",
-   "start": 1.91,
-   "end": 1.985
+   "start": 1.857,
+   "end": 1.932
   },
   {
    "word": "você.",
-   "start": 2.037,
-   "end": 2.565
+   "start": 1.974,
+   "end": 2.512
   },
   {
    "word": "A",
-   "start": 2.965,
-   "end": 3.029
+   "start": 2.67,
+   "end": 2.734
   },
   {
    "word": "diferença",
-   "start": 3.093,
-   "end": 3.557
+   "start": 2.797,
+   "end": 3.304
   },
   {
    "word": "pode",
-   "start": 3.599,
-   "end": 3.81
+   "start": 3.356,
+   "end": 3.588
   },
   {
    "word": "estar",
-   "start": 3.831,
-   "end": 4.074
+   "start": 3.61,
+   "end": 3.926
   },
   {
    "word": "em",
-   "start": 4.116,
-   "end": 4.169
+   "start": 3.979,
+   "end": 4.043
   },
   {
    "word": "outro",
-   "start": 4.233,
-   "end": 4.506
+   "start": 4.127,
+   "end": 4.444
   },
   {
    "word": "lugar.",
-   "start": 4.56,
-   "end": 5.108
+   "start": 4.475,
+   "end": 5.014
   },
   {
    "word": "Quando",
-   "start": 5.456,
-   "end": 5.689
+   "start": 5.362,
+   "end": 5.584
   },
   {
    "word": "o",
-   "start": 5.71,
-   "end": 5.731
+   "start": 5.605,
+   "end": 5.625
   },
   {
    "word": "paciente",
-   "start": 5.774,
-   "end": 6.322
+   "start": 5.668,
+   "end": 6.132
   },
   {
    "word": "procura",
-   "start": 6.365,
-   "end": 6.734
+   "start": 6.175,
+   "end": 6.575
   },
   {
-   "word": "dentista",
-   "start": 6.776,
-   "end": 7.251
+   "word": "\"dentista",
+   "start": 6.607,
+   "end": 7.219
   },
   {
    "word": "perto",
-   "start": 7.304,
-   "end": 7.567
+   "start": 7.283,
+   "end": 7.578
   },
   {
    "word": "de",
-   "start": 7.61,
-   "end": 7.673
+   "start": 7.62,
+   "end": 7.684
   },
   {
-   "word": "mim,",
+   "word": "mim\",",
    "start": 7.726,
-   "end": 8
+   "end": 8.053
   },
   {
-   "word": "ele",
-   "start": 8.043,
-   "end": 8.233
+   "word": "o",
+   "start": 8.19,
+   "end": 8.265
+  },
+  {
+   "word": "concorrente",
+   "start": 8.317,
+   "end": 8.813
   },
   {
    "word": "aparece",
-   "start": 8.254,
-   "end": 8.686
+   "start": 8.835,
+   "end": 9.32
   },
   {
    "word": "antes.",
-   "start": 8.718,
-   "end": 9.256
+   "start": 9.341,
+   "end": 9.932
   },
   {
    "word": "E",
-   "start": 9.51,
-   "end": 9.615
+   "start": 10.09,
+   "end": 10.195
   },
   {
    "word": "quem",
-   "start": 9.689,
-   "end": 9.815
+   "start": 10.27,
+   "end": 10.396
   },
   {
    "word": "aparece",
-   "start": 9.868,
-   "end": 10.312
+   "start": 10.459,
+   "end": 10.935
   },
   {
    "word": "antes",
-   "start": 10.354,
-   "end": 10.66
+   "start": 10.976,
+   "end": 11.304
   },
   {
-   "word": "recebe",
-   "start": 10.713,
-   "end": 11.145
+   "word": "costuma",
+   "start": 11.356,
+   "end": 11.758
+  },
+  {
+   "word": "receber",
+   "start": 11.8,
+   "end": 12.265
   },
   {
    "word": "a",
-   "start": 11.166,
-   "end": 11.188
-  },
-  {
-   "word": "primeira",
-   "start": 11.219,
-   "end": 11.589
-  },
-  {
-   "word": "mensagem.",
-   "start": 11.631,
+   "start": 12.317,
    "end": 12.338
   },
   {
+   "word": "primeira",
+   "start": 12.38,
+   "end": 12.782
+  },
+  {
+   "word": "mensagem.",
+   "start": 12.824,
+   "end": 13.499
+  },
+  {
    "word": "Na",
-   "start": 12.634,
-   "end": 12.76
+   "start": 13.689,
+   "end": 13.815
   },
   {
    "word": "busca",
-   "start": 12.813,
-   "end": 13.066
+   "start": 13.857,
+   "end": 14.122
   },
   {
    "word": "local,",
-   "start": 13.109,
-   "end": 13.605
+   "start": 14.164,
+   "end": 14.575
   },
   {
    "word": "contam",
-   "start": 13.71,
-   "end": 14.079
+   "start": 14.617,
+   "end": 14.945
   },
   {
    "word": "relevância,",
-   "start": 14.143,
-   "end": 14.924
+   "start": 15.008,
+   "end": 15.747
   },
   {
    "word": "distância",
-   "start": 15.029,
-   "end": 15.736
+   "start": 15.885,
+   "end": 16.517
   },
   {
    "word": "e",
-   "start": 15.842,
-   "end": 15.979
+   "start": 16.56,
+   "end": 16.591
   },
   {
-   "word": "reputação.",
-   "start": 16.032,
-   "end": 16.835
+   "word": "destaque.",
+   "start": 16.655,
+   "end": 17.341
   },
   {
    "word": "Perfil",
-   "start": 16.993,
-   "end": 17.435
+   "start": 17.636,
+   "end": 17.985
   },
   {
-   "word": "completo,",
-   "start": 17.478,
-   "end": 18.165
-  },
-  {
-   "word": "avaliações",
-   "start": 18.28,
-   "end": 19.051
+   "word": "completo",
+   "start": 18.026,
+   "end": 18.523
   },
   {
    "word": "e",
-   "start": 19.104,
-   "end": 19.125
+   "start": 18.565,
+   "end": 18.596
   },
   {
-   "word": "uma",
-   "start": 19.166,
+   "word": "avaliações",
+   "start": 18.628,
    "end": 19.325
   },
   {
-   "word": "página",
-   "start": 19.388,
-   "end": 19.758
-  },
-  {
-   "word": "clara",
-   "start": 19.811,
-   "end": 20.254
-  },
-  {
    "word": "ajudam",
-   "start": 20.275,
-   "end": 20.665
+   "start": 19.388,
+   "end": 19.789
   },
   {
    "word": "sua",
-   "start": 20.718,
-   "end": 20.876
+   "start": 19.842,
+   "end": 20.022
   },
   {
    "word": "clínica",
-   "start": 20.919,
-   "end": 21.341
+   "start": 20.064,
+   "end": 20.486
   },
   {
    "word": "a",
-   "start": 21.362,
-   "end": 21.384
+   "start": 20.507,
+   "end": 20.539
   },
   {
    "word": "ser",
-   "start": 21.436,
-   "end": 21.574
+   "start": 20.602,
+   "end": 20.76
   },
   {
-   "word": "vista.",
-   "start": 21.636,
-   "end": 22.143
+   "word": "vista,",
+   "start": 20.813,
+   "end": 21.352
+  },
+  {
+   "word": "e",
+   "start": 21.467,
+   "end": 21.573
+  },
+  {
+   "word": "uma",
+   "start": 21.605,
+   "end": 21.753
+  },
+  {
+   "word": "página",
+   "start": 21.815,
+   "end": 22.195
+  },
+  {
+   "word": "clara",
+   "start": 22.248,
+   "end": 22.597
+  },
+  {
+   "word": "ajuda",
+   "start": 22.618,
+   "end": 22.998
+  },
+  {
+   "word": "a",
+   "start": 23.019,
+   "end": 23.04
+  },
+  {
+   "word": "ser",
+   "start": 23.093,
+   "end": 23.273
+  },
+  {
+   "word": "escolhida.",
+   "start": 23.315,
+   "end": 23.948
   },
   {
    "word": "Quer",
-   "start": 22.607,
-   "end": 22.818
+   "start": 24.244,
+   "end": 24.402
   },
   {
    "word": "entender",
-   "start": 22.861,
-   "end": 23.315
+   "start": 24.455,
+   "end": 24.887
   },
   {
    "word": "por",
-   "start": 23.367,
-   "end": 23.515
+   "start": 24.951,
+   "end": 25.087
   },
   {
    "word": "que",
-   "start": 23.589,
-   "end": 23.737
+   "start": 25.162,
+   "end": 25.288
   },
   {
    "word": "ele",
-   "start": 23.779,
-   "end": 23.905
+   "start": 25.32,
+   "end": 25.436
   },
   {
    "word": "aparece",
-   "start": 23.927,
-   "end": 24.391
+   "start": 25.457,
+   "end": 25.9
   },
   {
    "word": "antes?",
-   "start": 24.444,
-   "end": 25.056
+   "start": 25.932,
+   "end": 26.523
   },
   {
    "word": "Diagnóstico",
-   "start": 25.246,
-   "end": 25.911
+   "start": 26.819,
+   "end": 27.463
   },
   {
    "word": "gratuito,",
-   "start": 25.954,
-   "end": 26.65
+   "start": 27.505,
+   "end": 28.148
   },
   {
    "word": "link",
-   "start": 26.84,
-   "end": 27.094
+   "start": 28.285,
+   "end": 28.528
   },
   {
    "word": "na",
-   "start": 27.177,
-   "end": 27.262
+   "start": 28.581,
+   "end": 28.655
   },
   {
    "word": "bio.",
-   "start": 27.325,
-   "end": 27.779
+   "start": 28.708,
+   "end": 29.173
   }
  ]
 }

@@ -13,20 +13,20 @@ published_url:
 ---
 
 ## Objetivo
-Começar agora ou esperar fevereiro: estrutura pronta hoje evita correr atrás da agenda depois.
+Começar agora ou esperar fevereiro: quem começa antes tem tempo de ajustar com calma.
 
 ## Copy da arte
 1. Começar agora ou esperar fevereiro?
 2. Página, campanha e atendimento levam tempo para ajustar.
 3. Quem começa antes ajusta antes.
-4. E não fica correndo atrás da agenda depois.
+4. E ajusta com calma, não na correria.
 5. O primeiro passo é o diagnóstico. (Gratuito.)
 6. Vamos começar? (Link na bio.) [botão: Chame no WhatsApp]
 
 ## Legenda
 Começar agora ou esperar fevereiro? 🤔
 
-Página, campanha e atendimento levam tempo para ajustar. Quem começa antes ajusta antes e não fica correndo atrás da agenda depois.
+Página, campanha e atendimento levam tempo para ajustar. Quem começa antes ajusta antes, com calma, e não na correria.
 
 O primeiro passo é o diagnóstico gratuito. Chame no WhatsApp: link na bio.
 
