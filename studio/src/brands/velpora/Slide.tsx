@@ -9,6 +9,7 @@ export type VelporaSlideProps = {
   index: number; total: number;
   eyebrow?: string; title: string; emphasis?: string; sub?: string; body?: string;
   photo?: string; focus?: string; cta?: string;
+  items?: {n: number; text: string}[]; // checklist numerado (sem foto)
 };
 
 const Title: React.FC<{title: string; emphasis?: string; size: number}> = ({title, emphasis, size}) => {
@@ -37,6 +38,15 @@ export const VelporaSlide: React.FC<VelporaSlideProps> = (p) => {
         <Title title={p.title} emphasis={p.emphasis} size={p.kind === 'close' ? 88 : p.kind === 'cover' ? 84 : 76} />
         {p.sub && <div style={{marginTop: 14, fontFamily: SANS, fontWeight: 600, fontSize: 26, letterSpacing: 5, color: V.sage}}>{p.sub}</div>}
         {p.body && <div style={{marginTop: 18, fontFamily: SANS, fontWeight: 500, fontSize: 32, lineHeight: 1.4, color: V.forest, opacity: 0.85}}>{p.body}</div>}
+        {p.items && <div style={{marginTop: 34, display: 'flex', flexDirection: 'column', gap: 26}}>
+          {p.items.map((it) => (
+            <div key={it.n} style={{display: 'flex', gap: 26, alignItems: 'flex-start'}}>
+              <div style={{flex: 'none', width: 62, height: 62, borderRadius: 999, border: `2px solid ${V.caramel}`, display: 'flex', alignItems: 'center',
+                justifyContent: 'center', fontFamily: SERIF, fontSize: 32, color: V.caramel}}>{it.n}</div>
+              <div style={{fontFamily: SANS, fontWeight: 500, fontSize: 34, lineHeight: 1.35, color: V.forest, paddingTop: 8}}>{it.text}</div>
+            </div>
+          ))}
+        </div>}
         {p.cta && <div style={{marginTop: 40, alignSelf: 'flex-start', padding: '16px 34px', borderRadius: 999, border: `2px solid ${V.forest}`, fontFamily: SANS,
           fontWeight: 600, fontSize: 28, letterSpacing: 2, color: V.forest}}>{p.cta}</div>}
       </div>
