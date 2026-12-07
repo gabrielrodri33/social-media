@@ -1,7 +1,7 @@
 ---
 brand: lelayer3d
 date: 2026-12-07
-status: draft
+status: published
 format: reel
 pillar: processo
 composition: Lelayer-Montage
@@ -42,3 +42,4 @@ Sem narração. **Música: adicionar no app** (biblioteca liberada do Instagram)
 ## Revisões
 
 ## Resultado
+- 2026-12-07: **publicado pelo Gabriel** (vídeo editado e postado por ele, fora daqui; informado no chat). Link não informado.

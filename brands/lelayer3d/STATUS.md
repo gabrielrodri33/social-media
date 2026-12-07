@@ -82,3 +82,7 @@
 - PUBLICADOS (informado pelo Gabriel): carrossel de Natal, reel de montagem e um criativo institucional "Suas ideias em forma real" (fixado; feito fora daqui).
 - Produzidos: carrossel "amigo secreto" (01/12) e card "separado ou conjunto?" (02/12). PhotoSlide ganhou kinds `grid` e `bundle`.
   Pedir ao cunhado: prazo de encomenda do Natal, WhatsApp, fotos de outras peças (não natalinas), foto do boneco de neve e do biscoito.
+
+## 2026-12-07
+- Reel das renas (timelapse): **publicado pelo Gabriel** com o vídeo que ele mesmo editou. A pasta `posts/2026-12-07-renas-timelapse-reel/` ficou só com a ficha (vídeo de 472 MB nunca chegou aqui). Status `published`, sem link.
+- Ainda pendente: vídeos originais do celular (não pelo WhatsApp) para os próximos reels.
