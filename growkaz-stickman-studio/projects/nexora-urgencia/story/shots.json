@@ -1,11 +1,11 @@
 {
  "title": "Urgência no feriado",
- "duration": 26.958,
+ "duration": 25.208,
  "shots": [
   {
    "id": "s01",
    "start": 0.0,
-   "end": 3.184,
+   "end": 2.74,
    "line": "Feriado. Muitos consultórios fechados.",
    "scene": "",
    "set": null,
@@ -28,8 +28,8 @@
   },
   {
    "id": "s02",
-   "start": 3.184,
-   "end": 5.041,
+   "start": 2.74,
+   "end": 4.482,
    "line": "E, de repente, o dente dói.",
    "scene": "",
    "set": null,
@@ -51,8 +51,8 @@
   },
   {
    "id": "s03",
-   "start": 5.041,
-   "end": 7.289,
+   "start": 4.482,
+   "end": 6.709,
    "line": "Muita gente pega o celular e procura.",
    "scene": "",
    "set": null,
@@ -71,9 +71,9 @@
   },
   {
    "id": "s04",
-   "start": 7.289,
-   "end": 11.785,
-   "line": "Ele quer saber quem atende, em que horário e como falar com alguém.",
+   "start": 6.709,
+   "end": 10.382,
+   "line": "Quer saber quem atende, em que horário e como falar com alguém.",
    "scene": "",
    "set": null,
    "bars": null,
@@ -100,9 +100,9 @@
   },
   {
    "id": "s05",
-   "start": 11.785,
-   "end": 17.526,
-   "line": "Se o perfil da sua clínica no Google estiver incompleto, ele pode passar para o próximo.",
+   "start": 10.382,
+   "end": 15.827,
+   "line": "Se o perfil da sua clínica no Google estiver incompleto, o paciente pode passar para o próximo.",
    "scene": "",
    "set": null,
    "bars": null,
@@ -119,8 +119,8 @@
   },
   {
    "id": "s06",
-   "start": 17.526,
-   "end": 22.15,
+   "start": 15.827,
+   "end": 20.324,
    "line": "Horário certo, telefone clicável e avaliações recentes fazem diferença.",
    "scene": "",
    "set": null,
@@ -139,8 +139,8 @@
   },
   {
    "id": "s07",
-   "start": 22.15,
-   "end": 26.958,
+   "start": 20.324,
+   "end": 25.208,
    "line": "Quer saber se sua clínica está pronta? Diagnóstico gratuito, link na bio.",
    "scene": "",
    "set": null,
@@ -170,7 +170,7 @@
   },
   {
    "start": 12.9,
-   "end": 26.958,
+   "end": 25.208,
    "mood": "hopeful",
    "intensity": 0.45
   }

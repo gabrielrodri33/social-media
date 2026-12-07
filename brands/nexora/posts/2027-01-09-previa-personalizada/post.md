@@ -21,7 +21,7 @@ Bastidor: antes de qualquer proposta, o diagnóstico gratuito mostra o ponto de 
 3. Perfil no Google, Instagram e concorrência no bairro.
 4. O dentista enxerga o ponto de partida.
 5. Sem compromisso.
-6. Quer o diagnóstico da sua? (Link na bio.) [botão: Chame no WhatsApp]
+6. Quer o diagnóstico da sua clínica? (Link na bio.) [botão: Chame no WhatsApp]
 
 ## Legenda
 Bastidor: antes de qualquer proposta, um diagnóstico. 🖥️

@@ -3,72 +3,72 @@
   "i": 0,
   "start": 0.0,
   "speechStart": 0.0,
-  "speechEnd": 0.824,
+  "speechEnd": 0.781,
   "text": "Feriado.",
-  "end": 1.075
+  "end": 0.821
  },
  {
   "i": 1,
-  "start": 1.075,
-  "speechStart": 1.225,
-  "speechEnd": 3.008,
+  "start": 0.821,
+  "speechStart": 0.971,
+  "speechEnd": 2.723,
   "text": "Muitos consultórios fechados.",
-  "end": 3.154
+  "end": 2.71
  },
  {
   "i": 2,
-  "start": 3.154,
-  "speechStart": 3.304,
-  "speechEnd": 4.939,
+  "start": 2.71,
+  "speechStart": 2.86,
+  "speechEnd": 4.444,
   "text": "E, de repente, o dente dói.",
-  "end": 5.011
+  "end": 4.452
  },
  {
   "i": 3,
-  "start": 5.011,
-  "speechStart": 5.161,
-  "speechEnd": 7.219,
+  "start": 4.452,
+  "speechStart": 4.602,
+  "speechEnd": 6.671,
   "text": "Muita gente pega o celular e procura.",
-  "end": 7.259
+  "end": 6.679
  },
  {
   "i": 4,
-  "start": 7.259,
-  "speechStart": 7.409,
-  "speechEnd": 11.61,
-  "text": "Ele quer saber quem atende, em que horário e como falar com alguém.",
-  "end": 11.755
+  "start": 6.679,
+  "speechStart": 6.829,
+  "speechEnd": 10.206,
+  "text": "Quer saber quem atende, em que horário e como falar com alguém.",
+  "end": 10.352
  },
  {
   "i": 5,
-  "start": 11.755,
-  "speechStart": 11.905,
-  "speechEnd": 17.183,
-  "text": "Se o perfil da sua clínica no Google estiver incompleto, ele pode passar para o próximo.",
-  "end": 17.496
+  "start": 10.352,
+  "speechStart": 10.502,
+  "speechEnd": 15.81,
+  "text": "Se o perfil da sua clínica no Google estiver incompleto, o paciente pode passar para o próximo.",
+  "end": 15.797
  },
  {
   "i": 6,
-  "start": 17.496,
-  "speechStart": 17.646,
-  "speechEnd": 22.048,
+  "start": 15.797,
+  "speechStart": 15.947,
+  "speechEnd": 20.148,
   "text": "Horário certo, telefone clicável e avaliações recentes fazem diferença.",
-  "end": 22.12
+  "end": 20.294
  },
  {
   "i": 7,
-  "start": 22.12,
-  "speechStart": 22.27,
-  "speechEnd": 24.222,
+  "start": 20.294,
+  "speechStart": 20.444,
+  "speechEnd": 22.406,
   "text": "Quer saber se sua clínica está pronta?",
-  "end": 24.231
+  "end": 22.605
  },
  {
   "i": 8,
-  "start": 24.231,
-  "speechStart": 24.381,
-  "speechEnd": 26.935,
+  "start": 22.605,
+  "speechStart": 22.755,
+  "speechEnd": 25.162,
   "text": "Diagnóstico gratuito, link na bio.",
-  "end": 28.435
+  "end": 26.662
  }
 ]

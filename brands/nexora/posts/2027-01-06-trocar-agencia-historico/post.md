@@ -26,7 +26,7 @@ Trocar de agência sem perder histórico: contas no nome da clínica, para dados
 ## Legenda
 Vai trocar de agência? Não comece do zero.
 
-Contas de anúncio, públicos, histórico e relatórios antigos precisam estar no nome da clínica. Se estão no nome dela, tudo isso vai com você quando trocar de agência.
+As contas de anúncio precisam estar no nome da clínica. Assim, públicos e histórico ficam com você quando trocar de agência. E peça os relatórios antigos.
 
 Siga a @mkt.nexora para mais dicas para donos de clínica.
 

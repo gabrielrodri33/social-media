@@ -13,7 +13,7 @@ published_url:
 ---
 
 ## Objetivo
-Seu concorrente pode não ser melhor: ele pode só aparecer antes quando o paciente procura. Busca local: relevância, distância e reputação.
+Seu concorrente pode não ser melhor: ele pode só aparecer antes quando o paciente procura. Busca local: relevância, distância e destaque.
 Reel animado narrado (/video-animado), bonecos estilo nexora, 9:16 1440p. Projeto: `growkaz-stickman-studio/projects/nexora-concorrente/`
 (final em `out/nexora-concorrente-final.mp4`; cenas compartilhadas em `growkaz-stickman-studio/nexora-kit/`).
 

@@ -23,9 +23,9 @@ Legendas da narração + textos: "FERIADO" · "FECHADO" × 2 "MUITOS CONSULTÓRI
 ## Legenda
 Feriado, muitos consultórios fechados… e o dente resolve doer. 😬
 
-Muita gente pega o celular e procura. Ele quer saber quem atende, em que horário e como falar com alguém.
+Muita gente pega o celular e procura. Quer saber quem atende, em que horário e como falar com alguém.
 
-Se o perfil da sua clínica no Google estiver incompleto, ele pode passar para o próximo. Horário certo (com os horários especiais de feriado), telefone clicável e avaliações recentes fazem diferença.
+Se o perfil da sua clínica no Google estiver incompleto, o paciente pode passar para o próximo. Horário certo (com os horários especiais de feriado), telefone clicável e avaliações recentes fazem diferença.
 
 Quer saber se o perfil da sua clínica está pronto? Peça o diagnóstico gratuito pelo link na bio.
 
@@ -39,8 +39,8 @@ Narração ElevenLabs **plano Starter (licença comercial)**, voz **Samuel**, ge
 Feriado. Muitos consultórios fechados.
 E, de repente, o dente dói.
 Muita gente pega o celular e procura.
-Ele quer saber quem atende, em que horário e como falar com alguém.
-Se o perfil da sua clínica no Google estiver incompleto, ele pode passar para o próximo.
+Quer saber quem atende, em que horário e como falar com alguém.
+Se o perfil da sua clínica no Google estiver incompleto, o paciente pode passar para o próximo.
 Horário certo, telefone clicável e avaliações recentes fazem diferença.
 Quer saber se sua clínica está pronta? Diagnóstico gratuito, link na bio.
 

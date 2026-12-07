@@ -1,9 +1,9 @@
-[00:00.00 -> 00:00.82] Feriado.
-[00:01.23 -> 00:03.01] Muitos consultórios fechados.
-[00:03.30 -> 00:04.94] E, de repente, o dente dói.
-[00:05.16 -> 00:07.22] Muita gente pega o celular e procura.
-[00:07.41 -> 00:11.61] Ele quer saber quem atende, em que horário e como falar com alguém.
-[00:11.90 -> 00:17.18] Se o perfil da sua clínica no Google estiver incompleto, ele pode passar para o próximo.
-[00:17.65 -> 00:22.05] Horário certo, telefone clicável e avaliações recentes fazem diferença.
-[00:22.27 -> 00:24.22] Quer saber se sua clínica está pronta?
-[00:24.38 -> 00:26.93] Diagnóstico gratuito, link na bio.
+[00:00.00 -> 00:00.78] Feriado.
+[00:00.97 -> 00:02.72] Muitos consultórios fechados.
+[00:02.86 -> 00:04.44] E, de repente, o dente dói.
+[00:04.60 -> 00:06.67] Muita gente pega o celular e procura.
+[00:06.83 -> 00:10.21] Quer saber quem atende, em que horário e como falar com alguém.
+[00:10.50 -> 00:15.81] Se o perfil da sua clínica no Google estiver incompleto, o paciente pode passar para o próximo.
+[00:15.95 -> 00:20.15] Horário certo, telefone clicável e avaliações recentes fazem diferença.
+[00:20.44 -> 00:22.41] Quer saber se sua clínica está pronta?
+[00:22.75 -> 00:25.16] Diagnóstico gratuito, link na bio.
