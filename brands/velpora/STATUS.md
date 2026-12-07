@@ -59,3 +59,11 @@ _Atualize ao fim de cada sessão. Decisões sempre com data._
 
 ## 2026-12-04: marca pausada
 - Gabriel: "vamos esquecer a velpora por hora". Plano da Semana 2 guardado no `calendar.md` como PAUSADA. Nada a produzir até ele retomar.
+
+## 2026-12-07: post avulso de 08/12 (marca segue pausada)
+- Gabriel pediu só o post de amanhã ("vamos gerar o post de amanhã"). Produzido o carrossel `2026-12-08-cold-weather-checklist` ("9 winter checks for dogs & cats", 5 slides) + story com caixa de perguntas. Status `draft`, Drive com `RASCUNHO-` (`18YKqmsmy6SqsmWZ6wH2IuqoP-j11w6K5`).
+- Revisor-visual reprovou fonte < 34 px e texto pequeno em sage/caramelo (≈ 2,3:1): `Velpora-Slide` e `Velpora-Story` agora têm texto pequeno ≥ 34 px em forest a 80%. `Velpora-Slide` ganhou `items` (checklist numerado). Revisor-copy aprovou.
+- **Unsplash recusando a chave (401 "access token is invalid") em 2026-12-07:** a busca não funciona. O Network secret de `api.unsplash.com` precisa ser revisto no ambiente social-media. Usada foto já baixada (cachorro sob toalha).
+- AVMA e ASPCA bloqueadas pela rede do ambiente: dicas conservadoras de bom senso, com "ask your vet" na legenda.
+- **Decidir:** hora da VELPORA. CLAUDE.md diz 14:00 SP (12 PM ET); PADRAO-ENTREGA (06/12) diz 12:00 para carrossel. LEGENDA.txt saiu com 14:00.
+- Plano 07/12–15/01 continua parado no resto (produtos não definidos).

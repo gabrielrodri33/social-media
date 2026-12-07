@@ -34,6 +34,7 @@ Pasta raiz: [Social Media](https://drive.google.com/drive/folders/1wgUgFNYkL6zLg
 | nexora/2026-12-02-contas-no-nome | `1FuWvlVtXJRkq1t2pIZOv93K0eI4fk22-` |
 | nexora/2026-12-06-agenda-janeiro | `1eteYz7IU_n_hibds4aCbf5ZoMuu1VlLb` |
 | velpora/2026-12-03-three-lines-carousel | `1m1Lvp-zgjD0eheqpl5EqYSqPa1tC6SZi` |
+| velpora/2026-12-08-cold-weather-checklist | `18YKqmsmy6SqsmWZ6wH2IuqoP-j11w6K5` (RASCUNHO-, aguardando Gabriel) |
 | nexora/2026-12-03-so-indicacao-reel | `10s6y9_z8A25rEG34CRJb4rCZJP7vNItV` (MP4 recomprimido, 720p, 2,3 MB) |
 | lelayer3d/2026-12-03-arquitetura-reel (reel + story "Produção de hoje") | `1QJk8R9f2i3c6eyG-4raQM-GWPdYaDF0-` (MP4s recomprimidos ~2 MB) |
 | lelayer3d/2026-12-04-arquitetura-2-reel (só reel) | `10zAN5gESTy3y2tE0FLRJ20aJ0q_BBu4j` (cópia de 720p, 2,8 MB, capa em JPG; o 1440p foi entregue no chat) |

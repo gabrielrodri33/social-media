@@ -105,7 +105,7 @@ Recent high-engagement patterns in the niche, adapted without copying: cold-weat
 | Data | Slug | Formato | Pilar | Tema / gancho | CTA | Story do dia |
 |---|---|---|---|---|---|---|
 | Seg 07/12 | `2026-12-07-winter-paw-routine` | Reel | Educational | “Winter walks end at the door. Paw care starts there.” Wipe, dry, check between the toes. | Save / share | Poll: “Do you wipe paws after winter walks?” |
-| Ter 08/12 | `2026-12-08-cold-weather-checklist` | Carousel | Educational | “9 cold-weather checks for dogs and cats”: water, warm sleep spot, paw care, sweaters for small/short-haired/senior dogs, and checking under cars for cats. | Save | Repost carousel + question sticker |
+| Ter 08/12 | `2026-12-08-cold-weather-checklist` | Carousel | Educational | “9 winter checks for dogs & cats” (produzido em 2026-12-07, ver [ficha](posts/2026-12-08-cold-weather-checklist/post.md)): water, warm sleep spot, paw care, sweaters for small/short-haired/senior dogs, and checking under cars for cats. | Save | Repost carousel + question sticker |
 | Qua 09/12 | `2026-12-09-cozymaxxing-corner` | Reel | Pet Lifestyle | “Your pet’s winter cozymaxxing corner”: draft-free bed, soft blanket, favorite toy, and room to move away if too warm. | Follow along | Poll: “Dog bed or couch cuddle?” |
 | Qui 10/12 | `2026-12-10-little-things` | Card | Brand Awareness | “Better care starts with the little things.” Calm brand quote, no product claim. | Follow | Reaction sticker on the card |
 | Sex 11/12 | `2026-12-11-holiday-hazards` | Carousel | Educational | Holiday hazards to keep away from pets: chocolate, grapes/raisins, xylitol, tree water, ribbons and cords. If a pet eats something unsafe, call a vet. | Save / share | Quiz: “Which holiday food is unsafe for pets?” |

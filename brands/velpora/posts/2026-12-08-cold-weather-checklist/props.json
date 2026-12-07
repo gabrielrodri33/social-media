@@ -4,7 +4,7 @@
      "title": "9 winter checks for dogs & cats", "emphasis": "dogs & cats"},
     {"kind": "line", "eyebrow": "AT HOME", "title": "Warm & cozy", "emphasis": "cozy",
      "items": [
-       {"n": 1, "text": "Fresh water every day, refilled often."},
+       {"n": 1, "text": "Fresh water daily. Check outdoor bowls for ice."},
        {"n": 2, "text": "A warm, draft-free bed, up off cold floors."},
        {"n": 3, "text": "A soft blanket, plus room to move away if it gets too warm."}
      ]},
@@ -14,7 +14,7 @@
        {"n": 5, "text": "A sweater for small, short-haired or senior dogs."},
        {"n": 6, "text": "Wipe off salt and de-icer after walks, then dry between the toes."}
      ]},
-    {"kind": "line", "eyebrow": "AROUND THE CAR", "title": "Look before you go", "emphasis": "before you go",
+    {"kind": "line", "eyebrow": "BEFORE YOU HEAD OUT", "title": "Look before you go", "emphasis": "before you go",
      "items": [
        {"n": 7, "text": "Knock on the hood before you start the car. Cats like warm engines."},
        {"n": 8, "text": "Never leave a pet alone in a cold car."},
