@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: conversao
 composition: Nexora-StatementCard
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1OWQoN2jcqwXu0NAts33eMo337RUxh9Wd
 published_url:
 ---
 
@@ -37,6 +37,10 @@ Estático, sem narração.
 - **Confirmar escopo do diagnóstico** (mesma pendência de 29/12).
 
 ## Revisões
+- 2026-12-07 · revisor-copy · REPROVADO · 1
+- 2026-12-07 · criador · correção aplicada: texto ajustado para "onde o caminho pode travar" e "caminho até o WhatsApp"
+- 2026-12-07 · revisor-copy · APROVADO · 0 (após correção)
+- 2026-12-07 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: educacao
 composition: Nexora-Slide
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1Wn0a1gsdAo60UAkmXdUbCKPMmCDdGpIf
 published_url:
 ---
 
@@ -48,6 +48,10 @@ Estático, sem narração.
 
 
 ## Revisões
+- 2026-12-07 · revisor-copy · REPROVADO · 1
+- 2026-12-07 · criador · correção aplicada: pedido de avaliação vale para todos os pacientes ("Obrigado por vir hoje!…"), sem seleção
+- 2026-12-07 · revisor-copy · APROVADO · 0 (após correção)
+- 2026-12-07 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

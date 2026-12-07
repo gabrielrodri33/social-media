@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: metodo
 composition: Nexora-SwapCard
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1UOs13p8ZJOkyy4sgECBADkPQy6y8NoW0
 published_url:
 ---
 
@@ -46,6 +46,8 @@ Estático, sem narração.
 - Comparecimento depende de a recepção registrar: dito na legenda.
 
 ## Revisões
+- 2026-12-07 · revisor-copy · APROVADO · 0
+- 2026-12-07 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

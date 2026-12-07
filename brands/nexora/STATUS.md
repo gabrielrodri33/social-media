@@ -196,3 +196,21 @@
 - Ter 08 a Sex 11: reels seguem sem voz; `voice.txt` pronto em cada pasta. Para narrar: plano pago (Starter, licença comercial) ou esperar 24/12, rodar `node scripts/tts.mjs nexora brands/nexora/posts/<dia>`, renderizar, `scripts/pacote-drive.py <post> --final` e trocar 01.mp4/capa.jpg no Drive.
 - Nenhuma voz do lote tem licença comercial (plano grátis), jornada incluída. Risco aceito pelo Gabriel. Marcar "AI info" nos reels com voz.
 - 14 pastas no Drive com versão **final** (sem RASCUNHO-), rascunhos na lixeira. Status `approved` nos post.md e no calendar.md. O Mestre agenda sozinho.
+
+## 2026-12-07: Lote 12/12–15/01 produzido (só estáticos + stories)
+- Pedido do Gabriel: produzir o calendário 12/12–15/01 (montado com o Muse) **sem reels**. 35 posts de feed às 12:00 (23 carrosséis, 9 StatementCard, 3 SwapCard) + 35 stories.
+- Gerador das fichas: script de rascunho fora do repo; **as fichas `post.md` agora são a fonte da verdade** (não regenerar por cima: perde `drive_folder` e `## Revisões`).
+- Revisor-copy: 8 reprovações corrigidas (17/12, 20/12, 24/12, 27/12, 02/01, 03/01, 04/01, 11/01). Revisor-visual: 35 aprovados, 0 correções.
+- Drive: 35 pastas com prefixo `RASCUNHO-` (208 arquivos), status `draft`. IDs em DRIVE.md e tabela no calendar.md.
+- Emoji não renderiza na fonte do story (vira quadrado): nunca colocar emoji em props.
+- **Pendências para o Gabriel decidir antes de aprovar:**
+  1. Escopo do diagnóstico: 14/12, 29/12 e 11/01 citam Google/Instagram/página/WhatsApp; o card de 11/12 dizia Google, Instagram, concorrência.
+  2. 15/01 "primeiros 30 dias": o processo descrito é real?
+  3. 19/12 (reativação de base) e 18/12/10/01 (mensagens para recepção): a Nexora entrega isso?
+  4. 18/12: dá para ter a estrutura pronta antes de 2027?
+  5. 20/12 "uma página por tratamento" vs. nota antiga no calendar.md.
+  6. 24/12 (pessoas da Nexora): sem foto da equipe; story pede foto real.
+  7. Normas do CFO sobre avaliações e CRO na página (27/12, 28/12).
+  8. Temas repetidos: 30/12 ≈ "quanto custa" (29/11), 12/01 ≈ link da bio (05/12), 06/01 ≈ 15/12.
+  9. Reels 18:00 do plano não produzidos (por pedido). Reels 08–11/12 seguem sem voz.
+- Depois da aprovação: `scripts/pacote-drive.py <post> --final`, subir sem prefixo, rascunhos para a lixeira, status `approved`.

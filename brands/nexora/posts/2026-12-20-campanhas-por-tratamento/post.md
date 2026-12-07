@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: educacao
 composition: Nexora-Slide
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1RpwDBBILhLDnRtY8dzCCMOv1o9oBiwn8
 published_url:
 ---
 
@@ -47,6 +47,10 @@ Estático, sem narração.
 
 
 ## Revisões
+- 2026-12-07 · revisor-copy · REPROVADO · 1
+- 2026-12-07 · criador · correção aplicada: link do diagnóstico saiu; CTA virou "Quer revisar a sua? Fale com a gente."
+- 2026-12-07 · revisor-copy · APROVADO · 0 (após correção)
+- 2026-12-07 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

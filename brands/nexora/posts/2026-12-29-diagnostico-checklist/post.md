@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: conversao
 composition: Nexora-Slide
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1El2jsAGTiCvRCMI_o554-wjifCzLkn4c
 published_url:
 ---
 
@@ -48,6 +48,8 @@ Estático, sem narração.
 - **Confirmar escopo:** o card de 11/12 ficou só com "Google, Instagram e concorrência no bairro". Aqui segue o calendário (Google, Instagram, página, WhatsApp).
 
 ## Revisões
+- 2026-12-07 · revisor-copy · APROVADO · 0
+- 2026-12-07 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

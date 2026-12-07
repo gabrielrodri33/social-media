@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: conversao
 composition: Nexora-Slide
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1h9xdSsOUDuz8Z1xWfnfaD4EWAYdUccEJ
 published_url:
 ---
 
@@ -47,6 +47,8 @@ Estático, sem narração.
 - **Confirmar com o Gabriel** que este é o processo real dos primeiros 30 dias (página no 1º mês? mensagens com a recepção?).
 
 ## Revisões
+- 2026-12-07 · revisor-copy · APROVADO · 0
+- 2026-12-07 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

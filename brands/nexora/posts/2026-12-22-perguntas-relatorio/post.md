@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: metodo
 composition: Nexora-Slide
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1JwxzHuklSdJdvl3Te_vfDIcmQlWHF6TH
 published_url:
 ---
 
@@ -48,6 +48,8 @@ Estático, sem narração.
 - Calendário pedia "relatório fictício rotulado como exemplo": trocado por texto, sem números, para não parecer resultado.
 
 ## Revisões
+- 2026-12-07 · revisor-copy · APROVADO · 0
+- 2026-12-07 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: educacao
 composition: Nexora-Slide
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/16wC_aSzMDXltiBQim3m2ob_CST89LKzO
 published_url:
 ---
 
@@ -46,6 +46,10 @@ Estático, sem narração.
 
 
 ## Revisões
+- 2026-12-07 · revisor-copy · REPROVADO · 1
+- 2026-12-07 · criador · correção aplicada: quiz sem resposta certa virou enquete
+- 2026-12-07 · revisor-copy · APROVADO · 0 (após correção)
+- 2026-12-07 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

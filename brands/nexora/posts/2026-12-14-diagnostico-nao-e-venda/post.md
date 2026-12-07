@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: conversao
 composition: Nexora-Slide
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1VtPUPtf9gbN36nv-fd2LO-1gbr8_KS_1
 published_url:
 ---
 
@@ -43,6 +43,8 @@ Estático, sem narração.
 - Escopo do diagnóstico conforme o calendário do Gabriel (Google, Instagram e caminho até o WhatsApp). Confirmar se "página" e "velocidade de resposta" também entram (ver 29/12 e 11/01).
 
 ## Revisões
+- 2026-12-07 · revisor-copy · APROVADO · 0
+- 2026-12-07 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

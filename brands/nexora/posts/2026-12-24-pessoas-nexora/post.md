@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: posicionamento
 composition: Nexora-StatementCard
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1OTh9Efs-RH2TSlvZjfKV0SHUAerXLim0
 published_url:
 ---
 
@@ -40,6 +40,10 @@ Estático, sem narração.
 - Frase "quem responde o seu WhatsApp é quem cuida da sua conta" retirada (revisor-copy): só volta se o Gabriel confirmar.
 
 ## Revisões
+- 2026-12-07 · revisor-copy · REPROVADO · 1
+- 2026-12-07 · criador · correção aplicada: saiu "Quem responde o seu WhatsApp é quem cuida da sua conta" (promessa operacional não confirmada)
+- 2026-12-07 · revisor-copy · APROVADO · 0 (após correção)
+- 2026-12-07 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

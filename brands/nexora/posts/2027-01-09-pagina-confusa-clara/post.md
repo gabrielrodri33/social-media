@@ -8,7 +8,7 @@ hora: "12:00"
 pillar: educacao
 composition: Nexora-SwapCard
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1wsnT1uejyCq9NrSidZptg6z5fxqAb1zP
 published_url:
 ---
 
@@ -44,6 +44,8 @@ Estático, sem narração.
 - Calendário pedia "exemplo fictício"; feito como pares ✕/✓ (template SwapCard), sem simular página de clínica real.
 
 ## Revisões
+- 2026-12-07 · revisor-copy · APROVADO · 0
+- 2026-12-07 · revisor-visual · APROVADO · 0
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:
