@@ -135,7 +135,7 @@ Fichas marcadas como `published` no repo sem post correspondente nos dados colet
 publicado em 2026-11-27) e [agenda-janeiro](posts/2026-12-06-agenda-janeiro/post.md) (informado em
 2026-12-04). Nenhum post do feed coletado tem a legenda ou a data desses dois.
 
-## Plano 12/12/2026 a 15/01/2027 (estáticos + stories aprovados pelo Gabriel em 2026-12-07, finais no Drive; reels não produzidos)
+## Plano 12/12/2026 a 15/01/2027 (estáticos, stories e reels aprovados pelo Gabriel em 2026-12-07, finais no Drive)
 
 Plano montado em 2026-12-06 e ajustado no mesmo dia a pedido do Gabriel: **1 carrossel ou criativo/dia às 12:00 + 1 reel/dia às 18:00 America/Sao_Paulo + 1 story/dia**. São 35 dias, 35 reels, 35 carrosséis/criativos e 35 stories. Os posts de 07 a 11/12 já produzidos/agendados não entram de novo aqui; os reels de 07 a 11/12 que falharam no agendamento continuam pendentes de confirmação no app antes de qualquer reagendamento.
 
@@ -183,7 +183,7 @@ Padrões observados em posts recentes do nicho, adaptados sem copiar: velocidade
 
 ### Produção dos estáticos 12/12–15/01 (2026-12-07)
 
-Gabriel pediu em 2026-12-07: **produzir só carrossel/criativo (12:00) + story; nada de reel.** A coluna "Reel 18:00" acima fica como ideia, sem produção.
+Gabriel pediu em 2026-12-07: **produzir só carrossel/criativo (12:00) + story; nada de reel.** A coluna "Reel 18:00" acima ficou como ideia nessa hora; os reels foram produzidos depois, no mesmo dia (ver "Produção dos reels 12/12–15/01").
 Os 35 dias passaram pelo revisor-copy (8 reprovações corrigidas) e pelo revisor-visual. Aprovados em lote pelo Gabriel em 2026-12-07 ("Todos aprovados"): arquivos finais no Drive (sem `RASCUNHO-`), status `approved`.
 Diferenças em relação ao plano: os stories de 03/01, 06/01 e 12/01 viraram enquete (quiz sem resposta certa). 20/12 e 27/12 seguem como quiz; o texto do quiz de 27/12 mudou na revisão (pedido de avaliação para todos os pacientes).
 
@@ -224,6 +224,51 @@ Diferenças em relação ao plano: os stories de 03/01, 06/01 e 12/01 viraram en
 | 2027-01-13 | [busca-local-fatores](posts/2027-01-13-busca-local-fatores/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1o_GsbtmDrUknusb5JDq9NHkOyG8tGZ29) |
 | 2027-01-14 | [perguntas-para-agencia](posts/2027-01-14-perguntas-para-agencia/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1TNcO7Fa_qswwd7IFVtG2IK_gKEdNFRD-) |
 | 2027-01-15 | [primeiros-30-dias](posts/2027-01-15-primeiros-30-dias/post.md) | carousel | Nexora-Slide | approved | [pasta](https://drive.google.com/drive/folders/1h9xdSsOUDuz8Z1xWfnfaD4EWAYdUccEJ) |
+
+### Produção dos reels 12/12–15/01 (2026-12-07)
+
+Pedido do Gabriel em 2026-12-07: os 35 reels das 18:00 com a voz do Samuel (ElevenLabs Starter). São 27 em `Nexora-Reel` com fotos Unsplash sem rosto e 8 animados com bonecos GrowKaz (`/video-animado`). Todos em 1440×2560, áudio a −14 LUFS.
+Passaram pelo revisor-copy e pelo revisor-visual (correções de texto e voz em 13/12, 22/12, 26/12, 27/12, 28/12, 02/01, 06/01, 08/01, 09/01, 11/01, 14/01 e 15/01). Aprovados em lote pelo Gabriel em 2026-12-07 ("todos aprovados já"). Status `approved`, finais sem `RASCUNHO-`.
+Nesse dia os reels de 07 a 11/12 também foram trocados no Drive pela versão 1440p (capa e legenda iguais).
+
+| Data | Ficha | Tipo | Status | Drive |
+|---|---|---|---|---|
+| 2026-12-12 | [paciente-esperando-resposta](posts/2026-12-12-paciente-esperando-resposta/post.md) | animado (GrowKaz) | approved | [pasta](https://drive.google.com/drive/folders/17fY1GWMhV9QxOOYEMX-G9R7EHxF01XTE) · capa e legenda; **MP4 pendente** (8,0 MB) |
+| 2026-12-13 | [horario-natal-google](posts/2026-12-13-horario-natal-google/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1YyD7klua--FwDNMi03NZfLIKH8S_GLKv) |
+| 2026-12-14 | [bastidor-diagnostico](posts/2026-12-14-bastidor-diagnostico/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/148_OCSPXeCYJiWn3ebuDxpKn6i4FNHJt) |
+| 2026-12-15 | [senha-das-contas](posts/2026-12-15-senha-das-contas/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1wG2vf0m7BjSHMcogmZfB0CV-xrbU6Qk0) |
+| 2026-12-16 | [falta-custa-cadeira](posts/2026-12-16-falta-custa-cadeira/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1tIPDtyuyMhK-81MeGBvyA3f2DCtiE1gV) |
+| 2026-12-17 | [lead-sumiu-tres-tempos](posts/2026-12-17-lead-sumiu-tres-tempos/post.md) | animado (GrowKaz) | approved | [pasta](https://drive.google.com/drive/folders/1enBwu4dEA-etKJqNnK7JwYCGDAOMwice) · **vazia: MP4 pendente** (8,2 MB) |
+| 2026-12-18 | [janeiro-comeca-agora](posts/2026-12-18-janeiro-comeca-agora/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1mMSgfIMLhinFQNT0R3CJcl4q3qU-pGeU) |
+| 2026-12-19 | [paciente-antigo](posts/2026-12-19-paciente-antigo/post.md) | animado (GrowKaz) | approved | [pasta](https://drive.google.com/drive/folders/1EVQfa0xHcno5k5WwymNUV20kWCOzRhyH) · **vazia: MP4 pendente** (9,3 MB) |
+| 2026-12-20 | [um-procedimento-por-campanha](posts/2026-12-20-um-procedimento-por-campanha/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1gW5k8LcrdQumgJDgsKQ2G7aH7tS3ZVnN) |
+| 2026-12-21 | [relatorio-nao-e-print](posts/2026-12-21-relatorio-nao-e-print/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1vq2k3tsjhYP_qNBBOnGUkMNq18vz8UMc) |
+| 2026-12-22 | [relatorio-tres-numeros](posts/2026-12-22-relatorio-tres-numeros/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1z_FeaEKs23ub6FafJveFx2kym1X30Zfd) |
+| 2026-12-23 | [mensagem-recesso-whatsapp](posts/2026-12-23-mensagem-recesso-whatsapp/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1ieCbqFT7iAJnOzwEzQVa3TXl2NTks15C) |
+| 2026-12-24 | [bastidor-fim-de-ano](posts/2026-12-24-bastidor-fim-de-ano/post.md) | animado (GrowKaz) | approved | [pasta](https://drive.google.com/drive/folders/1KWCGg4BpVxzcXlBn8z7IOdNyROq3OVDr) · **vazia: MP4 pendente** (8,9 MB) |
+| 2026-12-25 | [natal-equipe](posts/2026-12-25-natal-equipe/post.md) | animado (GrowKaz) | approved | [pasta](https://drive.google.com/drive/folders/1ZvUkn9OUScSkI-yAtjuqmHyxIdAJnicH) |
+| 2026-12-26 | [urgencia-feriado](posts/2026-12-26-urgencia-feriado/post.md) | animado (GrowKaz) | approved | [pasta](https://drive.google.com/drive/folders/1pcc2STNY5NIV3-JvjdXgTyFKQryid8cz) · **vazia: MP4 pendente** (9,0 MB) |
+| 2026-12-27 | [momento-pedir-avaliacao](posts/2026-12-27-momento-pedir-avaliacao/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1Dd7hl4az64uPohRNC6A_X51vULX_FaoC) |
+| 2026-12-28 | [clique-vira-conversa](posts/2026-12-28-clique-vira-conversa/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1vJ8AVC6Ojk-KTUWBRnI0QgF7T7sI545v) |
+| 2026-12-29 | [convite-diagnostico-bastidor](posts/2026-12-29-convite-diagnostico-bastidor/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/16R1FBGOZvCdl39iOPObz_lF0IlHSOoRT) |
+| 2026-12-30 | [quanto-custa-2027](posts/2026-12-30-quanto-custa-2027/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1RIV46458exE1NqPcP9mZljkk6iqOn78n) |
+| 2026-12-31 | [retrospectiva-bastidor](posts/2026-12-31-retrospectiva-bastidor/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1kkpFmmWwpeGujZJy9zfsRl7zQU2FNdxM) |
+| 2027-01-01 | [metas-clinica-2027](posts/2027-01-01-metas-clinica-2027/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1_3T4puQSfwlesDOWJGdbecX83YlLkXsG) |
+| 2027-01-02 | [gravar-15-minutos](posts/2027-01-02-gravar-15-minutos/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1aB_nyi9AwterMVxzGoepT7XpOZHs4sVM) |
+| 2027-01-03 | [tres-vazamentos-agenda](posts/2027-01-03-tres-vazamentos-agenda/post.md) | animado (GrowKaz) | approved | [pasta](https://drive.google.com/drive/folders/1JrPNP9oCPWviga4b88L2v0Ry3pEKfVQJ) |
+| 2027-01-04 | [onde-paciente-trava](posts/2027-01-04-onde-paciente-trava/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1TVjZFoWS9cZQjLyYDlO9fmD8VrjJsoy6) |
+| 2027-01-05 | [fotos-google-maps](posts/2027-01-05-fotos-google-maps/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1w2B9AUZgz-XAzgRmPrSvPn9hDRX4e6M4) |
+| 2027-01-06 | [trocar-agencia-historico](posts/2027-01-06-trocar-agencia-historico/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1CU0buA_fseREFbs_YYUQ31-TK9ExPMqZ) |
+| 2027-01-07 | [lead-sumiu-follow-up](posts/2027-01-07-lead-sumiu-follow-up/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1QRSwAqX9Y5uGyw1ZTWSZN4bASTnDtfp6) |
+| 2027-01-08 | [busca-intencao-reel](posts/2027-01-08-busca-intencao-reel/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1JY-yqY2JIvxiIqt3CfBAkpaXyrkbKMXh) |
+| 2027-01-09 | [previa-personalizada](posts/2027-01-09-previa-personalizada/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1DjluL9tuA5Ct7e7cXNpmvJJEdcA14QlO) |
+| 2027-01-10 | [recepcao-processo](posts/2027-01-10-recepcao-processo/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1a2tg-_RrC5ATj1drgPjfIidG4x7rJt3D) |
+| 2027-01-11 | [diagnostico-15-minutos](posts/2027-01-11-diagnostico-15-minutos/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1pyC_9_e4_GjTDIunkHk2JoCyorsItBeA) |
+| 2027-01-12 | [teste-link-bio](posts/2027-01-12-teste-link-bio/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/19MUcYSdeWbr_wAYhNgQZzflUFD4Ls55H) |
+| 2027-01-13 | [concorrente-aparece-antes](posts/2027-01-13-concorrente-aparece-antes/post.md) | animado (GrowKaz) | approved | [pasta](https://drive.google.com/drive/folders/1nNT6Pktv7qKcXTz2vQtFyWPORMqXiPej) · **vazia: MP4 pendente** (8,8 MB) |
+| 2027-01-14 | [agencia-caixa-preta](posts/2027-01-14-agencia-caixa-preta/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1KJlQsM6ZzNt9gAlSbxf0TFFN62E8xk8n) |
+| 2027-01-15 | [comecar-agora](posts/2027-01-15-comecar-agora/post.md) | Nexora-Reel | approved | [pasta](https://drive.google.com/drive/folders/1yPah7UfVljISSyVKBG6_oh8DcWqsUroF) |
+
 
 ### Regras para o Claude Code produzir
 

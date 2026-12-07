@@ -1,14 +1,14 @@
 ---
 brand: nexora
 date: 2026-12-25
-status: draft
+status: approved
 format: reel
 tipo: reel
 hora: "18:00"
 pillar: relacionamento
 composition: growkaz-stickman (projeto nexora-natal)
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1ZvUkn9OUScSkI-yAtjuqmHyxIdAJnicH
 published_url:
 ---
 
@@ -43,3 +43,6 @@ Que o descanso seja tão bom quanto o cuidado que vocês entregam.
 Feliz Natal, da equipe Nexora.
 
 ## Notas de aprovação
+
+## Revisões
+- 2026-12-07 · revisor-copy + revisor-visual · APROVADO (após as voltas de correção do lote; detalhes no STATUS.md) · aprovado pelo Gabriel em lote em 2026-12-07

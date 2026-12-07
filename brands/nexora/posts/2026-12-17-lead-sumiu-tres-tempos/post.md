@@ -1,14 +1,14 @@
 ---
 brand: nexora
 date: 2026-12-17
-status: draft
+status: approved
 format: reel
 tipo: reel
 hora: "18:00"
 pillar: conversao
 composition: growkaz-stickman (projeto nexora-tres-tempos)
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1enBwu4dEA-etKJqNnK7JwYCGDAOMwice
 published_url:
 ---
 
@@ -47,3 +47,6 @@ Follow-up no tempo certo pode trazer a conversa de volta.
 Quer ver como sua clínica cuida dessas conversas? Diagnóstico gratuito, link na bio.
 
 ## Notas de aprovação
+
+## Revisões
+- 2026-12-07 · revisor-copy + revisor-visual · APROVADO (após as voltas de correção do lote; detalhes no STATUS.md) · aprovado pelo Gabriel em lote em 2026-12-07

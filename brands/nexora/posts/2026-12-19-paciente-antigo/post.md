@@ -1,14 +1,14 @@
 ---
 brand: nexora
 date: 2026-12-19
-status: draft
+status: approved
 format: reel
 tipo: reel
 hora: "18:00"
 pillar: educacao
 composition: growkaz-stickman (projeto nexora-paciente-antigo)
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1EVQfa0xHcno5k5WwymNUV20kWCOzRhyH
 published_url:
 ---
 
@@ -45,3 +45,6 @@ Uma mensagem com cuidado pode reabrir essa porta.
 Quer organizar sua base antiga? Peça o diagnóstico gratuito. Link na bio.
 
 ## Notas de aprovação
+
+## Revisões
+- 2026-12-07 · revisor-copy + revisor-visual · APROVADO (após as voltas de correção do lote; detalhes no STATUS.md) · aprovado pelo Gabriel em lote em 2026-12-07

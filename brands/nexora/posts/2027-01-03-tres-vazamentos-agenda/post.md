@@ -1,14 +1,14 @@
 ---
 brand: nexora
 date: 2027-01-03
-status: draft
+status: approved
 format: reel
 tipo: reel
 hora: "18:00"
 pillar: dor
 composition: growkaz-stickman (projeto nexora-vazamentos)
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1JrPNP9oCPWviga4b88L2v0Ry3pEKfVQJ
 published_url:
 ---
 
@@ -47,3 +47,6 @@ Fechar esses vazamentos vem antes de comprar mais clique.
 Quer achar os seus? Peça o diagnóstico gratuito. Link na bio.
 
 ## Notas de aprovação
+
+## Revisões
+- 2026-12-07 · revisor-copy + revisor-visual · APROVADO (após as voltas de correção do lote; detalhes no STATUS.md) · aprovado pelo Gabriel em lote em 2026-12-07

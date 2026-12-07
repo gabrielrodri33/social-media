@@ -1,14 +1,14 @@
 ---
 brand: nexora
 date: 2026-12-24
-status: draft
+status: approved
 format: reel
 tipo: reel
 hora: "18:00"
 pillar: bastidor
 composition: growkaz-stickman (projeto nexora-bastidor)
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1KWCGg4BpVxzcXlBn8z7IOdNyROq3OVDr
 published_url:
 ---
 
@@ -45,3 +45,6 @@ Obrigado por acompanhar a gente.
 Siga a Nexora para o que vem no próximo ano.
 
 ## Notas de aprovação
+
+## Revisões
+- 2026-12-07 · revisor-copy + revisor-visual · APROVADO (após as voltas de correção do lote; detalhes no STATUS.md) · aprovado pelo Gabriel em lote em 2026-12-07

@@ -1,14 +1,14 @@
 ---
 brand: nexora
 date: 2026-12-30
-status: draft
+status: approved
 format: reel
 tipo: reel
 hora: "18:00"
 pillar: educacao
 composition: Nexora-Reel
 frame: 40
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1RIV46458exE1NqPcP9mZljkk6iqOn78n
 published_url:
 ---
 
@@ -41,6 +41,7 @@ Foto de abertura: Unsplash `recepcao-moderna.jpg` (sem rosto; crédito em `asset
 - 2026-12-07: produzido a pedido do Gabriel ("pode produzir todos os reels agora"), a partir do plano 12/12–15/01 do calendar.md. Template Remotion (foto + texto).
 
 ## Revisões
+- 2026-12-07 · revisor-copy + revisor-visual · APROVADO (após as voltas de correção do lote; detalhes no STATUS.md) · aprovado pelo Gabriel em lote em 2026-12-07
 
 ## Resultado (preencher ~7 dias após publicar)
 alcance: · salvamentos: · compartilhamentos: · visitas ao perfil:

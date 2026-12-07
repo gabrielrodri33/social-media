@@ -223,3 +223,17 @@
 - Reel 07/12 (dentistês, sai hoje 18:00): voz regerada no Starter (mesmo texto e voz) e 01.mp4 trocado no Drive, para sair com licença.
 - Continuam com voz do plano grátis (sem licença): jornada 05/12 e paciente-sumiu 06/12 (já no ar), além dos reels narrados de 01–03/12. Upgrade não licencia retroativamente.
 - Marcar "AI info" em todos os reels com voz.
+
+## 2026-12-07: Reels 12/12–15/01 produzidos e aprovados (voz Samuel)
+- Pedido do Gabriel: 35 reels das 18:00 com a voz do Samuel (escolhida no lugar do Eric). São 27 em `Nexora-Reel` com fotos Unsplash sem rosto e 8 animados com bonecos GrowKaz: 12/12, 17/12, 19/12, 24/12, 25/12, 26/12, 03/01 e 13/01. Cenas compartilhadas em `growkaz-stickman-studio/nexora-kit/`. Tudo em 1440×2560 e −14 LUFS.
+- Revisores (copy + visual) com até 2 voltas. Correções de texto/voz em 13/12, 22/12, 26/12 (referente do "ele"), 27/12, 28/12, 02/01 e 08/01 (fotos), 06/01, 09/01 (virou bastidor do diagnóstico), 11/01, 14/01 e 15/01. Capas de 06/01 e 11/01 caíam no fade: `frame: 30`.
+- **Aprovados em lote pelo Gabriel em 2026-12-07** ("todos aprovados já"). Status `approved`, `drive_folder` e `## Revisões` gravados nos 35 `post.md`. Tabela no calendar.md e IDs no DRIVE.md.
+- **Drive (finais, sem RASCUNHO-): 29 de 35 completos.** Faltam os MP4 de 6 animados, porque passam do limite de envio: 12/12 (8,0 MB, já tem capa e legenda), 17/12 (8,2), 19/12 (9,3), 24/12 (8,9), 26/12 (9,0) e 13/01 (8,8). As pastas de 17/12, 19/12, 24/12, 26/12 e 13/01 estão vazias. Os arquivos estão em `brands/nexora/posts/<dia>/render/drive/` (fora do git). **Decisão do Gabriel:** recomprimir para ≤ 7,3 MB ou subir manualmente.
+- **Limite real do upload pelo conector do Drive: ~7,5 MB de arquivo por chamada** (os 10 MB do pedido incluem o base64). Mirar ≤ 7,3 MB. `scripts/pacote-drive.py` ainda avisa só acima de 9,5 MB.
+- Reels de 07 a 11/12: 01.mp4 trocado no Drive pela versão 1440p (o antigo, em 720p, foi para a lixeira). Capa e legenda não mudaram.
+- **Pendências aceitas pelo Gabriel ao aprovar (revisar antes de cada data):**
+  - CTAs que pressupõem serviços não confirmados: follow-up, base antiga, recepção (pendências 1 e 3 do lote de estáticos).
+  - Reel e estático parecidos no mesmo dia: 24/12, 25/12 e 03/01. O 09/01 também ficou parecido com o 11/01.
+  - A pasta de 09/01 continua com o nome `previa-personalizada`, mas o conteúdo virou bastidor do diagnóstico.
+  - Fotos de 13/12 e 12/01 mostram interface de mapa de NY (sugestão do revisor, não bloqueante).
+  - Marcar "AI info" em todos.
