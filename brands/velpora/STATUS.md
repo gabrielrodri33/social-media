@@ -78,4 +78,5 @@ _Atualize ao fim de cada sessão. Decisões sempre com data._
 - **Revisão 07/12:** luva descrita pelo uso real da etiqueta ("pet hair glove", remover pelo de tecido), não "bath time"; "zip pocket" da cadeirinha saiu (sem ficha do fornecedor); legendas com no máximo 2 emojis.
 - **Guardar por escrito (Gabriel):** a autorização do fornecedor e a confirmação de que oitabi e Rhino Ben são produtos originais. As imagens do pente e da luva parecem material da própria marca; nome e logo de terceiro só são seguros com produto original.
 - **BRAND.md desatualizado:** diz "produtos ainda não definidos" e proíbe logo de terceiro legível. Falta registrar a exceção para a marca do produto revendido (decisão do Gabriel a confirmar).
+- Drive (RASCUNHO-): 09/12 `1IADi1YaZ1awdgQ1lq-TlVK0qH7y0HqpO`, 10/12 `18xPgZSA90yyt8gMlQ__xWqNow9fpzRwP`. Revisores: 2 voltas, aprovados.
 - **Pendente:** quando a loja abrir, confirmar link e nomes dos produtos na loja para o post de abertura; logo de produção continua pendente.

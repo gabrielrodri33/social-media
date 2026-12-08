@@ -8,7 +8,7 @@ hora: "21:00"
 pillar: launch
 composition: Velpora-ProductReel
 frame: 40
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/1IADi1YaZ1awdgQ1lq-TlVK0qH7y0HqpO
 published_url:
 ---
 
@@ -42,3 +42,4 @@ Turn on notifications so you don't miss opening day.
 ## Revisões
 - 2026-12-07 · revisor-visual · REPROVADO · 1 (texto passava de x 910 na zona dos ícones do Reels; maxWidth 820 no template)
 - 2026-12-07 · revisor-copy · REPROVADO · 1 (vídeo Muse da cama com textura e objeto que a foto não tem; trocado pela foto do fornecedor)
+- 2026-12-07 · revisor-copy + revisor-visual · APROVADO · 0 (2ª volta)

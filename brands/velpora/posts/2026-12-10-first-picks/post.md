@@ -8,7 +8,7 @@ hora: "14:00"
 pillar: launch
 composition: Velpora-Slide
 frame: 0
-drive_folder:
+drive_folder: https://drive.google.com/drive/folders/18xPgZSA90yyt8gMlQ__xWqNow9fpzRwP
 published_url:
 ---
 
@@ -46,3 +46,4 @@ The store opens soon. Which one would you grab first? Tell us in the comments.
 ## Revisões
 - 2026-12-07 · revisor-visual · APROVADO · 0 (ajustes: fundo da cama clareado, sub da cadeirinha encurtado)
 - 2026-12-07 · revisor-copy · REPROVADO · 3 (luva "bath time" → pet hair glove; emojis > 2; "front zip pocket" sem ficha do fornecedor)
+- 2026-12-07 · revisor-copy + revisor-visual · APROVADO · 0 (2ª volta)
