@@ -6,7 +6,7 @@ import {SANS, SERIF, V} from './brand';
 
 // Reel de produto VELPORA (1080×1920, fundo cream). Cenas de texto ou de mídia num cartão.
 // Mídia SÓ do produto real vendido (foto do fornecedor autorizada ou vídeo fiel a ela). Nunca vídeo que mude o produto.
-// Sem logo até chegar o arquivo de produção. Sem preço, prazo ou alegação (BRAND.md).
+// Texto até x ≤ 910 (margem direita 170 px: ícones do Reels). Sem logo até chegar o arquivo de produção. Sem preço, prazo ou alegação (BRAND.md).
 export type ProductScene = {
   eyebrow?: string;
   title: string;
@@ -54,7 +54,7 @@ const Scene: React.FC<{s: ProductScene; dur: number; last: boolean; footer: stri
             : <Img src={staticFile(m.src)} style={{width: '100%', height: '100%', objectFit: m.fit ?? 'contain', transform: `scale(${zoom})`}} />}
         </div>
       )}
-      <div style={{marginTop: m ? 64 : 0, opacity: textIn, transform: `translateY(${(1 - textIn) * 30}px)`}}>
+      <div style={{maxWidth: 820, marginTop: m ? 64 : 0, opacity: textIn, transform: `translateY(${(1 - textIn) * 30}px)`}}>
         {s.eyebrow && <div style={{fontFamily: SANS, fontWeight: 600, fontSize: 34, letterSpacing: 6, color: V.forest, opacity: 0.8, marginBottom: 26}}>{s.eyebrow}</div>}
         <div style={{width: 64, height: 3, background: V.caramel, marginBottom: 28}} />
         <Title title={s.title} emphasis={s.emphasis} size={m ? 84 : 104} />
@@ -63,7 +63,7 @@ const Scene: React.FC<{s: ProductScene; dur: number; last: boolean; footer: stri
           fontWeight: 600, fontSize: 36, letterSpacing: 2, color: V.forest}}>{s.cta}</div>}
       </div>
       {last && <div style={{marginTop: 'auto', fontFamily: SANS, fontWeight: 500, fontSize: 34, letterSpacing: 1, color: V.forest, opacity: 0.8,
-        position: 'absolute', left: SAFE.story.x, bottom: SAFE.story.bottom}}>{footer}</div>}
+        position: 'absolute', left: SAFE.story.x, right: 170, bottom: SAFE.story.bottom}}>{footer}</div>}
     </AbsoluteFill>
   );
 };

@@ -18,7 +18,7 @@ Apresentar os 4 primeiros produtos antes da abertura da loja (sem data). Descri�
 ## Copy da arte
 1. COMING SOON · Meet our first picks [foto da cama, fornecedor]
 2. FOR HOME · Padded dog bed · Low profile with a plush trim. [foto do fornecedor]
-3. FOR THE RIDE · Dog car seat · Hangs from the headrest. Front zip pocket. [foto do fornecedor, fundo clareado e borda inferior cortada; produto sem alteração]
+3. FOR THE RIDE · Dog car seat · Hangs from the headrest, zip pocket in front. [foto do fornecedor, fundo clareado e borda inferior cortada; produto sem alteração]
 4. FOR GROOMING · oitabi steel comb · Stainless steel teeth, fine on one end, wide on the other. [quadro do vídeo Muse, fiel ao produto]
 5. FOR BATH TIME · Rhino Ben grooming glove · A mesh glove that slips over your hand. [foto do fornecedor, logo Rhino Ben visível]
 6. YOUR TURN · Which one first? · Tell us in the comments. The store opens soon. · Turn on notifications
