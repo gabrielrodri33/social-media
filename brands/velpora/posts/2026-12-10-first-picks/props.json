@@ -13,7 +13,7 @@
       "eyebrow": "FOR HOME",
       "title": "Padded dog bed",
       "emphasis": "dog bed",
-      "sub": "Low profile with a plush trim.",
+      "sub": "Low profile with plush trim.",
       "photo": "assets/velpora/produtos/bed-clean.jpg",
       "fit": "contain"
     },
@@ -22,24 +22,24 @@
       "eyebrow": "FOR THE RIDE",
       "title": "Dog car seat",
       "emphasis": "car seat",
-      "sub": "Hangs from the headrest, zip pocket in front.",
+      "sub": "Hangs from the headrest.",
       "photo": "assets/velpora/produtos/car-seat-clean.jpg",
       "fit": "contain"
     },
     {
       "kind": "line",
       "eyebrow": "FOR GROOMING",
-      "title": "oitabi steel comb",
+      "title": "oitabi grooming comb",
       "emphasis": "oitabi",
       "sub": "Stainless steel teeth, fine on one end, wide on the other.",
       "photo": "assets/velpora/produtos/comb-still-muse.jpg"
     },
     {
       "kind": "line",
-      "eyebrow": "FOR BATH TIME",
-      "title": "Rhino Ben grooming glove",
+      "eyebrow": "AROUND THE HOUSE",
+      "title": "Rhino Ben pet hair glove",
       "emphasis": "Rhino Ben",
-      "sub": "A mesh glove that slips over your hand.",
+      "sub": "A mesh glove for picking up pet hair at home.",
       "photo": "assets/velpora/produtos/glove.jpg",
       "fit": "contain"
     },
@@ -48,8 +48,7 @@
       "eyebrow": "YOUR TURN",
       "title": "Which one first?",
       "emphasis": "first?",
-      "body": "Tell us in the comments. The store opens soon.",
-      "cta": "Turn on notifications"
+      "body": "Tell us in the comments. The store opens soon."
     }
   ]
 }

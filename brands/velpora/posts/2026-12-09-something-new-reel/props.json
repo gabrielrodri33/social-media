@@ -10,19 +10,20 @@
       "eyebrow": "FOR HOME",
       "title": "Room to\nstretch out.",
       "emphasis": "stretch out.",
-      "body": "A padded dog bed with a plush trim.",
+      "body": "A padded dog bed with plush trim.",
       "media": {
-        "type": "video",
-        "src": "assets/velpora/videos/muse/velpora-cama-girando.mp4",
-        "startFrom": 0.5
+        "type": "image",
+        "src": "assets/velpora/produtos/bed-clean.jpg",
+        "fit": "contain",
+        "bg": "#FFFFFF"
       },
       "seconds": 3.4
     },
     {
       "eyebrow": "FOR GROOMING",
-      "title": "The oitabi\nsteel comb.",
+      "title": "The oitabi\ngrooming comb.",
       "emphasis": "oitabi",
-      "body": "Fine and wide teeth in one comb.",
+      "body": "Stainless steel teeth, fine and wide.",
       "media": {
         "type": "video",
         "src": "assets/velpora/videos/muse/velpora-pente-girando.mp4",
@@ -47,7 +48,7 @@
       "eyebrow": "VELPORA",
       "title": "Opening\nsoon.",
       "emphasis": "soon.",
-      "body": "Follow along so you don't miss the first look.",
+      "body": "Follow along so you don't miss opening day.",
       "cta": "Turn on notifications",
       "seconds": 3.6
     }

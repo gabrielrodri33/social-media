@@ -8,7 +8,7 @@ frame: 0
 ---
 
 ## Copy da arte
-FIRST PICKS · Which one would your pet pick? · Bed, car seat, comb or glove? Vote below.
+FIRST PICKS · Which one are you most curious about? · Bed, car seat, comb or glove? Vote below.
 
 ## Como publicar
 1. Figurinha **Enquete** com 4 opções na área vazia de baixo: "Bed" / "Car seat" / "Comb" / "Glove".
