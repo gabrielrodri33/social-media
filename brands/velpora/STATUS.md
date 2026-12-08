@@ -67,3 +67,12 @@ _Atualize ao fim de cada sessão. Decisões sempre com data._
 - AVMA e ASPCA bloqueadas pela rede do ambiente: dicas conservadoras de bom senso, com "ask your vet" na legenda.
 - **Decidir:** hora da VELPORA. CLAUDE.md diz 14:00 SP (12 PM ET); PADRAO-ENTREGA (06/12) diz 12:00 para carrossel. LEGENDA.txt saiu com 14:00.
 - Plano 07/12–15/01 continua parado no resto (produtos não definidos).
+
+## 2026-12-07: produção de lançamento (produtos chegaram)
+- Gabriel enviou fotos dos produtos e vídeos gerados no Muse: "bora começar a produção". Respostas dele: **luva = Rhino Ben, pente = oitabi** (revenda de marca de terceiro); o produto real é o do fornecedor e o Muse gerou vídeo em cima; **o fornecedor autoriza o uso das fotos**; loja abre **"essa ou a próxima semana"**, sem data exata.
+- Fotos em `assets/produtos/` (origem em `assets/ORIGEM-produtos.md`). Vídeos Muse em `assets/videos/muse/` (fora do git). **Usáveis:** cama e pente (fiéis à foto). **Não usar:** luva (some a marca, verso inventado) e cadeirinha (detalhes inventados). `car-seat-clean.jpg` = foto do fornecedor com fundo clareado e a borda preta de baixo cortada; `comb-still-muse.jpg` = quadro do vídeo do pente.
+- Template novo **`Velpora-ProductReel`** (`studio/src/brands/velpora/ProductReel.tsx`): cenas de texto ou de mídia (vídeo/foto num cartão 900 px), sem logo, rodapé só na última cena. `Velpora-Slide` ganhou `fit` (`contain` para foto de fundo branco) e `photoBg`.
+- Produzidos (status `draft`): **09/12 reel teaser** `2026-12-09-something-new-reel` (21:00; cama, pente oitabi, cadeirinha, "Opening soon"; sem voz, música no app, **marcar AI info**) e **10/12 carrossel** `2026-12-10-first-picks` (14:00; 6 slides: cama, cadeirinha, pente oitabi, luva Rhino Ben). Story com enquete em cada dia. Substituem os itens do plano pausado para 09 e 10/12.
+- Regras aplicadas: sem preço, desconto, prazo ou data; sem "orthopedic", "safe", "crash-tested"; descrição só do que se vê ou está na ficha do fornecedor; marcas de terceiro nomeadas sem sugerir fabricação própria nem parceria.
+- **Decidir (Gabriel e sócio):** o briefing fala em marca própria; hoje o mix tem revenda de oitabi e Rhino Ben. Se a loja vai ser curadoria de marcas, isso muda o posicionamento ("Care Beyond Expectations" como curadoria) e a copy futura.
+- **Pendente:** quando a loja abrir, confirmar link e nomes dos produtos na loja para o post de abertura; logo de produção continua pendente.

@@ -1,0 +1,55 @@
+{
+  "scenes": [
+    {
+      "eyebrow": "COMING SOON",
+      "title": "Something new\nis on the way.",
+      "emphasis": "new",
+      "seconds": 2.8
+    },
+    {
+      "eyebrow": "FOR HOME",
+      "title": "Room to\nstretch out.",
+      "emphasis": "stretch out.",
+      "body": "A padded dog bed with a plush trim.",
+      "media": {
+        "type": "video",
+        "src": "assets/velpora/videos/muse/velpora-cama-girando.mp4",
+        "startFrom": 0.5
+      },
+      "seconds": 3.4
+    },
+    {
+      "eyebrow": "FOR GROOMING",
+      "title": "The oitabi\nsteel comb.",
+      "emphasis": "oitabi",
+      "body": "Fine and wide teeth in one comb.",
+      "media": {
+        "type": "video",
+        "src": "assets/velpora/videos/muse/velpora-pente-girando.mp4",
+        "startFrom": 6
+      },
+      "seconds": 3.4
+    },
+    {
+      "eyebrow": "FOR THE RIDE",
+      "title": "A seat of\ntheir own.",
+      "emphasis": "their own.",
+      "body": "A dog car seat that hangs from the headrest.",
+      "media": {
+        "type": "image",
+        "src": "assets/velpora/produtos/car-seat-clean.jpg",
+        "fit": "contain",
+        "bg": "#FFFFFF"
+      },
+      "seconds": 3.4
+    },
+    {
+      "eyebrow": "VELPORA",
+      "title": "Opening\nsoon.",
+      "emphasis": "soon.",
+      "body": "Follow along so you don't miss the first look.",
+      "cta": "Turn on notifications",
+      "seconds": 3.6
+    }
+  ]
+}

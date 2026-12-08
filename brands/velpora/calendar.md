@@ -77,6 +77,8 @@ Pilares no feed: Educational 7, Pet Lifestyle 4, Brand Awareness 3. Product Show
 |---|---|---|---|---|
 | 2026-12-01 | feed | Brand Awareness | [brand-intro-quote](posts/2026-12-01-brand-intro-quote/post.md) | published em 2026-12-01 — [instagram](https://www.instagram.com/p/DgZzvFAAYJQ/) |
 | 2026-12-03 | carousel + story | Brand Awareness | [three-lines-carousel](posts/2026-12-03-three-lines-carousel/post.md) | published em 2026-12-04 — [instagram](https://www.instagram.com/p/Dgh0x4hFoE0/) |
+| 2026-12-09 | reel + story | Launch | [something-new-reel](posts/2026-12-09-something-new-reel/post.md) | draft (teaser de abertura, 21:00) |
+| 2026-12-10 | carousel + story | Launch | [first-picks](posts/2026-12-10-first-picks/post.md) | draft (primeiros produtos, 14:00) |
 | 2026-12-02 | feed único "Three lines. One promise." + story enquete (carrossel guardado) | Brand Awareness | [three-lines](posts/2026-12-02-three-lines/post.md) | published em 2026-12-02 — [instagram](https://www.instagram.com/p/DgdomOEhYDf/) |
 
 ## Publicados no Instagram — verificado em 2026-12-04
@@ -106,8 +108,8 @@ Recent high-engagement patterns in the niche, adapted without copying: cold-weat
 |---|---|---|---|---|---|---|
 | Seg 07/12 | `2026-12-07-winter-paw-routine` | Reel | Educational | “Winter walks end at the door. Paw care starts there.” Wipe, dry, check between the toes. | Save / share | Poll: “Do you wipe paws after winter walks?” |
 | Ter 08/12 | `2026-12-08-cold-weather-checklist` | Carousel | Educational | “9 winter checks for dogs & cats” (produzido em 2026-12-07, ver [ficha](posts/2026-12-08-cold-weather-checklist/post.md)): water, warm sleep spot, paw care, sweaters for small/short-haired/senior dogs, and checking under cars for cats. | Save | Repost carousel + question sticker |
-| Qua 09/12 | `2026-12-09-cozymaxxing-corner` | Reel | Pet Lifestyle | “Your pet’s winter cozymaxxing corner”: draft-free bed, soft blanket, favorite toy, and room to move away if too warm. | Follow along | Poll: “Dog bed or couch cuddle?” |
-| Qui 10/12 | `2026-12-10-little-things` | Card | Brand Awareness | “Better care starts with the little things.” Calm brand quote, no product claim. | Follow | Reaction sticker on the card |
+| Qua 09/12 | ~~`2026-12-09-cozymaxxing-corner`~~ substituído em 2026-12-07 pelo teaser [`2026-12-09-something-new-reel`](posts/2026-12-09-something-new-reel/post.md) | Reel | Pet Lifestyle | “Your pet’s winter cozymaxxing corner”: draft-free bed, soft blanket, favorite toy, and room to move away if too warm. | Follow along | Poll: “Dog bed or couch cuddle?” |
+| Qui 10/12 | ~~`2026-12-10-little-things`~~ substituído em 2026-12-07 pelo carrossel [`2026-12-10-first-picks`](posts/2026-12-10-first-picks/post.md) | Card | Brand Awareness | “Better care starts with the little things.” Calm brand quote, no product claim. | Follow | Reaction sticker on the card |
 | Sex 11/12 | `2026-12-11-holiday-hazards` | Carousel | Educational | Holiday hazards to keep away from pets: chocolate, grapes/raisins, xylitol, tree water, ribbons and cords. If a pet eats something unsafe, call a vet. | Save / share | Quiz: “Which holiday food is unsafe for pets?” |
 | Sáb 12/12 | `2026-12-12-cat-tree-safety` | Reel | Pet Lifestyle | Cat + Christmas tree, the calm way: secure the tree, keep breakable ornaments higher, and give the cat a better place to climb. | Share with a cat person | Poll: “Has your cat claimed the tree?” |
 | Dom 13/12 | `2026-12-13-gifts-pets-use` | Carousel | Pet Lifestyle | “Gifts pets actually use”: your time, a predictable routine, a cozy corner, and play every day. No shopping list, no product promise. | Save | Question: “What does your pet love most?” |

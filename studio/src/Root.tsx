@@ -13,6 +13,7 @@ import {Promo, PROMO_FRAMES} from './brands/nexora/Promo';
 import {Spot, calculateSpotMetadata} from './brands/nexora/Spot';
 import {Seal3D} from './brands/nexora/Seal3D';
 import {VelporaSlide, VelporaStory} from './brands/velpora/Slide';
+import {ProductReel, calculateProductReelMetadata} from './brands/velpora/ProductReel';
 import {Montage, calculateMontageMetadata} from './brands/lelayer3d/Montage';
 import {PhotoSlide} from './brands/lelayer3d/PhotoSlide';
 import {ChatCard} from './brands/nexora/ChatCard';
@@ -51,6 +52,9 @@ export const Root: React.FC = () => (
         defaultProps={{eyebrow: 'VELPORA CARE', title: 'Cleaning & Hygiene'}} />
       <Composition id="Velpora-PollStory" component={PollStory} durationInFrames={1} fps={FPS} {...FORMATS.story}
         defaultProps={{eyebrow: 'QUICK QUESTION', question: 'Which line are you most excited about?'}} />
+      <Composition id="Velpora-ProductReel" component={ProductReel} durationInFrames={90} fps={FPS} {...FORMATS.story}
+        calculateMetadata={calculateProductReelMetadata}
+        defaultProps={{scenes: [{title: 'Something new\nis coming.', emphasis: 'new', seconds: 3}]}} />
     </Folder>
     <Folder name="Nexora">
       <Composition

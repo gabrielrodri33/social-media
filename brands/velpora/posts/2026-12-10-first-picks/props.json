@@ -1,0 +1,55 @@
+{
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "COMING SOON",
+      "title": "Meet our first picks",
+      "emphasis": "first picks",
+      "photo": "assets/velpora/produtos/bed.jpg",
+      "fit": "contain"
+    },
+    {
+      "kind": "line",
+      "eyebrow": "FOR HOME",
+      "title": "Padded dog bed",
+      "emphasis": "dog bed",
+      "sub": "Low profile with a plush trim.",
+      "photo": "assets/velpora/produtos/bed.jpg",
+      "fit": "contain"
+    },
+    {
+      "kind": "line",
+      "eyebrow": "FOR THE RIDE",
+      "title": "Dog car seat",
+      "emphasis": "car seat",
+      "sub": "Hangs from the headrest. Front zip pocket.",
+      "photo": "assets/velpora/produtos/car-seat-clean.jpg",
+      "fit": "contain"
+    },
+    {
+      "kind": "line",
+      "eyebrow": "FOR GROOMING",
+      "title": "oitabi steel comb",
+      "emphasis": "oitabi",
+      "sub": "Stainless steel teeth, fine on one end, wide on the other.",
+      "photo": "assets/velpora/produtos/comb-still-muse.jpg"
+    },
+    {
+      "kind": "line",
+      "eyebrow": "FOR BATH TIME",
+      "title": "Rhino Ben grooming glove",
+      "emphasis": "Rhino Ben",
+      "sub": "A mesh glove that slips over your hand.",
+      "photo": "assets/velpora/produtos/glove.jpg",
+      "fit": "contain"
+    },
+    {
+      "kind": "close",
+      "eyebrow": "YOUR TURN",
+      "title": "Which one first?",
+      "emphasis": "first?",
+      "body": "Tell us in the comments. The store opens soon.",
+      "cta": "Turn on notifications"
+    }
+  ]
+}

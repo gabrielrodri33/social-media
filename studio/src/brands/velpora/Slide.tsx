@@ -8,7 +8,7 @@ export type VelporaSlideProps = {
   kind: 'cover' | 'line' | 'close';
   index: number; total: number;
   eyebrow?: string; title: string; emphasis?: string; sub?: string; body?: string;
-  photo?: string; focus?: string; cta?: string;
+  photo?: string; focus?: string; cta?: string; fit?: 'cover' | 'contain'; photoBg?: string;
   items?: {n: number; text: string}[]; // checklist numerado (sem foto)
 };
 
@@ -29,8 +29,8 @@ export const VelporaSlide: React.FC<VelporaSlideProps> = (p) => {
         <span>{p.eyebrow ?? 'VELPORA'}</span><span>{p.total > 1 ? `${p.index}/${p.total}` : ''}</span>
       </div>
       {p.photo && (
-        <div style={{marginTop: 24, height: p.kind === 'cover' ? 600 : 640, borderRadius: 28, overflow: 'hidden', boxShadow: '0 20px 50px rgba(31,59,46,.18)'}}>
-          <Img src={staticFile(p.photo)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: p.focus ?? '50% 50%'}} />
+        <div style={{marginTop: 24, height: p.kind === 'cover' ? 600 : 640, borderRadius: 28, overflow: 'hidden', boxShadow: '0 20px 50px rgba(31,59,46,.18)', background: p.photoBg ?? '#FFFFFF'}}>
+          <Img src={staticFile(p.photo)} style={{width: '100%', height: '100%', objectFit: p.fit ?? 'cover', objectPosition: p.focus ?? '50% 50%'}} />
         </div>
       )}
       <div style={{flex: 1, display: 'flex', flexDirection: 'column', justifyContent: p.photo ? 'flex-start' : 'center', marginTop: p.photo ? 40 : 0}}>
